@@ -1,0 +1,246 @@
+Version identifier: 22.1.0.0 | 2022-03-09 | 1a383f8ce
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_Threads                                 1
+CPXPARAM_RandomSeed                              19
+CPXPARAM_TimeLimit                               1799.3166245999746
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+CPXPARAM_MIP_Tolerances_MIPGap                   0
+CPXPARAM_MIP_Tolerances_Integrality              1e-08
+Tried aggregator 2 times.
+MIP Presolve eliminated 369 rows and 590 columns.
+MIP Presolve modified 19086 coefficients.
+Aggregator did 46 substitutions.
+Reduced MIP has 2135 rows, 13646 columns, and 417798 nonzeros.
+Reduced MIP has 13374 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.38 sec. (562.78 ticks)
+Found incumbent of value 30.000000 after 0.41 sec. (614.39 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+Reduced MIP has 2135 rows, 13646 columns, and 417798 nonzeros.
+Reduced MIP has 13374 binaries, 272 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.19 sec. (222.94 ticks)
+Probing fixed 54 vars, tightened 3254 bounds.
+Probing time = 1.19 sec. (1577.52 ticks)
+Cover probing fixed 0 vars, tightened 87 bounds.
+Clique table members: 212832.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: none, using 1 thread.
+Root relaxation solution time = 0.55 sec. (754.23 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                           30.0000  -517770.0000              --- 
+      0     0        0.0000   164       30.0000        0.0000     2680  100.00%
+*     0+    0                           28.0000        0.0000           100.00%
+*     0+    0                           26.0000        0.0000           100.00%
+*     0+    0                           17.0000        0.0000           100.00%
+*     0+    0                           12.0000        0.0000           100.00%
+      0     0  -1.00000e+75     0       12.0000        0.0000     2680  100.00%
+Detecting symmetries...
+      0     2        0.0000   156       12.0000        0.0000     2680  100.00%
+Elapsed time = 5.09 sec. (7836.13 ticks, tree = 0.01 MB, solutions = 5)
+      4     2    infeasible             12.0000        0.0000     7214  100.00%
+      6     4        0.0000   221       12.0000        0.0000     7225  100.00%
+     30    14        0.0000   134       12.0000        0.0000     7430  100.00%
+     60    30        0.0000   214       12.0000        0.0000     7611  100.00%
+     77    43        0.0000    68       12.0000        0.0000     7920  100.00%
+     82    46    infeasible             12.0000        0.0000     7994  100.00%
+    105    61       -0.0000    76       12.0000        0.0000     8174  100.00%
+    140    96        0.0000    68       12.0000        0.0000     8427  100.00%
+    160   108        0.0000    43       12.0000        0.0000     8660  100.00%
+    258   179        0.0000    74       12.0000        0.0000     9465  100.00%
+Elapsed time = 7.09 sec. (12086.64 ticks, tree = 1.85 MB, solutions = 5)
+    327   218        0.0000    61       12.0000        0.0000    12063  100.00%
+    426   275       11.0000    42       12.0000        0.0000    14171  100.00%
+    526   327        cutoff             12.0000        0.0000    15808  100.00%
+    620   398        0.0000    50       12.0000        0.0000    17337  100.00%
+    740   444        cutoff             12.0000        0.0000    18462  100.00%
+    851   490        6.0000    48       12.0000        0.0000    19473  100.00%
+*   941+  447                            8.0000        0.0000           100.00%
+*   943+  241                            2.0000        0.0000           100.00%
+    944   242        0.0000    57        2.0000        0.0000    20613  100.00%
+   1052   208        cutoff              2.0000        0.0000    21598  100.00%
+   1129   243        cutoff              2.0000        0.0000    22299  100.00%
+   1206   264       -0.0000    85        2.0000        0.0000    23723  100.00%
+Elapsed time = 11.53 sec. (22588.36 ticks, tree = 2.85 MB, solutions = 7)
+   1305   293        0.0000    68        2.0000        0.0000    25193  100.00%
+   1368   286       -0.0000    50        2.0000        0.0000    26411  100.00%
+   1431   292        0.0000    55        2.0000        0.0000    27522  100.00%
+   1544   305        cutoff              2.0000        0.0000    28741  100.00%
+   1595   318       -0.0000    84        2.0000        0.0000    29664  100.00%
+   1710   422        0.0000    52        2.0000        0.0000    31418  100.00%
+   1762   448        cutoff              2.0000        0.0000    32266  100.00%
+   1900   575        0.0000    84        2.0000        0.0000    33637  100.00%
+
+Performing restart 1
+
+Repeating presolve.
+Tried aggregator 2 times.
+MIP Presolve eliminated 147 rows and 298 columns.
+MIP Presolve modified 558442 coefficients.
+Aggregator did 3 substitutions.
+Reduced MIP has 1985 rows, 13344 columns, and 174970 nonzeros.
+Reduced MIP has 13135 binaries, 209 generals, 0 SOSs, and 0 indicators.
+Presolve time = 2.23 sec. (2162.80 ticks)
+Tried aggregator 1 time.
+Reduced MIP has 1985 rows, 13344 columns, and 174970 nonzeros.
+Reduced MIP has 13135 binaries, 209 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.17 sec. (191.11 ticks)
+Represolve time = 2.86 sec. (2920.94 ticks)
+   1993     0        0.0000    88        2.0000       Cuts: 7    40020  100.00%
+   1993     0        0.0000    86        2.0000      Cuts: 12    40379  100.00%
+   1993     0        0.0000   193        2.0000      Cuts: 12    41671  100.00%
+   1993     0       -0.0000   209        2.0000       Cuts: 6    43088  100.00%
+   1993     0       -0.0000   213        2.0000       Cuts: 4    43781  100.00%
+   1993     0        0.0000   159        2.0000       Cuts: 5    44465  100.00%
+   1993     0        0.0000   255        2.0000       Cuts: 3    44819  100.00%
+   1993     2        0.0000   131        2.0000        0.0000    44819  100.00%
+   1997     4        0.0000   173        2.0000        0.0000    47581  100.00%
+Elapsed time = 33.06 sec. (61004.43 ticks, tree = 0.05 MB, solutions = 7)
+   2002     9        0.0000   115        2.0000        0.0000    51126  100.00%
+   2009    15        0.0000    18        2.0000        0.0000    53886  100.00%
+   2012    14        0.0000   156        2.0000        0.0000    56696  100.00%
+   2022    18       -0.0000    57        2.0000        0.0000    62685  100.00%
+   2034    23        0.0000    33        2.0000        0.0000    65603  100.00%
+   2045    26        cutoff              2.0000        0.0000    68403  100.00%
+   2059    30       -0.0000    62        2.0000        0.0000    72586  100.00%
+   2071    36        0.0000    46        2.0000        0.0000    77935  100.00%
+   2083    39       -0.0000    26        2.0000        0.0000    80585  100.00%
+   2095    41        0.0000    50        2.0000        0.0000    86040  100.00%
+Elapsed time = 38.64 sec. (71648.60 ticks, tree = 0.74 MB, solutions = 7)
+   2104    41       -0.0000    54        2.0000        0.0000    89836  100.00%
+   2116    45        0.0000    47        2.0000        0.0000    93124  100.00%
+   2125    48        0.0000    93        2.0000        0.0000    97680  100.00%
+   2137    43       -0.0000    59        2.0000        0.0000   105698  100.00%
+   2147    45        0.0000    74        2.0000        0.0000   109370  100.00%
+   2161    51        0.0000    31        2.0000        0.0000   113551  100.00%
+   2182    64        0.0000    49        2.0000        0.0000   116658  100.00%
+   2199    68       -0.0000    48        2.0000        0.0000   119072  100.00%
+   2225    78        1.0000    53        2.0000        0.0000   122799  100.00%
+   2245    69    infeasible              2.0000        0.0000   131110  100.00%
+Elapsed time = 44.27 sec. (81985.83 ticks, tree = 1.39 MB, solutions = 7)
+   2270    78        cutoff              2.0000        0.0000   133470  100.00%
+   2293    77        cutoff              2.0000        0.0000   134332  100.00%
+   2322    80    infeasible              2.0000        0.0000   136164  100.00%
+   2346    92        0.0000    44        2.0000        0.0000   140766  100.00%
+   2361    81        0.0000    69        2.0000        0.0000   149239  100.00%
+   2375    86       -0.0000    62        2.0000        0.0000   156924  100.00%
+   2388    95        0.0000    40        2.0000        0.0000   162705  100.00%
+   2400   100        0.0000    42        2.0000        0.0000   166592  100.00%
+   2424   110        0.0000    46        2.0000        0.0000   169950  100.00%
+   2452   127       -0.0000    40        2.0000        0.0000   172020  100.00%
+Elapsed time = 49.53 sec. (91745.79 ticks, tree = 2.56 MB, solutions = 7)
+   2484   133        0.0000    42        2.0000        0.0000   174213  100.00%
+   2513   144        0.0000    60        2.0000        0.0000   176391  100.00%
+   2542   143        0.0000    20        2.0000        0.0000   179977  100.00%
+   2570   156        0.0000    21        2.0000        0.0000   182799  100.00%
+   2592   157        0.0000    18        2.0000        0.0000   186435  100.00%
+   2615   165        0.0000    20        2.0000        0.0000   189919  100.00%
+   2643   175        1.0000     6        2.0000        0.0000   192492  100.00%
+   2674   162        0.0000    23        2.0000        0.0000   198263  100.00%
+   2700   170        0.0000    22        2.0000        0.0000   201624  100.00%
+   2731   165       -0.0000    76        2.0000        0.0000   204724  100.00%
+Elapsed time = 54.34 sec. (101737.97 ticks, tree = 3.44 MB, solutions = 7)
+   2760   174        0.0000    53        2.0000        0.0000   208881  100.00%
+   2782   184        0.0000    54        2.0000        0.0000   212676  100.00%
+   2817   168        cutoff              2.0000        0.0000   217765  100.00%
+   2846   163        cutoff              2.0000        0.0000   224220  100.00%
+   2873   184        1.0000    13        2.0000        0.0000   225275  100.00%
+   2890   190        0.0000    43        2.0000        0.0000   229203  100.00%
+   2917   204        0.0000    26        2.0000        0.0000   231141  100.00%
+   2941   216       -0.0000    38        2.0000        0.0000   234907  100.00%
+   2965   230    infeasible              2.0000        0.0000   237378  100.00%
+   2988   240        0.0000    21        2.0000        0.0000   242074  100.00%
+Elapsed time = 59.20 sec. (111664.14 ticks, tree = 5.18 MB, solutions = 7)
+   3019   246        0.0000    28        2.0000        0.0000   244497  100.00%
+   3037   256        0.0000    31        2.0000        0.0000   249148  100.00%
+   3068   263       -0.0000    31        2.0000        0.0000   253294  100.00%
+   3100   285        0.0000    18        2.0000        0.0000   255476  100.00%
+   3150   303        0.0000    39        2.0000        0.0000   258028  100.00%
+   3182   313        0.0000    12        2.0000        0.0000   261293  100.00%
+   3204   313       -0.0000    20        2.0000        0.0000   265548  100.00%
+   3228   314        0.0000    44        2.0000        0.0000   269591  100.00%
+   3245   325        0.0000    54        2.0000        0.0000   274222  100.00%
+   3267   339        0.0000    36        2.0000        0.0000   276279  100.00%
+Elapsed time = 64.28 sec. (121451.15 ticks, tree = 7.09 MB, solutions = 7)
+   3302   352        0.0000    32        2.0000        0.0000   279700  100.00%
+   3332   368        0.0000    22        2.0000        0.0000   282096  100.00%
+   3354   374        0.0000    25        2.0000        0.0000   287723  100.00%
+   3390   380    infeasible              2.0000        0.0000   290936  100.00%
+   3422   376       -0.0000    40        2.0000        0.0000   295745  100.00%
+   3455   397       -0.0000    15        2.0000        0.0000   299262  100.00%
+   3486   401        0.0000    17        2.0000        0.0000   303714  100.00%
+   3493   400        0.0000    25        2.0000        0.0000   305385  100.00%
+   3497   404        0.0000    29        2.0000        0.0000   305828  100.00%
+   3558   411        0.0000    21        2.0000        0.0000   311866  100.00%
+Elapsed time = 70.78 sec. (134312.50 ticks, tree = 8.79 MB, solutions = 7)
+   3655   414        0.0000    18        2.0000        0.0000   321874  100.00%
+   3748   413       -0.0000    24        2.0000        0.0000   335339  100.00%
+   3838   401        0.0000    26        2.0000        0.0000   341993  100.00%
+   3866   391    infeasible              2.0000        0.0000   345105  100.00%
+   3890   385        1.0000    43        2.0000        0.0000   348261  100.00%
+   3913   398        0.0000    24        2.0000        0.0000   351430  100.00%
+   3965   412       -0.0000    23        2.0000        0.0000   357147  100.00%
+   4090   452        cutoff              2.0000        0.0000   366458  100.00%
+   4181   482        0.0000    46        2.0000        0.0000   372259  100.00%
+   4288   463        0.0000    27        2.0000        0.0000   380299  100.00%
+Elapsed time = 90.69 sec. (173771.65 ticks, tree = 10.19 MB, solutions = 7)
+   4372   453       -0.0000    20        2.0000        0.0000   387962  100.00%
+   4463   457        0.0000    39        2.0000        0.0000   396611  100.00%
+   4565   458        0.0000    18        2.0000        0.0000   405954  100.00%
+*  4593+  403                            1.0000        0.0000           100.00%
+*  4593+    0                            0.0000        0.0000             0.00%
+
+Cover cuts applied:  49
+Mixed integer rounding cuts applied:  1
+
+Root node processing (before b&c):
+  Real time             =    5.06 sec. (7794.82 ticks)
+Sequential b&c:
+  Real time             =   94.61 sec. (181194.10 ticks)
+                          ------------
+Total (root+branch&cut) =   99.67 sec. (188988.92 ticks)
+Version identifier: 22.1.0.0 | 2022-03-09 | 1a383f8ce
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_Threads                                 1
+CPXPARAM_RandomSeed                              19
+CPXPARAM_TimeLimit                               1698.6974661999848
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+CPXPARAM_MIP_Tolerances_MIPGap                   0
+CPXPARAM_MIP_Tolerances_Integrality              1e-08
+Tried aggregator 3 times.
+MIP Presolve eliminated 1863 rows and 11389 columns.
+MIP Presolve modified 105 coefficients.
+Aggregator did 1483 substitutions.
+Reduced MIP has 3212 rows, 26552 columns, and 82132 nonzeros.
+Reduced MIP has 26552 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.09 sec. (129.02 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+Reduced MIP has 3212 rows, 26552 columns, and 82132 nonzeros.
+Reduced MIP has 26552 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.03 sec. (54.91 ticks)
+Probing fixed 101 vars, tightened 0 bounds.
+Probing time = 0.28 sec. (322.51 ticks)
+Clique table members: 50031.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: none, using 1 thread.
+Root relaxation solution time = 1.66 sec. (3027.75 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+      0     0        0.0000   958                      0.0000    10092         
+*     0+    0                            0.0000        0.0000             0.00%
+      0     0        cutoff              0.0000        0.0000    10092    0.00%
+Elapsed time = 3.77 sec. (6595.36 ticks, tree = 0.01 MB, solutions = 1)
+
+Root node processing (before b&c):
+  Real time             =    3.78 sec. (6596.48 ticks)
+Sequential b&c:
+  Real time             =    0.00 sec. (0.00 ticks)
+                          ------------
+Total (root+branch&cut) =    3.78 sec. (6596.48 ticks)

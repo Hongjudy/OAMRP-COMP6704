@@ -1,0 +1,10 @@
+﻿algorithm,status,code,seconds,nodes,bound,gap,objective,validation,solution_file,total_seconds,first_feasible_seconds,iterations,cuts,case,strategy,capacity,result_dir
+CB_Strong_C1,proven optimal,,1.9219999995548278,13712,50.0,0.0,50,True,CB_Strong_C1.json,2.906712400028482,2.904187999898568,36,35,Small_01,Strong,1,Small_01\Strong\C1
+CB_Enhanced_VI4_C1,proven optimal,,0.03100000019185245,0,50.0,0.0,50,True,CB_Enhanced_VI4_C1.json,0.059813000028952956,0.05886300001293421,1,0,Small_01,Enhanced_VI4,1,Small_01\Enhanced_VI4\C1
+CB_Enhanced_VI4_Early_C1,proven optimal,,0.01600000006146729,0,50,0.0,50,True,CB_Enhanced_VI4_Early_C1.json,0.05837940005585551,0.056512400042265654,1,0,Small_01,Enhanced_VI4_Early,1,Small_01\Enhanced_VI4_Early\C1
+CB_Strong_C1,proven optimal,,4.169999999459833,29510,50.0,0.0,50,True,CB_Strong_C1.json,5.693124499870464,5.691627099877223,57,56,Small_02,Strong,1,Small_02\Strong\C1
+CB_Enhanced_VI4_C1,proven optimal,,0.03100000019185245,0,50.0,0.0,50,True,CB_Enhanced_VI4_C1.json,0.06635950016789138,0.06543980003334582,1,0,Small_02,Enhanced_VI4,1,Small_02\Enhanced_VI4\C1
+CB_Enhanced_VI4_Early_C1,proven optimal,,0.0,0,50,0.0,50,True,CB_Enhanced_VI4_Early_C1.json,0.06527719995938241,0.06326330010779202,1,0,Small_02,Enhanced_VI4_Early,1,Small_02\Enhanced_VI4_Early\C1
+CB_Strong_C1,proven optimal,,17.32899999944493,112842,50.0,0.0,50,True,CB_Strong_C1.json,20.44331209990196,20.441768100019544,106,105,Small_03,Strong,1,Small_03\Strong\C1
+CB_Enhanced_VI4_C1,proven optimal,,0.030999999726191163,0,50.0,0.0,50,True,CB_Enhanced_VI4_C1.json,0.08397809998132288,0.0830131999682635,1,0,Small_03,Enhanced_VI4,1,Small_03\Enhanced_VI4\C1
+CB_Enhanced_VI4_Early_C1,proven optimal,,0.030000000027939677,0,50,0.0,50,True,CB_Enhanced_VI4_Early_C1.json,0.08163689984939992,0.07951779989525676,1,0,Small_03,Enhanced_VI4_Early,1,Small_03\Enhanced_VI4_Early\C1

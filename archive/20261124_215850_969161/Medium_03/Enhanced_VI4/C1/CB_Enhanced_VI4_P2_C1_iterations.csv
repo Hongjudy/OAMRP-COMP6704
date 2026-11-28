@@ -1,0 +1,2 @@
+﻿iteration,mp_status,mp_seconds,mp_code,sp_code,mp_budget,lower_bound,mp_objective,sp_status,sp_seconds,cut,cuts,incumbent,elapsed
+1,integer optimal solution,0.375,101,101,3599.7936069001444,10,10.0,integer optimal solution,0.1559999999590218,none,0,10,0.8870840000454336

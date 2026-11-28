@@ -1,0 +1,3 @@
+﻿algorithm,status,code,seconds,nodes,bound,gap,objective,validation,solution_file,total_seconds,first_feasible_seconds,iterations,cuts,case,strategy,capacity,result_dir
+CB_Enhanced_VI4_C3,"SP time limit exceeded, no integer solution",,3593.2660000000615,7391,0.0,,,False,,3606.090997700114,,1,0,XL_01,Enhanced_VI4,3,XL_01\Enhanced_VI4\C3
+CB_Enhanced_VI4_Early_C3,"SP time limit exceeded, no integer solution",,3575.2340000001714,7820,9.094947017729282e-13,0.9999999999999858,64,True,CB_Enhanced_VI4_Early_C3.json,3600.373438999988,349.89939210005105,2,0,XL_01,Enhanced_VI4_Early,3,XL_01\Enhanced_VI4_Early\C3

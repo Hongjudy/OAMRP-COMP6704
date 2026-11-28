@@ -1,0 +1,3 @@
+﻿iteration,mp_status,mp_seconds,mp_code,sp_code,mp_budget,lower_bound,mp_objective,sp_status,sp_seconds,cut,cuts,incumbent,elapsed
+1,time limit exceeded,300.01600000006147,107,101,300,0.0,1.0,integer optimal solution,2.125,search strictly better integer objective,0,1,304.0923801001627
+2,integer optimal solution,10.734000000171363,101,101,1435.9076186998282,0,0.0,integer optimal solution,3.5629999998491257,none,0,0,320.1305607999675

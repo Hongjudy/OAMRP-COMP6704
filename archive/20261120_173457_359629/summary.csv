@@ -1,0 +1,7 @@
+﻿algorithm,status,code,seconds,nodes,bound,gap,objective,validation,solution_file,total_seconds,iterations,cuts,case,strategy,capacity,result_dir
+CB_Strong_C1,"SP time limit exceeded, no integer solution",,1582.6460000000661,30442,0.0,,,False,,1801.5580587000586,141,140,Large_01,Strong,1,Large_01\Strong\C1
+CB_Enhanced_VI4_C1,proven optimal,,1694.420999999973,52674,0.0,0.0,0,True,CB_Enhanced_VI4_C1.json,1698.0701790000312,1,0,Large_01,Enhanced_VI4,1,Large_01\Enhanced_VI4\C1
+CB_Strong_C1,"SP time limit exceeded, no integer solution",,1750.376000000164,99988,0.0,,,False,,1801.2711312000174,39,38,Large_02,Strong,1,Large_02\Strong\C1
+CB_Enhanced_VI4_C1,"SP time limit exceeded, no integer solution",,1798.9220000000205,20582,0.0,,,False,,1801.3246390999993,1,0,Large_02,Enhanced_VI4,1,Large_02\Enhanced_VI4\C1
+CB_Strong_C1,"SP time limit exceeded, no integer solution",,1747.0180000001565,95748,0.0,,,False,,1801.4299731999636,41,40,Large_03,Strong,1,Large_03\Strong\C1
+CB_Enhanced_VI4_C1,proven optimal,,1543.484000000055,11596,0.0,0.0,0,True,CB_Enhanced_VI4_C1.json,1546.5803949000547,1,0,Large_03,Enhanced_VI4,1,Large_03\Enhanced_VI4\C1

@@ -1,0 +1,1194 @@
+Version identifier: 22.1.0.0 | 2022-03-09 | 1a383f8ce
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_Threads                                 1
+CPXPARAM_RandomSeed                              19
+CPXPARAM_TimeLimit                               300
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+CPXPARAM_MIP_Tolerances_MIPGap                   0
+CPXPARAM_MIP_Tolerances_Integrality              1e-08
+Tried aggregator 2 times.
+MIP Presolve eliminated 376 rows and 655 columns.
+MIP Presolve modified 19488 coefficients.
+Aggregator did 39 substitutions.
+Reduced MIP has 2125 rows, 14391 columns, and 465820 nonzeros.
+Reduced MIP has 14124 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.39 sec. (631.51 ticks)
+Found incumbent of value 30.000000 after 0.42 sec. (688.61 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+Reduced MIP has 2125 rows, 14391 columns, and 465820 nonzeros.
+Reduced MIP has 14124 binaries, 267 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.17 sec. (247.47 ticks)
+Probing fixed 54 vars, tightened 3554 bounds.
+Probing time = 0.94 sec. (1659.11 ticks)
+Cover probing fixed 0 vars, tightened 115 bounds.
+Clique table members: 236577.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: none, using 1 thread.
+Root relaxation solution time = 0.28 sec. (541.26 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                           30.0000  -548349.0000              --- 
+      0     0        0.0000   166       30.0000        0.0000     2272  100.00%
+Detecting symmetries...
+      0     2        0.0000    38       30.0000        0.0000     2272  100.00%
+Elapsed time = 3.61 sec. (6417.64 ticks, tree = 0.01 MB, solutions = 1)
+     10    12        0.0000    77       30.0000        0.0000     2757  100.00%
+     21    15    infeasible             30.0000        0.0000     3332  100.00%
+     29    17    infeasible             30.0000        0.0000     5709  100.00%
+     30    18        0.0000   179       30.0000        0.0000     5852  100.00%
+     35    19        0.0000   177       30.0000        0.0000     7086  100.00%
+     44    24    infeasible             30.0000        0.0000     9043  100.00%
+     52    26    infeasible             30.0000        0.0000    11505  100.00%
+     53    27        0.0000   168       30.0000        0.0000    11566  100.00%
+     54    26    infeasible             30.0000        0.0000    16804  100.00%
+     60    30        0.0000   176       30.0000        0.0000    19982  100.00%
+Elapsed time = 6.36 sec. (11853.50 ticks, tree = 0.17 MB, solutions = 1)
+*    90+   42                           20.0000        0.0000           100.00%
+    107    55        0.0000   148       20.0000        0.0000    25704  100.00%
+    140    88        0.0000   147       20.0000        0.0000    25944  100.00%
+*   190+  126                           13.0000        0.0000           100.00%
+    250   178        0.0000   152       13.0000        0.0000    29137  100.00%
+    320   228       -0.0000   146       13.0000        0.0000    30823  100.00%
+    406   286        0.0000   144       13.0000        0.0000    33512  100.00%
+*   490+  346                            4.0000        0.0000           100.00%
+    500   350        0.0000   143        4.0000        0.0000    36622  100.00%
+    585   383        0.0000   146        4.0000        0.0000    41815  100.00%
+*   660+  424                            3.0000        0.0000           100.00%
+    666   426        0.0000    94        3.0000        0.0000    47398  100.00%
+    745   451    infeasible              3.0000        0.0000    56080  100.00%
+    803   471        0.0000    65        3.0000        0.0000    62225  100.00%
+Elapsed time = 11.34 sec. (22471.96 ticks, tree = 4.33 MB, solutions = 5)
+    882   502        0.0000    90        3.0000        0.0000    69738  100.00%
+    958   524    infeasible              3.0000        0.0000    77731  100.00%
+   1027   535    infeasible              3.0000        0.0000    86845  100.00%
+   1043   519    infeasible              3.0000        0.0000    91611  100.00%
+   1083   479    infeasible              3.0000        0.0000   105086  100.00%
+   1129   433    infeasible              3.0000        0.0000   116828  100.00%
+   1190   412        cutoff              3.0000        0.0000   127726  100.00%
+   1310   518        0.0000   192        3.0000        0.0000   130717  100.00%
+   1434   642       -0.0000   228        3.0000        0.0000   132688  100.00%
+
+Performing restart 1
+
+Repeating presolve.
+Tried aggregator 1 time.
+MIP Presolve eliminated 88 rows and 209 columns.
+MIP Presolve modified 687385 coefficients.
+Reduced MIP has 2037 rows, 14181 columns, and 186951 nonzeros.
+Reduced MIP has 13954 binaries, 227 generals, 0 SOSs, and 0 indicators.
+Presolve time = 1.80 sec. (2189.39 ticks)
+Tried aggregator 1 time.
+MIP Presolve eliminated 6 rows and 13 columns.
+MIP Presolve modified 4724 coefficients.
+Reduced MIP has 2031 rows, 14168 columns, and 185493 nonzeros.
+Reduced MIP has 13942 binaries, 226 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.25 sec. (324.04 ticks)
+Represolve time = 2.61 sec. (3304.38 ticks)
+   1475     0        0.0000   164        3.0000       Cuts: 4   139987  100.00%
+   1475     0        0.0000   203        3.0000       Cuts: 7   141810  100.00%
+   1475     0       -0.0000   134        3.0000      Cuts: 13   143166  100.00%
+   1475     0        0.0000   193        3.0000       Cuts: 7   144711  100.00%
+   1475     0        0.0000   195        3.0000      Cuts: 12   146080  100.00%
+   1475     0       -0.0000   185        3.0000       Cuts: 7   146893  100.00%
+   1475     0       -0.0000   221        3.0000       Cuts: 3   147391  100.00%
+   1475     2        0.0000    38        3.0000        0.0000   147391  100.00%
+Elapsed time = 36.52 sec. (71196.67 ticks, tree = 0.01 MB, solutions = 5)
+   1477     4        0.0000    30        3.0000        0.0000   149001  100.00%
+   1479     6        0.0000    37        3.0000        0.0000   151430  100.00%
+   1481     8        0.0000   108        3.0000        0.0000   157347  100.00%
+   1483    10        0.0000   135        3.0000        0.0000   158661  100.00%
+   1486    13        0.0000   230        3.0000        0.0000   159420  100.00%
+   1490    15       -0.0000   115        3.0000        0.0000   161876  100.00%
+   1494    19        0.0000   113        3.0000        0.0000   163848  100.00%
+   1497    20        0.0000   119        3.0000        0.0000   164629  100.00%
+   1499    22        0.0000   109        3.0000        0.0000   168326  100.00%
+   1501    24        0.0000   131        3.0000        0.0000   170669  100.00%
+Elapsed time = 41.52 sec. (83783.10 ticks, tree = 0.19 MB, solutions = 5)
+   1504    25    infeasible              3.0000        0.0000   173508  100.00%
+   1506    25    infeasible              3.0000        0.0000   175352  100.00%
+   1510    25    infeasible              3.0000        0.0000   180763  100.00%
+   1514    25    infeasible              3.0000        0.0000   186129  100.00%
+   1517    26        0.0000   122        3.0000        0.0000   188719  100.00%
+   1519    26        0.0000   126        3.0000        0.0000   192819  100.00%
+   1524    25    infeasible              3.0000        0.0000   196291  100.00%
+   1528    25    infeasible              3.0000        0.0000   201310  100.00%
+   1534    27       -0.0000   120        3.0000        0.0000   203422  100.00%
+   1540    27    infeasible              3.0000        0.0000   206271  100.00%
+Elapsed time = 46.20 sec. (95396.93 ticks, tree = 0.22 MB, solutions = 5)
+   1550    27    infeasible              3.0000        0.0000   208592  100.00%
+   1558    27    infeasible              3.0000        0.0000   211701  100.00%
+   1574    27    infeasible              3.0000        0.0000   215186  100.00%
+   1581    28        0.0000   127        3.0000        0.0000   218048  100.00%
+   1589    28        0.0000   128        3.0000        0.0000   221259  100.00%
+   1600    27    infeasible              3.0000        0.0000   225304  100.00%
+   1612    27    infeasible              3.0000        0.0000   228976  100.00%
+   1619    28        0.0000   123        3.0000        0.0000   230248  100.00%
+   1630    27    infeasible              3.0000        0.0000   233694  100.00%
+   1638    27    infeasible              3.0000        0.0000   236513  100.00%
+Elapsed time = 50.38 sec. (105459.08 ticks, tree = 0.22 MB, solutions = 5)
+   1650    27    infeasible              3.0000        0.0000   240519  100.00%
+   1653    26        cutoff              3.0000        0.0000   241409  100.00%
+   1656    23        cutoff              3.0000        0.0000   242955  100.00%
+   1657    24       -0.0000    44        3.0000        0.0000   243229  100.00%
+   1658    25        0.0000    88        3.0000        0.0000   244356  100.00%
+   1659    26        0.0000   174        3.0000        0.0000   246702  100.00%
+   1662    25        0.0000    12        3.0000        0.0000   248064  100.00%
+   1663    26       -0.0000    48        3.0000        0.0000   251790  100.00%
+   1665    28        0.0000    16        3.0000        0.0000   251959  100.00%
+   1667    28        0.0000    27        3.0000        0.0000   252574  100.00%
+Elapsed time = 58.55 sec. (120986.17 ticks, tree = 0.21 MB, solutions = 5)
+   1668    29       -0.0000   151        3.0000        0.0000   254854  100.00%
+   1669    30        0.0000    38        3.0000        0.0000   255118  100.00%
+   1670    31        0.0000    61        3.0000        0.0000   257413  100.00%
+   1671    32        0.0000    33        3.0000        0.0000   257760  100.00%
+   1675    36        0.0000    66        3.0000        0.0000   258557  100.00%
+   1677    36    infeasible              3.0000        0.0000   262607  100.00%
+   1679    36    infeasible              3.0000        0.0000   267707  100.00%
+   1681    36        0.0000    78        3.0000        0.0000   271304  100.00%
+   1683    38       -0.0000    73        3.0000        0.0000   274272  100.00%
+   1685    40       -0.0000   141        3.0000        0.0000   276402  100.00%
+Elapsed time = 65.39 sec. (135494.69 ticks, tree = 0.29 MB, solutions = 5)
+   1689    40        cutoff              3.0000        0.0000   279026  100.00%
+   1691    40        0.0000    49        3.0000        0.0000   280779  100.00%
+   1693    42        0.0000    45        3.0000        0.0000   282312  100.00%
+   1694    43        0.0000    56        3.0000        0.0000   283294  100.00%
+   1697    44        0.0000   124        3.0000        0.0000   288827  100.00%
+   1702    47        0.0000   159        3.0000        0.0000   291313  100.00%
+   1705    46        0.0000    95        3.0000        0.0000   295377  100.00%
+   1706    47       -0.0000   168        3.0000        0.0000   298523  100.00%
+   1708    49        0.0000   102        3.0000        0.0000   300559  100.00%
+   1716    51        cutoff              3.0000        0.0000   306592  100.00%
+Elapsed time = 71.66 sec. (148810.18 ticks, tree = 0.37 MB, solutions = 5)
+   1718    51       -0.0000    24        3.0000        0.0000   308409  100.00%
+   1719    52       -0.0000   256        3.0000        0.0000   314362  100.00%
+   1722    55        0.0000   101        3.0000        0.0000   318853  100.00%
+   1723    56       -0.0000    64        3.0000        0.0000   321695  100.00%
+   1727    60       -0.0000    97        3.0000        0.0000   322826  100.00%
+   1735    66       -0.0000    71        3.0000        0.0000   323667  100.00%
+   1737    64        cutoff              3.0000        0.0000   327017  100.00%
+   1738    65        0.0000    78        3.0000        0.0000   331878  100.00%
+   1739    66        0.0000    66        3.0000        0.0000   332387  100.00%
+   1744    67    infeasible              3.0000        0.0000   340952  100.00%
+Elapsed time = 81.72 sec. (170758.59 ticks, tree = 0.48 MB, solutions = 5)
+   1749    68        0.0000    90        3.0000        0.0000   349594  100.00%
+   1766    77    infeasible              3.0000        0.0000   361159  100.00%
+   1775    82       -0.0000   100        3.0000        0.0000   368101  100.00%
+   1807    84    infeasible              3.0000        0.0000   378824  100.00%
+   1858    85       -0.0000   113        3.0000        0.0000   389107  100.00%
+   1897    84       -0.0000   126        3.0000        0.0000   401453  100.00%
+   1913    96       -0.0000    54        3.0000        0.0000   406386  100.00%
+   1927    96    infeasible              3.0000        0.0000   416842  100.00%
+   1986   105       -0.0000    81        3.0000        0.0000   423718  100.00%
+   2145   124        0.0000   116        3.0000        0.0000   430651  100.00%
+Elapsed time = 104.73 sec. (218583.38 ticks, tree = 0.86 MB, solutions = 5)
+   2157   128        0.0000   101        3.0000        0.0000   438105  100.00%
+   2166   133        0.0000   137        3.0000        0.0000   451410  100.00%
+   2186   139        0.0000   123        3.0000        0.0000   455707  100.00%
+   2197   136        0.0000    59        3.0000        0.0000   463272  100.00%
+   2226   145        0.0000    70        3.0000        0.0000   477911  100.00%
+   2245   156        0.0000   156        3.0000        0.0000   493023  100.00%
+   2251   156       -0.0000   131        3.0000        0.0000   497122  100.00%
+   2290   181        0.0000   125        3.0000        0.0000   511027  100.00%
+   2300   181        0.0000   200        3.0000        0.0000   516088  100.00%
+   2320   185        0.0000    77        3.0000        0.0000   520393  100.00%
+Elapsed time = 131.45 sec. (263619.23 ticks, tree = 1.27 MB, solutions = 5)
+   2337   194        0.0000   125        3.0000        0.0000   526684  100.00%
+   2379   216        0.0000    48        3.0000        0.0000   535391  100.00%
+   2387   216        cutoff              3.0000        0.0000   540337  100.00%
+   2421   224       -0.0000    97        3.0000        0.0000   552069  100.00%
+   2431   232       -0.0000   161        3.0000        0.0000   562101  100.00%
+   2449   241       -0.0000   152        3.0000        0.0000   567706  100.00%
+   2459   244        0.0000   161        3.0000        0.0000   573683  100.00%
+   2480   247        cutoff              3.0000        0.0000   580147  100.00%
+   2494   253        0.0000    77        3.0000        0.0000   587084  100.00%
+   2521   268       -0.0000   131        3.0000        0.0000   597925  100.00%
+Elapsed time = 155.56 sec. (304536.65 ticks, tree = 1.87 MB, solutions = 5)
+   2556   273       -0.0000   153        3.0000        0.0000   609307  100.00%
+   2598   291        cutoff              3.0000        0.0000   622121  100.00%
+   2618   307        0.0000   191        3.0000        0.0000   634047  100.00%
+   2647   312        0.0000    37        3.0000        0.0000   646617  100.00%
+   2658   317    infeasible              3.0000        0.0000   659156  100.00%
+   2679   332    infeasible              3.0000        0.0000   667284  100.00%
+   2705   336        1.0000   101        3.0000        0.0000   674621  100.00%
+   2733   348    infeasible              3.0000        0.0000   685515  100.00%
+   2782   353        1.0000    26        3.0000        0.0000   700078  100.00%
+   2838   353        1.0000    57        3.0000        0.0000   716290  100.00%
+Elapsed time = 177.67 sec. (344597.06 ticks, tree = 2.54 MB, solutions = 5)
+   2894   357        1.0000    21        3.0000        0.0000   730867  100.00%
+   2961   356    infeasible              3.0000        0.0000   747619  100.00%
+   3012   363       -0.0000    53        3.0000        0.0000   762996  100.00%
+   3059   376        cutoff              3.0000        0.0000   773769  100.00%
+   3069   378        0.0000   105        3.0000        0.0000   775355  100.00%
+   3075   378    infeasible              3.0000        0.0000   781511  100.00%
+   3103   394        0.0000    52        3.0000        0.0000   789365  100.00%
+   3119   400        0.0000    94        3.0000        0.0000   794847  100.00%
+   3149   402        1.0000   134        3.0000        0.0000   806667  100.00%
+   3208   415        1.0000    42        3.0000        0.0000   819166  100.00%
+Elapsed time = 200.92 sec. (385650.14 ticks, tree = 3.00 MB, solutions = 5)
+   3266   421    infeasible              3.0000        0.0000   832734  100.00%
+   3290   433       -0.0000    91        3.0000        0.0000   841789  100.00%
+   3324   443        cutoff              3.0000        0.0000   855105  100.00%
+   3344   448        0.6250   154        3.0000        0.0000   863678  100.00%
+   3442   477        2.0000     6        3.0000        0.0000   877401  100.00%
+   3471   478        0.0000   149        3.0000        0.0000   887905  100.00%
+   3497   480        2.8642   161        3.0000        0.0000   900898  100.00%
+   3516   485        0.0000   132        3.0000        0.0000   908035  100.00%
+   3526   486       -0.0000   127        3.0000        0.0000   916020  100.00%
+   3559   503    infeasible              3.0000        0.0000   927213  100.00%
+Elapsed time = 225.27 sec. (429026.95 ticks, tree = 3.69 MB, solutions = 5)
+   3578   504        0.0000   141        3.0000        0.0000   936217  100.00%
+   3617   533        0.0000   136        3.0000        0.0000   946991  100.00%
+   3631   525       -0.0000   169        3.0000        0.0000   957550  100.00%
+   3684   546        1.0000    43        3.0000        0.0000   968376  100.00%
+   3733   555       -0.0000    84        3.0000        0.0000   981685  100.00%
+   3748   560        0.0000    69        3.0000        0.0000   993128  100.00%
+   3762   564        0.0000    64        3.0000        0.0000  1003173  100.00%
+   3776   572        0.0000   164        3.0000        0.0000  1013381  100.00%
+   3805   575        cutoff              3.0000        0.0000  1029098  100.00%
+   3814   578        cutoff              3.0000        0.0000  1034645  100.00%
+Elapsed time = 248.56 sec. (470561.03 ticks, tree = 4.24 MB, solutions = 5)
+   3824   584        0.0000    95        3.0000        0.0000  1045456  100.00%
+   3855   593       -0.0000   115        3.0000        0.0000  1053065  100.00%
+   3879   613        0.0000   106        3.0000        0.0000  1061659  100.00%
+   3908   622        cutoff              3.0000        0.0000  1075711  100.00%
+   3920   622       -0.0000   135        3.0000        0.0000  1086601  100.00%
+   3942   624        cutoff              3.0000        0.0000  1098394  100.00%
+   3960   634    infeasible              3.0000        0.0000  1109016  100.00%
+   3975   639        0.0000   143        3.0000        0.0000  1113510  100.00%
+   4009   639    infeasible              3.0000        0.0000  1125493  100.00%
+   4029   641    infeasible              3.0000        0.0000  1132703  100.00%
+Elapsed time = 274.69 sec. (519410.12 ticks, tree = 4.69 MB, solutions = 5)
+   4164   644       -0.0000   151        3.0000        0.0000  1134043  100.00%
+   4171   639       -0.0000   149        3.0000        0.0000  1145605  100.00%
+   4180   638        0.0000   143        3.0000        0.0000  1153552  100.00%
+   4219   659       -0.0000   137        3.0000        0.0000  1162415  100.00%
+   4254   658        0.0000   128        3.0000        0.0000  1172728  100.00%
+   4289   661    infeasible              3.0000        0.0000  1178512  100.00%
+   4297   655        0.0000   175        3.0000        0.0000  1186259  100.00%
+   4318   670       -0.0000   155        3.0000        0.0000  1193710  100.00%
+   4366   696        1.0000    51        3.0000        0.0000  1203630  100.00%
+   4407   705        0.0000   164        3.0000        0.0000  1214881  100.00%
+Elapsed time = 298.81 sec. (562332.89 ticks, tree = 5.13 MB, solutions = 5)
+
+Cover cuts applied:  51
+Gomory fractional cuts applied:  1
+
+Root node processing (before b&c):
+  Real time             =    3.58 sec. (6386.15 ticks)
+Sequential b&c:
+  Real time             =  296.44 sec. (557986.40 ticks)
+                          ------------
+Total (root+branch&cut) =  300.02 sec. (564372.55 ticks)
+Version identifier: 22.1.0.0 | 2022-03-09 | 1a383f8ce
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_Threads                                 1
+CPXPARAM_RandomSeed                              19
+CPXPARAM_TimeLimit                               1498.4347555998247
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+CPXPARAM_MIP_Tolerances_MIPGap                   0
+CPXPARAM_MIP_Tolerances_Integrality              1e-08
+Tried aggregator 2 times.
+MIP Presolve eliminated 1501 rows and 8598 columns.
+MIP Presolve modified 70 coefficients.
+Aggregator did 1600 substitutions.
+Reduced MIP has 3457 rows, 31370 columns, and 97241 nonzeros.
+Reduced MIP has 31370 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.08 sec. (122.03 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+Reduced MIP has 3457 rows, 31370 columns, and 97241 nonzeros.
+Reduced MIP has 31370 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.05 sec. (67.53 ticks)
+Probing fixed 49 vars, tightened 0 bounds.
+Probing time = 0.23 sec. (296.90 ticks)
+Clique table members: 58845.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: none, using 1 thread.
+Root relaxation solution time = 2.13 sec. (4470.25 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+      0     0        0.0000   982                      0.0000    12071         
+*     0+    0                            0.0000        0.0000             0.00%
+      0     0        cutoff              0.0000        0.0000    12071    0.00%
+Elapsed time = 4.31 sec. (8442.97 ticks, tree = 0.01 MB, solutions = 1)
+
+Root node processing (before b&c):
+  Real time             =    4.31 sec. (8444.16 ticks)
+Sequential b&c:
+  Real time             =    0.00 sec. (0.00 ticks)
+                          ------------
+Total (root+branch&cut) =    4.31 sec. (8444.16 ticks)
+Version identifier: 22.1.0.0 | 2022-03-09 | 1a383f8ce
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_Threads                                 1
+CPXPARAM_RandomSeed                              19
+CPXPARAM_TimeLimit                               1433.6515981999692
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+CPXPARAM_MIP_Tolerances_MIPGap                   0
+CPXPARAM_MIP_Tolerances_Integrality              1e-08
+Warning:  No solution found from 5 MIP starts.
+Retaining values of one MIP start for possible repair.
+Tried aggregator 2 times.
+MIP Presolve eliminated 376 rows and 655 columns.
+MIP Presolve modified 19488 coefficients.
+Aggregator did 39 substitutions.
+Reduced MIP has 2126 rows, 14391 columns, and 479446 nonzeros.
+Reduced MIP has 14124 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.42 sec. (769.11 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+Reduced MIP has 2126 rows, 14391 columns, and 479446 nonzeros.
+Reduced MIP has 14124 binaries, 267 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.16 sec. (254.68 ticks)
+Probing fixed 54 vars, tightened 3525 bounds.
+Probing time = 0.91 sec. (1639.44 ticks)
+Cover probing fixed 0 vars, tightened 111 bounds.
+Clique table members: 243521.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: none, using 1 thread.
+Root relaxation solution time = 0.33 sec. (614.19 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+      0     0        0.0000   169                      0.0000     2425         
+      0     0       -0.0000   146                  MIRcuts: 1     2442         
+      0     0       -0.0000   202                     Cuts: 6     2524         
+Repair heuristic found nothing.
+Detecting symmetries...
+      0     2        0.0000    13                      0.0000     2524         
+Elapsed time = 7.77 sec. (14844.80 ticks, tree = 0.01 MB, solutions = 0)
+     12    10    infeasible                            0.0000     4508         
+     14    10    infeasible                            0.0000     4661         
+     18    12    infeasible                            0.0000     8208         
+     25    13    infeasible                            0.0000    11918         
+     27    13    infeasible                            0.0000    14577         
+     28    14        0.0000   186                      0.0000    14638         
+     43    13    infeasible                            0.0000    15307         
+     58    14       -0.0000   196                      0.0000    16201         
+     67    13    infeasible                            0.0000    18694         
+    100    22    infeasible                            0.0000    26382         
+Elapsed time = 10.53 sec. (20567.84 ticks, tree = 0.13 MB, solutions = 0)
+    129    41       -0.0000   175                      0.0000    28805         
+    138    44    infeasible                            0.0000    36887         
+    140    42    infeasible                            0.0000    36908         
+    180    58    infeasible                            0.0000    40758         
+    184    60       -0.0000   200                      0.0000    41665         
+    237    65    infeasible                            0.0000    48325         
+    332    82    infeasible                            0.0000    50116         
+    340    82        0.0000   130                      0.0000    52201         
+    400   128        1.0000   101                      0.0000    55127         
+
+Performing restart 1
+
+Repeating presolve.
+Tried aggregator 2 times.
+MIP Presolve eliminated 98 rows and 212 columns.
+MIP Presolve modified 697143 coefficients.
+Aggregator did 1 substitutions.
+Reduced MIP has 2027 rows, 14177 columns, and 198175 nonzeros.
+Reduced MIP has 13950 binaries, 227 generals, 0 SOSs, and 0 indicators.
+Presolve time = 2.11 sec. (2736.01 ticks)
+Tried aggregator 2 times.
+MIP Presolve eliminated 10 rows and 41 columns.
+MIP Presolve modified 5231 coefficients.
+Aggregator did 2 substitutions.
+Reduced MIP has 2015 rows, 14134 columns, and 196630 nonzeros.
+Reduced MIP has 13909 binaries, 225 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.59 sec. (748.89 ticks)
+Represolve time = 3.34 sec. (4346.00 ticks)
+    491     0        0.0000   227                    Cuts: 10    64320         
+    491     0       -0.0000   147                    Cuts: 14    64799         
+    491     0        0.0000   127                    Cuts: 12    65102         
+    491     0        0.0000   197                    Cuts: 32    67820         
+    491     0        0.0000    44                    Cuts: 13    68955         
+    491     0       -0.0000   157                     Cuts: 7    69712         
+    491     0       -0.0000   241                     Cuts: 7    70866         
+    491     2        0.0000    68                      0.0000    70866         
+Elapsed time = 34.80 sec. (65992.05 ticks, tree = 0.01 MB, solutions = 0)
+    493     4       -0.0000    67                      0.0000    74878         
+    495     6       -0.0000    68                      0.0000    77662         
+    498     9       -0.0000    35                      0.0000    81716         
+    500     9       -0.0000   191                      0.0000    84096         
+    502     9    infeasible                            0.0000    87330         
+    506    13        0.0000   151                      0.0000    90458         
+    513    14    infeasible                            0.0000    95632         
+    519    16        0.0000    96                      0.0000    99725         
+    527    16    infeasible                            0.0000   103397         
+    529    16        0.0000     8                      0.0000   105356         
+Elapsed time = 41.41 sec. (77572.60 ticks, tree = 0.14 MB, solutions = 0)
+    531    16       -0.0000    45                      0.0000   108916         
+    533    18       -0.0000   192                      0.0000   112460         
+    534    19       -0.0000   116                      0.0000   116481         
+    538    23       -0.0000   114                      0.0000   118791         
+    542    25        0.0000   106                      0.0000   122074         
+    547    30       -0.0000   128                      0.0000   124063         
+    552    33        0.0000   133                      0.0000   127240         
+    562    35        0.0000    46                      0.0000   129360         
+    569    34    infeasible                            0.0000   133156         
+    575    34        0.0000    90                      0.0000   137190         
+Elapsed time = 47.23 sec. (87966.23 ticks, tree = 0.50 MB, solutions = 0)
+    581    34       -0.0000    89                      0.0000   141131         
+    586    33    infeasible                            0.0000   145482         
+    591    34        0.0000    88                      0.0000   149540         
+    597    34       -0.0000    86                      0.0000   152567         
+    605    34    infeasible                            0.0000   157251         
+    613    34    infeasible                            0.0000   162158         
+    623    36    infeasible                            0.0000   166515         
+    631    36        0.0000   144                      0.0000   168734         
+    640    35    infeasible                            0.0000   172640         
+    651    36        0.0000   153                      0.0000   176297         
+Elapsed time = 53.19 sec. (99353.42 ticks, tree = 0.54 MB, solutions = 0)
+    662    37       -0.0000   138                      0.0000   180736         
+    673    40        0.0000   132                      0.0000   184071         
+    682    41        0.0000   151                      0.0000   187337         
+    690    45       -0.0000   132                      0.0000   189420         
+    698    49       -0.0000   136                      0.0000   192619         
+    706    49    infeasible                            0.0000   197727         
+    710    49    infeasible                            0.0000   202881         
+    713    50        0.0000    60                      0.0000   205990         
+    718    47       -0.0000   108                      0.0000   208613         
+    719    48        0.0000    93                      0.0000   209079         
+Elapsed time = 59.97 sec. (111601.98 ticks, tree = 0.79 MB, solutions = 0)
+    722    51        0.0000   137                      0.0000   209403         
+    726    53       -0.0000   127                      0.0000   210388         
+    730    51        0.0000    57                      0.0000   212594         
+    732    53        0.0000   119                      0.0000   214105         
+    735    56        0.0000   101                      0.0000   214396         
+    738    59        0.0000   128                      0.0000   214405         
+    740    59        0.0000   158                      0.0000   215510         
+    743    62        0.0000   149                      0.0000   215673         
+    745    64       -0.0000   154                      0.0000   215833         
+    749    64        0.0000   132                      0.0000   216419         
+Elapsed time = 67.08 sec. (124343.70 ticks, tree = 1.17 MB, solutions = 0)
+    757    66       -0.0000   104                      0.0000   217852         
+    772    71        0.0000   147                      0.0000   228518         
+    773    72       -0.0000   104                      0.0000   229541         
+    775    74        0.0000   142                      0.0000   231092         
+    778    77        0.0000    55                      0.0000   238511         
+    782    75        0.0000   117                      0.0000   244253         
+    785    78       -0.0000   207                      0.0000   245885         
+    794    79    infeasible                            0.0000   248645         
+    798    75    infeasible                            0.0000   252296         
+    800    73    infeasible                            0.0000   257793         
+Elapsed time = 75.55 sec. (139668.41 ticks, tree = 1.41 MB, solutions = 0)
+    801    74        0.0000   171                      0.0000   263608         
+    803    76        0.0000   149                      0.0000   266182         
+    804    77        0.0000   150                      0.0000   270974         
+    806    79        0.0000   119                      0.0000   271756         
+    808    81        0.0000   125                      0.0000   275162         
+    811    84       -0.0000   113                      0.0000   276780         
+    817    90        0.0000    54                      0.0000   278454         
+    826    93        0.0000    34                      0.0000   282353         
+    830    95        0.0000    88                      0.0000   283853         
+    833    96        0.0000    63                      0.0000   285123         
+Elapsed time = 83.50 sec. (153906.11 ticks, tree = 1.85 MB, solutions = 0)
+    842    97       -0.0000    16                      0.0000   289353         
+    848    97    infeasible                            0.0000   293115         
+    853    98    infeasible                            0.0000   295858         
+    860    99    infeasible                            0.0000   299692         
+    869   100    infeasible                            0.0000   305409         
+    876   101    infeasible                            0.0000   309499         
+    882   103        0.0000    25                      0.0000   312030         
+    895   106    infeasible                            0.0000   316879         
+    907   108    infeasible                            0.0000   320774         
+    937   126        0.0000    32                      0.0000   328339         
+Elapsed time = 90.56 sec. (167532.40 ticks, tree = 2.53 MB, solutions = 0)
+    961   138    infeasible                            0.0000   338341         
+    990   167        0.0000    95                      0.0000   343895         
+   1013   182       -0.0000    62                      0.0000   355897         
+   1028   187        0.0000    69                      0.0000   367366         
+   1062   209        0.0000    71                      0.0000   379504         
+   1082   213       -0.0000    69                      0.0000   391488         
+   1106   221    infeasible                            0.0000   402607         
+   1137   238        0.0000    55                      0.0000   414520         
+   1175   246        0.0000    31                      0.0000   429711         
+   1205   260    infeasible                            0.0000   440783         
+Elapsed time = 112.33 sec. (208691.80 ticks, tree = 5.49 MB, solutions = 0)
+   1252   289    infeasible                            0.0000   448050         
+   1269   296        2.0000   116                      0.0000   451272         
+   1308   303       -0.0000   120                      0.0000   461445         
+   1343   318        0.0000   146                      0.0000   471409         
+   1365   320       -0.0000   118                      0.0000   487343         
+   1405   342       -0.0000   136                      0.0000   498327         
+   1435   336        0.0000    53                      0.0000   514465         
+
+Performing restart 2
+
+Repeating presolve.
+Tried aggregator 1 time.
+Reduced MIP has 2015 rows, 14134 columns, and 196630 nonzeros.
+Reduced MIP has 13909 binaries, 225 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.17 sec. (202.48 ticks)
+Tried aggregator 1 time.
+Reduced MIP has 2015 rows, 14134 columns, and 196630 nonzeros.
+Reduced MIP has 13909 binaries, 225 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.14 sec. (205.65 ticks)
+Represolve time = 0.77 sec. (854.33 ticks)
+   1473     0       -0.0000   257                     Cuts: 4   527929         
+   1473     0        0.0000   214                     Cuts: 7   529172         
+   1473     0        0.0000   205                     Cuts: 6   530247         
+   1473     0        0.0000   209                     Cuts: 9   531818         
+   1473     0        0.0000   147                   Covers: 1   532019         
+   1473     0        0.0000   155                     Cuts: 4   532101         
+   1473     0        0.0000   169                     Cuts: 4   534717         
+   1473     0        0.0000    33                     Cuts: 6   535845         
+   1473     0        0.0000   131                     Cuts: 3   536995         
+   1473     0        0.0000   250                     Cuts: 6   539289         
+   1473     2        0.0000   142                      0.0000   539289         
+   1481     6       -0.0000   103                      0.0000   554174         
+   1491    10        0.0000    38                      0.0000   565130         
+Elapsed time = 215.84 sec. (418294.14 ticks, tree = 0.11 MB, solutions = 0)
+   1498    11       -0.0000    43                      0.0000   573747         
+   1499    12       -0.0000    30                      0.0000   573757         
+   1505    16        0.0000   110                      0.0000   588213         
+   1510    21       -0.0000   213                      0.0000   596180         
+   1517    28       -0.0000   131                      0.0000   602898         
+   1519    28        0.0000    51                      0.0000   604583         
+   1530    29    infeasible                            0.0000   613886         
+   1535    30        0.0000    95                      0.0000   626202         
+   1539    32    infeasible                            0.0000   634647         
+   1543    36        0.0000    32                      0.0000   641842         
+Elapsed time = 240.83 sec. (467123.62 ticks, tree = 0.48 MB, solutions = 0)
+   1548    39        0.0000   146                      0.0000   655896         
+   1554    41        0.0000    37                      0.0000   663831         
+   1565    42    infeasible                            0.0000   672347         
+   1574    43    infeasible                            0.0000   689902         
+   1576    43        0.0000   135                      0.0000   693797         
+   1582    47        0.0000    49                      0.0000   706811         
+   1586    51        0.0000    64                      0.0000   716295         
+   1593    58       -0.0000    74                      0.0000   722898         
+   1601    64        0.0000   110                      0.0000   734780         
+   1609    68        0.0000    95                      0.0000   742724         
+Elapsed time = 265.08 sec. (513305.69 ticks, tree = 1.06 MB, solutions = 0)
+   1626    73        1.0000    41                      0.0000   753949         
+   1640    77        0.0000   138                      0.0000   762719         
+   1644    77        0.0000    82                      0.0000   765250         
+   1646    79        0.0000    63                      0.0000   766741         
+   1655    88        0.0000    55                      0.0000   770608         
+   1679    90    infeasible                            0.0000   781426         
+   1690   101        0.0000   116                      0.0000   789578         
+   1708   115        0.0000   122                      0.0000   796269         
+   1723   114        0.0000   129                      0.0000   802735         
+   1738   123        0.0000    72                      0.0000   806780         
+Elapsed time = 288.02 sec. (555868.72 ticks, tree = 2.32 MB, solutions = 0)
+   1753   136        0.0000   104                      0.0000   814279         
+   1759   136        0.0000    65                      0.0000   818047         
+   1761   138        0.0000    63                      0.0000   820150         
+   1779   154        0.0000   169                      0.0000   826411         
+   1801   154        0.0000   131                      0.0000   832268         
+   1824   161       -0.0000   129                      0.0000   840331         
+   1827   160        0.0000   131                      0.0000   842426         
+   1840   163       -0.0000   129                      0.0000   856366         
+   1849   168        0.0000   131                      0.0000   858167         
+   1865   178        0.0000    72                      0.0000   866134         
+Elapsed time = 314.16 sec. (606471.80 ticks, tree = 3.52 MB, solutions = 0)
+   1878   181        0.0000   146                      0.0000   876225         
+   1895   188    infeasible                            0.0000   881507         
+   1909   192        0.0000   161                      0.0000   890305         
+   1932   199    infeasible                            0.0000   900572         
+   1950   201        0.0000    70                      0.0000   911673         
+   1955   200        0.0000   115                      0.0000   920375         
+   1974   209        0.0000   101                      0.0000   928563         
+   1985   214        0.0000    91                      0.0000   937603         
+   1999   228        0.0000   173                      0.0000   944507         
+   2009   234       -0.0000    66                      0.0000   949740         
+Elapsed time = 336.89 sec. (648377.00 ticks, tree = 4.78 MB, solutions = 0)
+   2023   246        0.0000    75                      0.0000   956898         
+   2039   254    infeasible                            0.0000   970910         
+   2051   264        0.0000    50                      0.0000   972878         
+   2071   278    infeasible                            0.0000   979564         
+   2087   290        0.0000   113                      0.0000   984934         
+   2104   295    infeasible                            0.0000   994285         
+   2127   310        0.0000   163                      0.0000   999685         
+   2153   316       -0.0000   145                      0.0000  1007935         
+   2177   320       -0.0000   151                      0.0000  1017227         
+   2202   319    infeasible                            0.0000  1028277         
+Elapsed time = 358.44 sec. (688391.44 ticks, tree = 6.69 MB, solutions = 0)
+   2229   324        0.0000   155                      0.0000  1035940         
+   2256   329       -0.0000   113                      0.0000  1044325         
+   2266   329    infeasible                            0.0000  1054645         
+   2275   328        0.0000   154                      0.0000  1057015         
+   2301   346       -0.0000   154                      0.0000  1062935         
+   2327   364        0.0000    88                      0.0000  1068386         
+   2346   379        0.0000   160                      0.0000  1075538         
+   2361   392       -0.0000   135                      0.0000  1083701         
+   2382   407       -0.0000   150                      0.0000  1090810         
+   2403   410        0.0000   143                      0.0000  1102315         
+Elapsed time = 380.42 sec. (729514.21 ticks, tree = 8.69 MB, solutions = 0)
+   2420   421        0.0000   205                      0.0000  1110554         
+   2435   430        0.0000   154                      0.0000  1117458         
+   2458   445    infeasible                            0.0000  1124180         
+   2480   463        0.0000   156                      0.0000  1131321         
+   2503   456        0.0000   148                      0.0000  1144771         
+   2518   471       -0.0000   181                      0.0000  1151016         
+   2538   491        0.0000   138                      0.0000  1155089         
+   2558   511        0.0000    33                      0.0000  1161053         
+   2572   507        0.0000    52                      0.0000  1167792         
+   2593   514       -0.0000   203                      0.0000  1176470         
+Elapsed time = 402.14 sec. (770367.59 ticks, tree = 11.02 MB, solutions = 0)
+   2613   534       -0.0000   132                      0.0000  1181848         
+   2644   545        0.0000    36                      0.0000  1190205         
+   2659   556        0.0000    92                      0.0000  1196925         
+   2674   549        0.0000   149                      0.0000  1212512         
+   2688   561       -0.0000    69                      0.0000  1219701         
+   2701   566       -0.0000   112                      0.0000  1228674         
+   2713   576        0.0000   163                      0.0000  1236413         
+   2730   593        0.0000   216                      0.0000  1243545         
+   2746   605        0.0000   121                      0.0000  1254330         
+   2762   615        0.0000    36                      0.0000  1260442         
+Elapsed time = 425.16 sec. (813182.33 ticks, tree = 13.23 MB, solutions = 0)
+   2784   621    infeasible                            0.0000  1271976         
+   2810   639        1.0000    29                      0.0000  1278909         
+   2825   640       -0.0000    30                      0.0000  1288877         
+   2840   629    infeasible                            0.0000  1305682         
+   2857   644        0.0000    30                      0.0000  1313305         
+   2868   647        0.0000   178                      0.0000  1322597         
+   2893   672        0.0000   116                      0.0000  1326020         
+   2915   688    infeasible                            0.0000  1336009         
+   2922   683       -0.0000    45                      0.0000  1348230         
+   2947   680    infeasible                            0.0000  1367578         
+Elapsed time = 447.13 sec. (855086.61 ticks, tree = 14.73 MB, solutions = 0)
+   2952   675    infeasible                            0.0000  1378655         
+   2955   678       -0.0000   229                      0.0000  1381458         
+   2966   687       -0.0000   181                      0.0000  1388990         
+   2973   684    infeasible                            0.0000  1400699         
+   2989   670        0.0000   104                      0.0000  1416158         
+   3024   691        0.0000   112                      0.0000  1424741         
+   3049   714        0.0000    75                      0.0000  1430043         
+   3068   725       -0.0000    72                      0.0000  1438704         
+   3082   733        0.0000    88                      0.0000  1446993         
+   3098   739        0.0000   112                      0.0000  1455654         
+Elapsed time = 468.72 sec. (897557.13 ticks, tree = 16.08 MB, solutions = 0)
+   3111   752        0.0000   161                      0.0000  1465566         
+   3132   755       -0.0000   153                      0.0000  1474227         
+   3152   759        0.0000   145                      0.0000  1483514         
+   3166   773        0.0000   121                      0.0000  1489365         
+   3179   780        1.0000    24                      0.0000  1498038         
+   3205   796        0.0000    37                      0.0000  1505909         
+   3223   806       -0.0000   151                      0.0000  1512729         
+   3256   813    infeasible                            0.0000  1526936         
+   3270   815        0.0000    53                      0.0000  1532333         
+   3288   809        0.0000   105                      0.0000  1545999         
+Elapsed time = 489.72 sec. (937401.46 ticks, tree = 17.58 MB, solutions = 0)
+   3301   810       -0.0000   187                      0.0000  1551730         
+   3320   825        0.0000   130                      0.0000  1559450         
+   3345   804    infeasible                            0.0000  1573530         
+   3359   796       -0.0000   198                      0.0000  1583620         
+   3378   797    infeasible                            0.0000  1594960         
+   3396   813        0.0000   108                      0.0000  1599577         
+   3417   828        0.0000   221                      0.0000  1606734         
+   3436   843        0.0000   176                      0.0000  1614729         
+   3449   856        0.0000   200                      0.0000  1622452         
+   3468   859    infeasible                            0.0000  1634016         
+Elapsed time = 510.22 sec. (977189.00 ticks, tree = 18.71 MB, solutions = 0)
+   3483   866        0.0000   116                      0.0000  1641279         
+   3503   884        0.0000   134                      0.0000  1647173         
+   3524   901        0.0000   105                      0.0000  1653515         
+   3543   908        0.0000   113                      0.0000  1662816         
+   3559   900    infeasible                            0.0000  1684386         
+   3569   902        1.0000    90                      0.0000  1694127         
+   3598   915        0.0000    51                      0.0000  1703114         
+   3611   920        0.0000    39                      0.0000  1713044         
+   3631   940        0.0000    64                      0.0000  1720902         
+   3644   947        0.0000    61                      0.0000  1730185         
+Elapsed time = 531.56 sec. (1018769.54 ticks, tree = 20.66 MB, solutions = 0)
+   3661   954        0.0000    80                      0.0000  1739747         
+   3676   965        0.0000   150                      0.0000  1749433         
+   3697   974       -0.0000    91                      0.0000  1757840         
+   3709   974    infeasible                            0.0000  1769611         
+   3726   971    infeasible                            0.0000  1781385         
+   3742   977        0.0000    51                      0.0000  1789836         
+   3756   975        0.0000    74                      0.0000  1799553         
+   3776   991        0.0000   108                      0.0000  1806176         
+   3796  1003        0.0000    80                      0.0000  1813696         
+   3812  1017        0.0000    65                      0.0000  1823250         
+Elapsed time = 552.81 sec. (1058838.17 ticks, tree = 22.21 MB, solutions = 0)
+   3824  1013    infeasible                            0.0000  1839524         
+   3831  1010        1.0000    70                      0.0000  1846147         
+   3875  1034        1.0000    87                      0.0000  1852722         
+   3912  1049        1.0000    88                      0.0000  1859356         
+   3957  1064        1.0000    92                      0.0000  1867762         
+   3995  1066    infeasible                            0.0000  1876487         
+   4039  1070        1.0000    93                      0.0000  1883553         
+   4061  1066        0.0000    71                      0.0000  1894405         
+   4082  1087       -0.0000   153                      0.0000  1901683         
+   4101  1088    infeasible                            0.0000  1916992         
+Elapsed time = 572.31 sec. (1097855.27 ticks, tree = 23.97 MB, solutions = 0)
+   4113  1092        0.0000   149                      0.0000  1922480         
+   4129  1094       -0.0000   122                      0.0000  1932895         
+   4149  1106        0.0000   148                      0.0000  1941116         
+   4163  1114    infeasible                            0.0000  1950622         
+   4183  1114    infeasible                            0.0000  1963519         
+   4201  1124        0.0000    55                      0.0000  1969241         
+   4217  1132       -0.0000    52                      0.0000  1979316         
+   4244  1149        0.0000   128                      0.0000  1986180         
+   4258  1155        0.0000    94                      0.0000  1997497         
+   4270  1159        0.0000    57                      0.0000  2008031         
+Elapsed time = 593.48 sec. (1137757.76 ticks, tree = 25.53 MB, solutions = 0)
+   4281  1164        0.0000   126                      0.0000  2016105         
+   4299  1174    infeasible                            0.0000  2027690         
+   4319  1156        0.0000   156                      0.0000  2042603         
+   4329  1164    infeasible                            0.0000  2052911         
+   4344  1167    infeasible                            0.0000  2066056         
+   4359  1160        0.0000    24                      0.0000  2075544         
+   4373  1156    infeasible                            0.0000  2090122         
+   4384  1161        0.0000    53                      0.0000  2100519         
+   4399  1170    infeasible                            0.0000  2111321         
+   4422  1185        0.0000   133                      0.0000  2118409         
+Elapsed time = 615.61 sec. (1179266.53 ticks, tree = 26.10 MB, solutions = 0)
+   4436  1189    infeasible                            0.0000  2128772         
+   4447  1184        1.0000    20                      0.0000  2140940         
+   4485  1220        1.0000    30                      0.0000  2145319         
+   4509  1236        0.0000    46                      0.0000  2152530         
+   4522  1237        0.0000   105                      0.0000  2165046         
+   4542  1253       -0.0000   127                      0.0000  2171730         
+   4565  1268        0.0000   161                      0.0000  2180693         
+   4585  1258    infeasible                            0.0000  2195790         
+   4599  1262        1.0000    86                      0.0000  2204570         
+   4621  1260    infeasible                            0.0000  2216415         
+Elapsed time = 636.52 sec. (1219503.29 ticks, tree = 27.90 MB, solutions = 0)
+   4644  1279        0.0000   122                      0.0000  2223720         
+   4660  1287        0.0000    25                      0.0000  2234946         
+   4669  1288        0.0000    37                      0.0000  2246928         
+   4683  1288    infeasible                            0.0000  2260119         
+   4701  1284        0.0000    84                      0.0000  2271483         
+   4733  1310        0.0000    82                      0.0000  2277487         
+   4751  1320        0.0000    71                      0.0000  2287460         
+   4764  1315        0.0000    81                      0.0000  2299332         
+   4789  1318    infeasible                            0.0000  2310438         
+   4812  1323       -0.0000    80                      0.0000  2318965         
+Elapsed time = 657.16 sec. (1259534.83 ticks, tree = 29.23 MB, solutions = 0)
+   4840  1345       -0.0000    77                      0.0000  2326275         
+   4857  1336       -0.0000   120                      0.0000  2337587         
+   4870  1337        0.0000    75                      0.0000  2349348         
+   4888  1339        0.0000   133                      0.0000  2359011         
+   4917  1362        0.0000    91                      0.0000  2364858         
+   4941  1372       -0.0000   107                      0.0000  2375026         
+   4968  1395       -0.0000    67                      0.0000  2382976         
+   4985  1390        0.0000    79                      0.0000  2395673         
+   5013  1412        0.0000   141                      0.0000  2402384         
+   5025  1402    infeasible                            0.0000  2415105         
+Elapsed time = 677.59 sec. (1300008.79 ticks, tree = 30.96 MB, solutions = 0)
+   5041  1412        0.0000    92                      0.0000  2422066         
+   5063  1432        0.0000   115                      0.0000  2428391         
+   5078  1447        0.0000    70                      0.0000  2435761         
+   5105  1470       -0.0000    97                      0.0000  2441670         
+   5131  1494       -0.0000    67                      0.0000  2448135         
+   5156  1519        0.0000   134                      0.0000  2455385         
+   5169  1522        0.0000   138                      0.0000  2465916         
+   5182  1533        0.0000   140                      0.0000  2475941         
+   5193  1534    infeasible                            0.0000  2489575         
+   5210  1547       -0.0000    54                      0.0000  2498894         
+Elapsed time = 698.14 sec. (1339867.94 ticks, tree = 34.07 MB, solutions = 0)
+   5221  1558        0.0000   147                      0.0000  2508365         
+   5248  1573        1.0000    41                      0.0000  2518273         
+   5283  1602        1.0000    39                      0.0000  2528574         
+   5307  1604        0.0000    42                      0.0000  2540400         
+   5328  1613        0.0000    40                      0.0000  2549907         
+   5349  1626        0.0000   147                      0.0000  2558420         
+   5363  1638    infeasible                            0.0000  2568498         
+   5379  1640    infeasible                            0.0000  2579173         
+   5393  1648       -0.0000   150                      0.0000  2588799         
+   5415  1668        0.0000   168                      0.0000  2596586         
+Elapsed time = 718.86 sec. (1379088.25 ticks, tree = 36.84 MB, solutions = 0)
+   5424  1669        0.0000   129                      0.0000  2608130         
+   5438  1671        0.0000    67                      0.0000  2618339         
+   5455  1686    infeasible                            0.0000  2627518         
+   5471  1690    infeasible                            0.0000  2639827         
+   5482  1699       -0.0000   128                      0.0000  2647335         
+   5494  1707       -0.0000   125                      0.0000  2656990         
+   5508  1705        0.0000   122                      0.0000  2666983         
+   5529  1716        0.0000    96                      0.0000  2676533         
+   5549  1722    infeasible                            0.0000  2687361         
+   5568  1729    infeasible                            0.0000  2697231         
+Elapsed time = 739.25 sec. (1418502.75 ticks, tree = 38.24 MB, solutions = 0)
+   5585  1734       -0.0000    95                      0.0000  2706442         
+   5599  1738       -0.0000   125                      0.0000  2718009         
+   5615  1740        0.0000   137                      0.0000  2728976         
+   5641  1754    infeasible                            0.0000  2736256         
+   5658  1763        1.0000    40                      0.0000  2749962         
+   5688  1781        1.0000    40                      0.0000  2758366         
+   5713  1796       -0.0000    81                      0.0000  2765670         
+   5726  1795        0.0000   115                      0.0000  2776408         
+   5750  1805        0.0000   149                      0.0000  2782281         
+   5776  1829       -0.0000   123                      0.0000  2789753         
+Elapsed time = 760.16 sec. (1459605.91 ticks, tree = 40.53 MB, solutions = 0)
+   5806  1853       -0.0000    80                      0.0000  2795732         
+   5834  1863       -0.0000   169                      0.0000  2803269         
+   5850  1875    infeasible                            0.0000  2813397         
+   5872  1895       -0.0000   130                      0.0000  2820615         
+   5895  1906        0.0000   177                      0.0000  2828279         
+   5917  1920       -0.0000   126                      0.0000  2837583         
+   5937  1932        0.0000   164                      0.0000  2846599         
+   5962  1939        0.0000   102                      0.0000  2857861         
+   5982  1957       -0.0000   154                      0.0000  2866018         
+   6004  1979        0.0000   162                      0.0000  2870792         
+Elapsed time = 780.34 sec. (1498872.57 ticks, tree = 43.92 MB, solutions = 0)
+   6021  1986        0.0000    55                      0.0000  2883380         
+   6032  1997        0.0000    77                      0.0000  2893853         
+   6047  1994        0.0000    35                      0.0000  2904285         
+   6076  2013        1.0000    20                      0.0000  2914371         
+   6098  1997    infeasible                            0.0000  2931482         
+   6115  2010        0.0000    54                      0.0000  2939393         
+   6134  2019       -0.0000    52                      0.0000  2949763         
+   6154  2029       -0.0000    75                      0.0000  2957989         
+   6176  2045    infeasible                            0.0000  2965739         
+   6198  2051        0.0000    82                      0.0000  2976045         
+Elapsed time = 800.63 sec. (1538749.06 ticks, tree = 45.68 MB, solutions = 0)
+   6212  2051    infeasible                            0.0000  2989753         
+   6227  2056        0.0000    76                      0.0000  2998654         
+   6254  2059    infeasible                            0.0000  3009006         
+   6273  2078        0.0000   139                      0.0000  3011844         
+   6298  2092        0.0000    72                      0.0000  3020339         
+   6315  2093        0.0000    42                      0.0000  3030882         
+   6347  2117        0.0000    77                      0.0000  3037006         
+   6374  2124       -0.0000    58                      0.0000  3048655         
+   6397  2129       -0.0000    63                      0.0000  3059174         
+   6413  2121        0.0000   154                      0.0000  3071190         
+Elapsed time = 821.69 sec. (1579476.74 ticks, tree = 47.26 MB, solutions = 0)
+   6429  2135       -0.0000   116                      0.0000  3080036         
+   6452  2132        0.0000    59                      0.0000  3090934         
+   6473  2141        0.0000   126                      0.0000  3099700         
+   6491  2147        0.0000   130                      0.0000  3109046         
+   6503  2149    infeasible                            0.0000  3121430         
+   6523  2145    infeasible                            0.0000  3133915         
+   6547  2161        0.0000    60                      0.0000  3140434         
+   6569  2181       -0.0000    69                      0.0000  3148900         
+   6585  2169    infeasible                            0.0000  3166549         
+   6594  2162        0.0000    76                      0.0000  3172344         
+Elapsed time = 842.36 sec. (1620142.62 ticks, tree = 48.13 MB, solutions = 0)
+   6604  2170       -0.0000    62                      0.0000  3184668         
+   6618  2162    infeasible                            0.0000  3198362         
+   6625  2161        0.0000    57                      0.0000  3206068         
+   6634  2154       -0.0000    65                      0.0000  3217018         
+   6656  2172        0.0000   170                      0.0000  3223831         
+   6673  2173    infeasible                            0.0000  3236086         
+   6692  2182    infeasible                            0.0000  3243209         
+   6708  2170    infeasible                            0.0000  3257374         
+   6720  2172        0.0000   135                      0.0000  3264754         
+   6740  2186    infeasible                            0.0000  3274086         
+Elapsed time = 862.72 sec. (1659432.41 ticks, tree = 48.69 MB, solutions = 0)
+   6748  2182        0.0000    49                      0.0000  3284422         
+   6777  2191        0.0000    64                      0.0000  3294401         
+   6796  2192    infeasible                            0.0000  3309911         
+   6810  2188       -0.0000   144                      0.0000  3318780         
+   6827  2187        0.0000    54                      0.0000  3328975         
+   6846  2182        0.0000   133                      0.0000  3343323         
+   6855  2189        0.0000   181                      0.0000  3351117         
+   6867  2195        0.0000    35                      0.0000  3361421         
+   6883  2201       -0.0000    68                      0.0000  3370672         
+   6897  2209       -0.0000   156                      0.0000  3380272         
+Elapsed time = 883.30 sec. (1699576.79 ticks, tree = 49.19 MB, solutions = 0)
+   6907  2219        0.0000   155                      0.0000  3389646         
+   6916  2214       -0.0000    70                      0.0000  3402889         
+   6932  2208    infeasible                            0.0000  3415054         
+   6949  2213    infeasible                            0.0000  3425389         
+   6967  2215        0.0000    33                      0.0000  3437077         
+   6990  2218        0.0000   127                      0.0000  3445301         
+   7011  2229        1.0000    43                      0.0000  3455500         
+   7029  2241        1.0000    29                      0.0000  3465360         
+   7057  2247       -0.0000   141                      0.0000  3477084         
+   7073  2247        0.0000    34                      0.0000  3489490         
+Elapsed time = 903.64 sec. (1740141.58 ticks, tree = 50.05 MB, solutions = 0)
+   7089  2255        0.0000   163                      0.0000  3499136         
+   7110  2274    infeasible                            0.0000  3506781         
+   7125  2287        1.0000    32                      0.0000  3514674         
+   7142  2270    infeasible                            0.0000  3529575         
+   7155  2273    infeasible                            0.0000  3540584         
+   7168  2274       -0.0000   139                      0.0000  3552833         
+   7187  2281        0.0000   152                      0.0000  3561676         
+   7203  2277       -0.0000    70                      0.0000  3573040         
+   7219  2285    infeasible                            0.0000  3584483         
+   7228  2280        0.0000    72                      0.0000  3594234         
+Elapsed time = 924.06 sec. (1780589.77 ticks, tree = 50.82 MB, solutions = 0)
+   7241  2275        0.0000    69                      0.0000  3606880         
+   7249  2275    infeasible                            0.0000  3621074         
+   7265  2275        0.0000    73                      0.0000  3630106         
+   7287  2295        0.0000   137                      0.0000  3636474         
+   7312  2308    infeasible                            0.0000  3645730         
+   7340  2318    infeasible                            0.0000  3655974         
+   7357  2311    infeasible                            0.0000  3671429         
+   7365  2315    infeasible                            0.0000  3677150         
+   7381  2317    infeasible                            0.0000  3685143         
+   7393  2317        0.0000   150                      0.0000  3694063         
+Elapsed time = 944.31 sec. (1819808.25 ticks, tree = 51.60 MB, solutions = 0)
+   7411  2319        0.0000    61                      0.0000  3707788         
+   7431  2331       -0.0000    58                      0.0000  3719257         
+   7451  2335    infeasible                            0.0000  3730687         
+   7468  2340        1.0000    41                      0.0000  3738541         
+   7479  2351        1.0000    20                      0.0000  3746833         
+   7492  2364        1.0000   124                      0.0000  3755508         
+   7507  2371    infeasible                            0.0000  3766022         
+   7520  2360        0.0000    58                      0.0000  3778118         
+   7530  2364       -0.0000    55                      0.0000  3789549         
+   7537  2365        0.0000   125                      0.0000  3801843         
+Elapsed time = 966.50 sec. (1862513.32 ticks, tree = 52.67 MB, solutions = 0)
+   7550  2368    infeasible                            0.0000  3816978         
+   7557  2373        0.0000   163                      0.0000  3822939         
+   7564  2378    infeasible                            0.0000  3834974         
+   7570  2376    infeasible                            0.0000  3848618         
+   7582  2382    infeasible                            0.0000  3859017         
+   7595  2391        0.0000   128                      0.0000  3869286         
+   7617  2405        0.0000   191                      0.0000  3876678         
+   7645  2423    infeasible                            0.0000  3884256         
+   7653  2417        1.0000    21                      0.0000  3895255         
+   7690  2450        1.0000    73                      0.0000  3901422         
+Elapsed time = 987.38 sec. (1903594.16 ticks, tree = 54.62 MB, solutions = 0)
+   7735  2483        0.0000   151                      0.0000  3910021         
+   7758  2504       -0.0000   121                      0.0000  3914603         
+   7773  2515        0.0000    96                      0.0000  3923572         
+   7802  2542        0.0000   181                      0.0000  3927422         
+   7833  2571        0.0000    47                      0.0000  3934296         
+   7865  2599    infeasible                            0.0000  3941733         
+   7890  2614       -0.0000    23                      0.0000  3950004         
+   7920  2638        0.0000   148                      0.0000  3956686         
+   7961  2679        0.0000   185                      0.0000  3959244         
+   7987  2701        0.0000   129                      0.0000  3965514         
+Elapsed time = 1007.03 sec. (1942578.63 ticks, tree = 60.09 MB, solutions = 0)
+   8018  2730       -0.0000    52                      0.0000  3972252         
+   8041  2739       -0.0000   155                      0.0000  3980682         
+   8076  2766       -0.0000    79                      0.0000  3988110         
+   8107  2791        0.0000    43                      0.0000  3995125         
+   8134  2804        0.0000    37                      0.0000  4004299         
+   8158  2828        0.0000    70                      0.0000  4010976         
+   8176  2842        0.0000    70                      0.0000  4020039         
+   8198  2838        1.0000    67                      0.0000  4039723         
+   8222  2862        1.0000   124                      0.0000  4044393         
+   8242  2876        0.0000    41                      0.0000  4051939         
+Elapsed time = 1027.61 sec. (1983654.91 ticks, tree = 64.02 MB, solutions = 0)
+   8273  2891       -0.0000    78                      0.0000  4061036         
+   8308  2924        0.0000   172                      0.0000  4062986         
+   8341  2957        0.0000    46                      0.0000  4067459         
+   8373  2977        0.0000   105                      0.0000  4078740         
+   8401  3003        0.0000    77                      0.0000  4085922         
+   8427  3027       -0.0000    94                      0.0000  4092283         
+   8457  3051        0.0000    55                      0.0000  4098154         
+   8488  3078        0.0000   165                      0.0000  4104621         
+   8509  3073    infeasible                            0.0000  4117413         
+   8524  3070        0.0000    37                      0.0000  4129187         
+Elapsed time = 1047.34 sec. (2023112.34 ticks, tree = 68.19 MB, solutions = 0)
+   8555  3099       -0.0000   108                      0.0000  4133856         
+   8582  3112    infeasible                            0.0000  4147958         
+   8595  3109        0.0000    24                      0.0000  4157193         
+   8626  3126        0.0000    61                      0.0000  4165351         
+   8655  3149       -0.0000    73                      0.0000  4171529         
+   8686  3152        0.0000    91                      0.0000  4185127         
+   8714  3180        0.0000   157                      0.0000  4189552         
+   8741  3197       -0.0000   132                      0.0000  4198443         
+   8759  3215        0.0000   175                      0.0000  4205338         
+   8779  3223        0.0000   109                      0.0000  4216835         
+Elapsed time = 1067.69 sec. (2062850.68 ticks, tree = 71.65 MB, solutions = 0)
+   8801  3245       -0.0000   153                      0.0000  4221693         
+   8814  3248       -0.0000    64                      0.0000  4238864         
+   8841  3273       -0.0000    95                      0.0000  4245148         
+   8885  3311        1.0000    24                      0.0000  4251804         
+   8913  3315        0.0000   122                      0.0000  4262846         
+   8935  3331        0.0000   183                      0.0000  4271850         
+   8959  3351        0.0000   140                      0.0000  4277525         
+   8972  3358    infeasible                            0.0000  4287250         
+   8986  3364    infeasible                            0.0000  4300133         
+   9011  3383        0.0000   112                      0.0000  4306686         
+Elapsed time = 1088.31 sec. (2104098.48 ticks, tree = 75.25 MB, solutions = 0)
+   9039  3403       -0.0000    98                      0.0000  4313890         
+   9070  3422       -0.0000    33                      0.0000  4322391         
+   9091  3421    infeasible                            0.0000  4332247         
+   9105  3431        1.0000    74                      0.0000  4339497         
+   9131  3453    infeasible                            0.0000  4347444         
+   9152  3468        1.0000    65                      0.0000  4354689         
+   9176  3486       -0.0000    69                      0.0000  4360745         
+   9206  3504    infeasible                            0.0000  4371886         
+   9214  3496    infeasible                            0.0000  4383996         
+   9225  3487    infeasible                            0.0000  4398574         
+Elapsed time = 1107.86 sec. (2143397.44 ticks, tree = 77.50 MB, solutions = 0)
+   9235  3479        0.0000    39                      0.0000  4407573         
+   9275  3509        1.0000   134                      0.0000  4414347         
+   9322  3552        0.0000   133                      0.0000  4420322         
+   9337  3551    infeasible                            0.0000  4430686         
+   9348  3548        0.0000   101                      0.0000  4441097         
+   9376  3562        1.0000    56                      0.0000  4451226         
+   9417  3593        1.0000   111                      0.0000  4457130         
+   9442  3600        0.0000    35                      0.0000  4465771         
+   9461  3599        0.0000    68                      0.0000  4478202         
+   9477  3605        0.0000    87                      0.0000  4486483         
+Elapsed time = 1128.59 sec. (2185978.38 ticks, tree = 80.28 MB, solutions = 0)
+   9503  3629        0.0000   166                      0.0000  4491284         
+   9513  3631        1.0000   172                      0.0000  4504339         
+   9561  3669        0.0000    72                      0.0000  4511235         
+   9590  3692        0.0000    41                      0.0000  4519363         
+   9617  3699    infeasible                            0.0000  4532196         
+   9624  3696        0.0000   176                      0.0000  4541799         
+   9643  3715       -0.0000   194                      0.0000  4549783         
+   9653  3719        0.0000   178                      0.0000  4559154         
+   9670  3734        1.2939    39                      0.0000  4567112         
+   9692  3744        0.0000   144                      0.0000  4575509         
+Elapsed time = 1148.33 sec. (2225810.94 ticks, tree = 83.19 MB, solutions = 0)
+   9717  3763        1.0000    96                      0.0000  4584458         
+   9774  3810        0.0000    84                      0.0000  4591182         
+   9791  3827        1.0000    72                      0.0000  4601660         
+   9809  3843        1.0000    38                      0.0000  4610197         
+   9825  3847        0.0000    75                      0.0000  4621054         
+   9835  3849    infeasible                            0.0000  4638566         
+   9840  3854        0.0000    91                      0.0000  4639715         
+   9854  3852        0.0000   142                      0.0000  4651529         
+   9874  3872        1.0000    23                      0.0000  4658693         
+   9889  3885        1.0000    21                      0.0000  4666463         
+Elapsed time = 1168.66 sec. (2267112.21 ticks, tree = 86.43 MB, solutions = 0)
+   9902  3894        1.0000   143                      0.0000  4674443         
+   9914  3906        1.0000   129                      0.0000  4682784         
+   9929  3919        1.0000   145                      0.0000  4692980         
+   9946  3930        1.0000    12                      0.0000  4702698         
+   9970  3940    infeasible                            0.0000  4713202         
+   9981  3945       -0.0000    90                      0.0000  4721718         
+  10006  3966       -0.0000    96                      0.0000  4729264         
+  10027  3977        0.0000    86                      0.0000  4739746         
+  10051  3999    infeasible                            0.0000  4749115         
+  10057  3995        0.0000    95                      0.0000  4758988         
+Elapsed time = 1189.27 sec. (2306413.88 ticks, tree = 88.90 MB, solutions = 0)
+  10067  3995        0.0000    85                      0.0000  4766007         
+  10085  3995       -0.0000    76                      0.0000  4778526         
+  10112  4016        1.0000   120                      0.0000  4786547         
+  10134  4032        1.0000   112                      0.0000  4794110         
+  10157  4049        1.0000    74                      0.0000  4803823         
+  10171  4043    infeasible                            0.0000  4829780         
+  10179  4037        0.0000    33                      0.0000  4837737         
+  10197  4037        0.0000   121                      0.0000  4848492         
+  10223  4055        1.0000    73                      0.0000  4855546         
+  10256  4086        1.0000   106                      0.0000  4861123         
+Elapsed time = 1211.08 sec. (2350380.84 ticks, tree = 90.89 MB, solutions = 0)
+  10281  4111        1.0000    30                      0.0000  4869334         
+  10307  4127        1.0000    69                      0.0000  4878486         
+  10320  4138        1.0000   108                      0.0000  4887806         
+  10332  4142        0.0000   125                      0.0000  4898030         
+  10356  4152        0.0000   113                      0.0000  4909767         
+  10377  4155    infeasible                            0.0000  4919374         
+  10390  4160        1.0000    62                      0.0000  4927650         
+  10410  4178        1.0000   111                      0.0000  4934519         
+  10426  4190        1.0000    31                      0.0000  4943191         
+  10442  4182    infeasible                            0.0000  4960283         
+Elapsed time = 1231.00 sec. (2390425.50 ticks, tree = 93.19 MB, solutions = 0)
+  10448  4184       -0.0000    71                      0.0000  4965830         
+  10458  4182        0.0000   118                      0.0000  4976402         
+  10474  4190        0.0000   132                      0.0000  4985303         
+  10490  4192        0.0000   104                      0.0000  4999391         
+  10506  4204    infeasible                            0.0000  5011701         
+  10515  4195    infeasible                            0.0000  5024444         
+  10531  4207        0.0000   119                      0.0000  5030313         
+  10550  4214        0.0000   105                      0.0000  5039399         
+  10568  4214    infeasible                            0.0000  5052821         
+  10580  4204       -0.0000    33                      0.0000  5064126         
+Elapsed time = 1251.38 sec. (2432040.12 ticks, tree = 93.70 MB, solutions = 0)
+  10601  4221        1.0000   117                      0.0000  5070573         
+  10629  4235    infeasible                            0.0000  5079363         
+  10644  4222        0.0000    61                      0.0000  5098247         
+  10663  4235        1.0000    16                      0.0000  5107250         
+  10680  4248        1.0414    41                      0.0000  5115508         
+  10700  4232        0.0000    50                      0.0000  5142266         
+  10717  4235        0.0000   194                      0.0000  5150578         
+  10734  4250        1.0000    97                      0.0000  5157822         
+  10757  4252    infeasible                            0.0000  5173710         
+  10776  4261    infeasible                            0.0000  5180892         
+Elapsed time = 1273.81 sec. (2477026.84 ticks, tree = 95.01 MB, solutions = 0)
+  10792  4263        0.0000    88                      0.0000  5193726         
+  10816  4267    infeasible                            0.0000  5205342         
+  10829  4268       -0.0000   141                      0.0000  5214187         
+  10847  4264       -0.0000    50                      0.0000  5229751         
+  10863  4276        1.0000   131                      0.0000  5238763         
+  10875  4288        1.0000   119                      0.0000  5246957         
+  10895  4302        1.0000   112                      0.0000  5255148         
+  10910  4315        1.0000   137                      0.0000  5264144         
+  10927  4316       -0.0000   111                      0.0000  5276716         
+  10944  4323        0.0000   125                      0.0000  5283376         
+Elapsed time = 1295.75 sec. (2519714.41 ticks, tree = 96.41 MB, solutions = 0)
+  10965  4342        0.0000   201                      0.0000  5289657         
+  10974  4349    infeasible                            0.0000  5301775         
+  10989  4360    infeasible                            0.0000  5307614         
+  11004  4373        1.0000    92                      0.0000  5315593         
+  11021  4384    infeasible                            0.0000  5325263         
+  11034  4393        1.0000    91                      0.0000  5333556         
+  11051  4400    infeasible                            0.0000  5344451         
+  11058  4393    infeasible                            0.0000  5354996         
+  11081  4406    infeasible                            0.0000  5363504         
+  11106  4423        1.0000   134                      0.0000  5371500         
+Elapsed time = 1316.69 sec. (2559878.31 ticks, tree = 98.70 MB, solutions = 0)
+  11139  4450        1.0000    42                      0.0000  5380815         
+  11163  4470        1.0000    89                      0.0000  5388067         
+  11179  4486        1.0000   122                      0.0000  5396091         
+  11198  4503    infeasible                            0.0000  5406624         
+  11216  4495       -0.0000    61                      0.0000  5424955         
+  11231  4502        0.0000   134                      0.0000  5434857         
+  11247  4518        1.0000    98                      0.0000  5441668         
+  11271  4540        1.0000   121                      0.0000  5448175         
+  11292  4551       -0.0000   150                      0.0000  5458110         
+  11309  4558        1.0000    75                      0.0000  5469237         
+Elapsed time = 1337.69 sec. (2601483.65 ticks, tree = 101.83 MB, solutions = 0)
+  11348  4587        1.0000   112                      0.0000  5475419         
+  11386  4612       -0.0000    38                      0.0000  5483170         
+  11400  4614        1.0000    53                      0.0000  5492478         
+  11417  4629        1.0000    17                      0.0000  5502778         
+  11438  4636        0.0000   208                      0.0000  5511229         
+  11460  4650       -0.0000    67                      0.0000  5518929         
+  11499  4681        1.0000    38                      0.0000  5524448         
+  11515  4689        1.0000    30                      0.0000  5532196         
+  11530  4690    infeasible                            0.0000  5543539         
+  11537  4687        0.0000    80                      0.0000  5550660         
+Elapsed time = 1357.44 sec. (2640780.88 ticks, tree = 104.84 MB, solutions = 0)
+  11561  4707        0.0000   148                      0.0000  5556394         
+  11575  4699    infeasible                            0.0000  5575185         
+  11582  4694        0.0000   196                      0.0000  5581013         
+  11603  4701        1.0000    41                      0.0000  5590988         
+  11639  4707    infeasible                            0.0000  5607761         
+  11643  4705       -0.0000   170                      0.0000  5612312         
+  11665  4705    infeasible                            0.0000  5625525         
+  11673  4707        0.0000    79                      0.0000  5634215         
+  11691  4717    infeasible                            0.0000  5642330         
+  11726  4732    infeasible                            0.0000  5655728         
+Elapsed time = 1377.27 sec. (2682135.31 ticks, tree = 105.91 MB, solutions = 0)
+  11735  4735        0.0000   117                      0.0000  5660846         
+  11745  4729    infeasible                            0.0000  5673355         
+  11750  4726        0.0000    75                      0.0000  5682432         
+  11770  4722       -0.0000   165                      0.0000  5696326         
+  11786  4716    infeasible                            0.0000  5712778         
+  11793  4709    infeasible                            0.0000  5721115         
+  11807  4723        0.0000    94                      0.0000  5723913         
+  11832  4742        1.0000    32                      0.0000  5732967         
+  11850  4752        1.0000    67                      0.0000  5741009         
+  11873  4771        1.0000    61                      0.0000  5747272         
+Elapsed time = 1398.00 sec. (2725333.44 ticks, tree = 106.77 MB, solutions = 0)
+  11886  4778    infeasible                            0.0000  5755985         
+  11908  4798        1.0000    60                      0.0000  5761942         
+  11941  4819        0.0000   136                      0.0000  5771895         
+  11961  4835        0.0000   116                      0.0000  5777875         
+  11973  4829    infeasible                            0.0000  5792785         
+  11993  4839       -0.0000   136                      0.0000  5801045         
+  12014  4836    infeasible                            0.0000  5815458         
+  12024  4828        0.0000    83                      0.0000  5827509         
+  12049  4845       -0.0000   138                      0.0000  5833919         
+  12068  4830        0.0000    76                      0.0000  5852862         
+Elapsed time = 1418.95 sec. (2768702.34 ticks, tree = 108.08 MB, solutions = 0)
+  12090  4822        0.0000    30                      0.0000  5867637         
+  12106  4822    infeasible                            0.0000  5878224         
+  12136  4852        1.0000    36                      0.0000  5880531         
+  12156  4864        0.0000    30                      0.0000  5889560         
+  12192  4888        1.0000    43                      0.0000  5896434         
+  12217  4895        1.0000    36                      0.0000  5906758         
+  12263  4913    infeasible                            0.0000  5919155         
+
+Cover cuts applied:  60
+Mixed integer rounding cuts applied:  6
+Gomory fractional cuts applied:  3
+
+Root node processing (before b&c):
+  Real time             =    7.75 sec. (14805.71 ticks)
+Sequential b&c:
+  Real time             = 1425.91 sec. (2783988.66 ticks)
+                          ------------
+Total (root+branch&cut) = 1433.66 sec. (2798794.37 ticks)

@@ -1,0 +1,29 @@
+{
+  "settings": {
+    "mp_branch": "P2",
+    "mp_first_seconds": 300,
+    "sp_reserve_seconds": 60,
+    "solver_limit": 3600,
+    "threads": 1,
+    "seed": 19,
+    "gap": 0.0,
+    "integrality_tolerance": 1e-08,
+    "log_level": 2,
+    "planning_horizon": 10080,
+    "turnaround_time": 35,
+    "maintenance_duration": 480,
+    "max_ground_time": 1440
+  },
+  "cases": [
+    "XL_01",
+    "XL_02",
+    "XL_03"
+  ],
+  "strategies": [
+    "Enhanced_VI4_Early"
+  ],
+  "capacities": [
+    3
+  ],
+  "cplex_package": "22.1.0.0"
+}

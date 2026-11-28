@@ -1,0 +1,2 @@
+﻿algorithm,status,code,seconds,nodes,bound,gap,objective,validation,solution_file,total_seconds,iterations,cuts,case,strategy,capacity,result_dir
+CB_Enhanced_C1,proven optimal,,1526.4889999999432,139799,10.0,0.0,10,True,CB_Enhanced_C1.json,1650.5673393000616,653,652,Medium_02,Enhanced,1,Medium_02\Enhanced\C1

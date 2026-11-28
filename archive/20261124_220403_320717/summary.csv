@@ -1,0 +1,2 @@
+﻿mp_branch,sp_branch,order_file,algorithm,status,code,objective,bound,gap,first_feasible_seconds,validation,solution_file,iterations,cuts,nodes,total_seconds,seconds,case,strategy,capacity,result_dir
+P1,Default,CB_Enhanced_VI4_P1_C3.ord,CB_Enhanced_VI4_P1_C3,"aborted, no integer solution",114,,0.0,,,False,,1,0,0,8.83575369999744,0.5930000001098961,XL_01,Enhanced_VI4,3,XL_01\Enhanced_VI4\C3

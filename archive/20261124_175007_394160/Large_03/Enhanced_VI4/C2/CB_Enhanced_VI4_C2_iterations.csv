@@ -1,0 +1,2 @@
+﻿iteration,mp_status,mp_seconds,lower_bound,mp_objective,sp_status,sp_seconds,cut,cuts,incumbent,elapsed
+1,time limit exceeded,1799.3289999999106,0.0,1.0,"time limit exceeded, no integer solution",0.01500000013038516,none,0,,1801.0020975000225

@@ -1,0 +1,5 @@
+﻿iteration,mp_status,mp_seconds,lower_bound,mp_objective,sp_status,sp_seconds,cut,cuts,incumbent,elapsed
+1,integer optimal solution,883.609000000055,0.0,0.0,integer infeasible,0.18700000003445894,coverage + labelled maintenance,1,,897.107352699968
+2,integer optimal solution,1980.1720000000205,0.0,0.0,integer infeasible,0.2029999999795109,coverage + labelled maintenance,2,,2886.4440138000064
+3,integer optimal solution,221.90599999995902,0.0,0.0,integer infeasible,0.2190000000409782,coverage + labelled maintenance,3,,3117.027865299955
+4,time limit exceeded,483.06200000003446,0.0,1.0,"time limit exceeded, no integer solution",0.015999999945051968,none,3,,3607.441904200008

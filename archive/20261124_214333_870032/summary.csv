@@ -1,0 +1,4 @@
+﻿mp_branch,sp_branch,order_file,algorithm,status,code,objective,bound,gap,first_feasible_seconds,validation,solution_file,iterations,cuts,nodes,total_seconds,seconds,case,strategy,capacity,result_dir
+P2,Default,CB_Enhanced_VI4_P2_C3.ord,CB_Enhanced_VI4_P2_C3,proven optimal,101,0,0,0.0,2288.4890318999533,True,CB_Enhanced_VI4_P2_C3.json,1,0,8120,2288.5386073999107,2265.8899999998976,XL_01,Enhanced_VI4,3,XL_01\Enhanced_VI4\C3
+P2,Default,CB_Enhanced_VI4_P2_C3.ord,CB_Enhanced_VI4_P2_C3,time limit,107,,9.094947017729282e-13,,,False,,1,0,1890,3607.8826649999246,3588.6410000000615,XL_02,Enhanced_VI4,3,XL_02\Enhanced_VI4\C3
+P2,Default,CB_Enhanced_VI4_P2_C3.ord,CB_Enhanced_VI4_P2_C3,time limit,107,,0.0,,,False,,1,0,1784,3608.307788199978,3589.4220000000205,XL_03,Enhanced_VI4,3,XL_03\Enhanced_VI4\C3

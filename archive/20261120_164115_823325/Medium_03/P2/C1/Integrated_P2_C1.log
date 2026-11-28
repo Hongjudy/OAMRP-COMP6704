@@ -1,0 +1,60 @@
+Version identifier: 22.1.0.0 | 2022-03-09 | 1a383f8ce
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_Threads                                 1
+CPXPARAM_RandomSeed                              2025
+CPXPARAM_TimeLimit                               1799.7997355000116
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+CPXPARAM_MIP_Tolerances_MIPGap                   0
+CPXPARAM_MIP_Tolerances_Integrality              1e-08
+Legacy callback                                  i
+Tried aggregator 4 times.
+MIP Presolve eliminated 406 rows and 2138 columns.
+MIP Presolve modified 1136 coefficients.
+Aggregator did 466 substitutions.
+Reduced MIP has 757 rows, 5192 columns, and 17203 nonzeros.
+Reduced MIP has 5192 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.03 sec. (43.06 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+Reduced MIP has 757 rows, 5192 columns, and 17203 nonzeros.
+Reduced MIP has 5192 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.02 sec. (10.88 ticks)
+Probing fixed 23 vars, tightened 0 bounds.
+Probing time = 0.03 sec. (32.63 ticks)
+Cover probing fixed 2 vars, tightened 0 bounds.
+Clique table members: 10998.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: none, using 1 thread.
+Root relaxation solution time = 0.14 sec. (255.95 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+      0     0       10.0000   386                     10.0000     2673         
+Detecting symmetries...
+      0     2       10.0000    49                     10.0000     2673         
+Elapsed time = 1.19 sec. (1912.43 ticks, tree = 0.01 MB, solutions = 0)
+*     8     2      integral     0       60.0000       10.0000     4438   83.33%
+     11     3       10.0000    37       60.0000       10.0000     4758   83.33%
+*    24     4      integral     0       14.0000       10.0000     6157   28.57%
+*    30+    7                           11.0000       10.0000             9.09%
+     30     9       10.0000    27       11.0000       10.0000     6296    9.09%
+     42     8       10.0000   137       11.0000       10.0000     7840    9.09%
+     48    14       10.0000    89       11.0000       10.0000    10134    9.09%
+     49    15       10.0000    47       11.0000       10.0000    13169    9.09%
+     52    18       10.0000    54       11.0000       10.0000    14395    9.09%
+     54    20       10.0000   145       11.0000       10.0000    16842    9.09%
+     61    23       10.0000    23       11.0000       10.0000    18382    9.09%
+     88    22    infeasible             11.0000       10.0000    19669    9.09%
+*   121     1      integral     0       10.0000       10.0000    23004    0.00%
+
+Cover cuts applied:  3
+Mixed integer rounding cuts applied:  1
+
+Root node processing (before b&c):
+  Real time             =    1.17 sec. (1899.54 ticks)
+Sequential b&c:
+  Real time             =    1.58 sec. (2843.67 ticks)
+                          ------------
+Total (root+branch&cut) =    2.75 sec. (4743.21 ticks)

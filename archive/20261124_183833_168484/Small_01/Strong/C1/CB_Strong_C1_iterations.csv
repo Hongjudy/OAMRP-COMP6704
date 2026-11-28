@@ -1,0 +1,37 @@
+﻿iteration,mp_status,mp_seconds,lower_bound,mp_objective,sp_status,sp_seconds,cut,cuts,incumbent,elapsed
+1,integer optimal solution,0.031999999890103936,0.0,0.0,integer infeasible,0.0,coverage + labelled maintenance,1,,0.1141623998992145
+2,integer optimal solution,0.03100000019185245,0.0,0.0,integer infeasible,0.0,coverage + labelled maintenance,2,,0.17134589981287718
+3,integer optimal solution,0.0470000000204891,0.0,0.0,integer infeasible,0.01600000006146729,coverage + labelled maintenance,3,,0.24436390004120767
+4,integer optimal solution,0.0470000000204891,1.0,1.0,integer infeasible,0.0,coverage + labelled maintenance,4,,0.3176259999163449
+5,integer optimal solution,0.04699999978765845,1.0,1.0,integer infeasible,0.01500000013038516,coverage + labelled maintenance,5,,0.38504049996845424
+6,integer optimal solution,0.0470000000204891,2.0,2.0,integer infeasible,0.014999999897554517,coverage + labelled maintenance,6,,0.4785668000113219
+7,integer optimal solution,0.0470000000204891,4.0,4.0,integer infeasible,0.0,coverage + labelled maintenance,7,,0.5585717998910695
+8,integer optimal solution,0.04699999978765845,4.0,4.0,integer infeasible,0.0,coverage + labelled maintenance,8,,0.6305982999037951
+9,integer optimal solution,0.0470000000204891,5.0,5.0,integer infeasible,0.0,coverage + labelled maintenance,9,,0.7046367998700589
+10,integer optimal solution,0.06200000015087426,5.0,5.0,integer infeasible,0.0,coverage + labelled maintenance,10,,0.7926023998297751
+11,integer optimal solution,0.030999999959021807,6.0,6.0,integer infeasible,0.0,coverage + labelled maintenance,11,,0.8597462000325322
+12,integer optimal solution,0.0470000000204891,7.0,7.0,integer infeasible,0.0,coverage + labelled maintenance,12,,0.9382237000390887
+13,integer optimal solution,0.04699999978765845,7.0,7.0,integer infeasible,0.0,coverage + labelled maintenance,13,,1.0096401998307556
+14,integer optimal solution,0.0470000000204891,7.0,7.0,integer infeasible,0.0,coverage + labelled maintenance,14,,1.082865099888295
+15,integer optimal solution,0.06200000015087426,13.0,13.0,integer infeasible,0.0,coverage + labelled maintenance,15,,1.1584156998433173
+16,integer optimal solution,0.0470000000204891,34.0,34.0,integer infeasible,0.0,coverage + labelled maintenance,16,,1.2306162999011576
+17,integer optimal solution,0.0470000000204891,37.0,37.0,integer infeasible,0.0,coverage + labelled maintenance,17,,1.3099899999797344
+18,integer optimal solution,0.04699999978765845,38.0,38.0,integer infeasible,0.0,coverage + labelled maintenance,18,,1.3890758999623358
+19,integer optimal solution,0.031999999890103936,39.0,39.0,integer infeasible,0.0,coverage + labelled maintenance,19,,1.4518664998468012
+20,integer optimal solution,0.0470000000204891,39.9999999999998,39.9999999999998,integer infeasible,0.0,coverage + labelled maintenance,20,,1.5295313999522477
+21,integer optimal solution,0.0470000000204891,41.0,41.0,integer infeasible,0.0,coverage + labelled maintenance,21,,1.597026800038293
+22,integer optimal solution,0.06199999991804361,41.0,41.0,integer infeasible,0.0,coverage + labelled maintenance,22,,1.6810641000047326
+23,integer optimal solution,0.04699999978765845,42.0,42.0,integer infeasible,0.0,coverage + labelled maintenance,23,,1.7594100998248905
+24,integer optimal solution,0.0470000000204891,43.0,43.0,integer infeasible,0.0,coverage + labelled maintenance,24,,1.831909399945289
+25,integer optimal solution,0.0470000000204891,45.0,45.0,integer infeasible,0.0,coverage + labelled maintenance,25,,1.9029870999511331
+26,integer optimal solution,0.06300000008195639,46.0,46.0,integer infeasible,0.0,coverage + labelled maintenance,26,,1.9982600000221282
+27,integer optimal solution,0.0470000000204891,47.0,47.0,integer infeasible,0.0,coverage + labelled maintenance,27,,2.076002199901268
+28,integer optimal solution,0.0470000000204891,47.0,47.0,integer infeasible,0.0,coverage + labelled maintenance,28,,2.1523541000206023
+29,integer optimal solution,0.0470000000204891,48.0,48.0,integer infeasible,0.0,coverage + labelled maintenance,29,,2.251626499928534
+30,integer optimal solution,0.06200000015087426,48.0,48.0,integer infeasible,0.0,coverage + labelled maintenance,30,,2.331042099976912
+31,integer optimal solution,0.06200000015087426,48.0,48.0,integer infeasible,0.0,coverage + labelled maintenance,31,,2.4210442998446524
+32,integer optimal solution,0.06199999991804361,49.0,49.0,integer infeasible,0.0,coverage + labelled maintenance,32,,2.5110057999845594
+33,integer optimal solution,0.06299999984912574,49.0,49.0,integer infeasible,0.0,coverage + labelled maintenance,33,,2.6010065998416394
+34,integer optimal solution,0.09300000010989606,49.0,49.0,integer infeasible,0.0,coverage + labelled maintenance,34,,2.7089060998987406
+35,integer optimal solution,0.0779999999795109,50.0,50.0,integer infeasible,0.0,coverage + labelled maintenance,35,,2.8018072999548167
+36,integer optimal solution,0.0779999999795109,50.0,50.0,integer optimal solution,0.015999999828636646,none,35,50,2.904187999898568

@@ -1,0 +1,44 @@
+Version identifier: 22.1.0.0 | 2022-03-09 | 1a383f8ce
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_Threads                                 1
+CPXPARAM_RandomSeed                              2025
+CPXPARAM_TimeLimit                               1799.964177899994
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+CPXPARAM_MIP_Tolerances_MIPGap                   0
+CPXPARAM_MIP_Tolerances_Integrality              1e-08
+Legacy callback                                  i
+Tried aggregator 4 times.
+MIP Presolve eliminated 49 rows and 72 columns.
+MIP Presolve modified 160 coefficients.
+Aggregator did 153 substitutions.
+Reduced MIP has 241 rows, 599 columns, and 2075 nonzeros.
+Reduced MIP has 599 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.02 sec. (4.85 ticks)
+Found incumbent of value 64.000000 after 0.02 sec. (17.68 ticks)
+Probing fixed 228 vars, tightened 0 bounds.
+Probing time = 0.02 sec. (1.62 ticks)
+Cover probing fixed 0 vars, tightened 1 bounds.
+Tried aggregator 6 times.
+MIP Presolve eliminated 92 rows and 264 columns.
+MIP Presolve modified 44 coefficients.
+Aggregator did 12 substitutions.
+Reduced MIP has 137 rows, 323 columns, and 972 nonzeros.
+Reduced MIP has 323 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (4.75 ticks)
+Probing fixed 9 vars, tightened 0 bounds.
+Probing time = 0.00 sec. (0.68 ticks)
+Tried aggregator 3 times.
+Detecting symmetries...
+MIP Presolve eliminated 2 rows and 12 columns.
+MIP Presolve modified 10 coefficients.
+Aggregator did 2 substitutions.
+Reduced MIP has 133 rows, 309 columns, and 922 nonzeros.
+Reduced MIP has 309 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (0.88 ticks)
+
+Root node processing (before b&c):
+  Real time             =    0.03 sec. (26.31 ticks)
+Sequential b&c:
+  Real time             =    0.00 sec. (0.00 ticks)
+                          ------------
+Total (root+branch&cut) =    0.03 sec. (26.31 ticks)

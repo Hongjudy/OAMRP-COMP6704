@@ -1,0 +1,7 @@
+﻿algorithm,status,code,seconds,nodes,bound,gap,objective,validation,solution_file,total_seconds,first_feasible_seconds,iterations,cuts,case,strategy,capacity,result_dir
+CB_Enhanced_VI4_C2,proven optimal,,90.75,7350,0.0,0.0,0,True,CB_Enhanced_VI4_C2.json,92.54340479988605,92.53876629984006,1,0,Large_01,Enhanced_VI4,2,Large_01\Enhanced_VI4\C2
+CB_Enhanced_VI4_Early_C2,proven optimal,,102.09400000004098,7350,0,0.0,0,True,CB_Enhanced_VI4_Early_C2.json,104.2890924999956,104.28192720003426,1,0,Large_01,Enhanced_VI4_Early,2,Large_01\Enhanced_VI4_Early\C2
+CB_Enhanced_VI4_C2,aborted,,247.81200000015087,5535,0.0,1.0,4,True,CB_Enhanced_VI4_C2.json,250.0219051002059,250.01123330020346,1,0,Large_02,Enhanced_VI4,2,Large_02\Enhanced_VI4\C2
+CB_Enhanced_VI4_Early_C2,"time limit exceeded, no integer solution",,1768.6570000003558,26206,0.0,1.0,1,True,CB_Enhanced_VI4_Early_C2.json,1772.2142353998497,304.8522247998044,3,0,Large_02,Enhanced_VI4_Early,2,Large_02\Enhanced_VI4_Early\C2
+CB_Enhanced_VI4_C2,"SP time limit exceeded, no integer solution",,1799.344000000041,28921,0.0,,,False,,1801.0263847000897,,1,0,Large_03,Enhanced_VI4,2,Large_03\Enhanced_VI4\C2
+CB_Enhanced_VI4_Early_C2,"time limit exceeded, no integer solution",,1737.9859999998007,4423,0.0,1.0,3,True,CB_Enhanced_VI4_Early_C2.json,1740.040204500081,306.34303920017555,2,0,Large_03,Enhanced_VI4_Early,2,Large_03\Enhanced_VI4_Early\C2

@@ -1,0 +1,7 @@
+﻿algorithm,status,code,seconds,nodes,bound,gap,objective,validation,solution_file,total_seconds,iterations,cuts,case,strategy,capacity,result_dir
+CB_Strong_C1,time limit,,1679.219999998575,19697,0.0,,,False,,1800.2471680999734,622,622,Medium_01,Strong,1,Medium_01\Strong\C1
+CB_Enhanced_VI4_C1,proven optimal,,0.4850000001024455,0,10.0,0.0,10,True,CB_Enhanced_VI4_C1.json,0.9115361999720335,1,0,Medium_01,Enhanced_VI4,1,Medium_01\Enhanced_VI4\C1
+CB_Strong_C1,time limit,,1683.0570000007283,24868,-96593.0,,,False,,1800.3774707999546,583,583,Medium_02,Strong,1,Medium_02\Strong\C1
+CB_Enhanced_VI4_C1,proven optimal,,0.5779999999795109,0,10.0,0.0,10,True,CB_Enhanced_VI4_C1.json,1.0656183001119643,1,0,Medium_02,Enhanced_VI4,1,Medium_02\Enhanced_VI4\C1
+CB_Strong_C1,time limit,,1692.5489999998827,24186,0.0,,,False,,1800.167661699932,547,547,Medium_03,Strong,1,Medium_03\Strong\C1
+CB_Enhanced_VI4_C1,proven optimal,,0.6869999999180436,0,10.0,0.0,10,True,CB_Enhanced_VI4_C1.json,1.1653761999914423,1,0,Medium_03,Enhanced_VI4,1,Medium_03\Enhanced_VI4\C1

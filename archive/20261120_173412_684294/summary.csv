@@ -1,0 +1,4 @@
+﻿algorithm,status,code,seconds,nodes,bound,gap,first_feasible_seconds,first_gap_5pct_seconds,first_gap_1pct_seconds,progress_file,objective,validation,solution_file,total_seconds,case,strategy,capacity,result_dir
+Integrated_Default_C2,time limit exceeded,107,1798.3910000000615,1066,-5.684341886080801e-13,0.999999999995677,79.4717436999781,,,progress.csv,23,True,Integrated_Default_C2.json,1800.7825456999708,Large_01,Default,2,Large_01\Default\C2
+Integrated_P1_C2,integer optimal solution,101,1018.454000000027,4604,0.0,0.0,82.66918219998479,1020.363090800005,1020.363090800005,progress.csv,0,True,Integrated_P1_C2.json,1021.0649673000444,Large_01,P1,2,Large_01\P1\C2
+Integrated_P2_C2,integer optimal solution,101,1112.125,3084,0.0,0.0,73.54078219993971,1113.777150799986,1113.777150799986,progress.csv,0,True,Integrated_P2_C2.json,1114.5453985999338,Large_01,P2,2,Large_01\P2\C2

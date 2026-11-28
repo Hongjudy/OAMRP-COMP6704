@@ -1,0 +1,2 @@
+﻿iteration,mp_status,mp_seconds,mp_code,sp_code,mp_budget,lower_bound,mp_objective,sp_status,sp_seconds,cut,cuts,incumbent,elapsed
+1,"aborted, no integer solution",0.5930000001098961,114,,1791.784890400013,0.0,,not run,0.0,none,0,,8.82297890004702

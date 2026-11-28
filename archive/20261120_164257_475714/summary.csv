@@ -1,0 +1,2 @@
+﻿algorithm,status,code,seconds,nodes,bound,gap,objective,validation,solution_file,total_seconds,iterations,cuts,case,strategy,capacity,result_dir
+CB_Basic_C1,time limit,,1686.6550000009593,18275,-80545.0,,,False,,1800.4978061000584,665,665,Medium_01,Basic,1,Medium_01\Basic\C1

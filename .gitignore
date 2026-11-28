@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+.venv/
+Results/
+Results_Graded/
+replays/

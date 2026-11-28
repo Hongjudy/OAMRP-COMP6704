@@ -1,0 +1,2 @@
+﻿iteration,mp_status,mp_seconds,mp_code,sp_code,mp_budget,lower_bound,mp_objective,sp_status,sp_seconds,cut,cuts,incumbent,elapsed
+1,time limit exceeded,3588.6410000000615,107,,3588.4243218000047,9.094947017729282e-13,15.0,not run,0.0,none,0,,3607.7367513999343

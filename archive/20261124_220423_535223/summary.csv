@@ -1,0 +1,4 @@
+﻿mp_branch,sp_branch,order_file,algorithm,status,code,objective,bound,gap,first_feasible_seconds,validation,solution_file,iterations,cuts,nodes,total_seconds,seconds,case,strategy,capacity,result_dir
+P1,Default,CB_Enhanced_VI4_P1_C3.ord,CB_Enhanced_VI4_P1_C3,MP interrupted with validated incumbent: aborted,113,42,0.0,1.0,471.87246169988066,True,CB_Enhanced_VI4_P1_C3.json,1,0,1224,471.9277299998794,449.96999999973923,XL_01,Enhanced_VI4,3,XL_01\Enhanced_VI4\C3
+P1,Default,CB_Enhanced_VI4_P1_C3.ord,CB_Enhanced_VI4_P1_C3,time limit,107,,0.0,,,False,,1,0,1832,1808.0617454000749,1790.405999999959,XL_02,Enhanced_VI4,3,XL_02\Enhanced_VI4\C3
+P1,Default,CB_Enhanced_VI4_P1_C3.ord,CB_Enhanced_VI4_P1_C3,time limit,107,,9.094947017729282e-13,,,False,,1,0,1159,1808.008142199833,1789.6720000000205,XL_03,Enhanced_VI4,3,XL_03\Enhanced_VI4\C3

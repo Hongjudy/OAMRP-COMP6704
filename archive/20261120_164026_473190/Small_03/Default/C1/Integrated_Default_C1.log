@@ -1,0 +1,55 @@
+Version identifier: 22.1.0.0 | 2022-03-09 | 1a383f8ce
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_Threads                                 1
+CPXPARAM_RandomSeed                              2025
+CPXPARAM_TimeLimit                               1799.9146149000153
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+CPXPARAM_MIP_Tolerances_MIPGap                   0
+CPXPARAM_MIP_Tolerances_Integrality              1e-08
+Legacy callback                                  i
+Tried aggregator 4 times.
+MIP Presolve eliminated 49 rows and 79 columns.
+MIP Presolve modified 197 coefficients.
+Aggregator did 144 substitutions.
+Reduced MIP has 250 rows, 679 columns, and 2319 nonzeros.
+Reduced MIP has 679 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.02 sec. (5.24 ticks)
+Probing fixed 250 vars, tightened 0 bounds.
+Probing time = 0.00 sec. (1.51 ticks)
+Cover probing fixed 0 vars, tightened 1 bounds.
+Tried aggregator 3 times.
+MIP Presolve eliminated 90 rows and 265 columns.
+MIP Presolve modified 10 coefficients.
+Aggregator did 2 substitutions.
+Reduced MIP has 158 rows, 412 columns, and 1224 nonzeros.
+Reduced MIP has 412 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (2.58 ticks)
+Probing fixed 58 vars, tightened 0 bounds.
+Probing time = 0.00 sec. (0.80 ticks)
+Tried aggregator 3 times.
+Detecting symmetries...
+MIP Presolve eliminated 16 rows and 71 columns.
+Aggregator did 6 substitutions.
+Reduced MIP has 136 rows, 335 columns, and 996 nonzeros.
+Reduced MIP has 335 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (2.13 ticks)
+Probing fixed 66 vars, tightened 0 bounds.
+Probing time = 0.02 sec. (0.70 ticks)
+Clique table members: 740.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: none, using 1 thread.
+Root relaxation solution time = 0.00 sec. (1.16 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0     0      integral     0       50.0000       50.0000      151    0.00%
+Elapsed time = 0.05 sec. (32.09 ticks, tree = 0.00 MB, solutions = 1)
+
+Root node processing (before b&c):
+  Real time             =    0.05 sec. (32.11 ticks)
+Sequential b&c:
+  Real time             =    0.00 sec. (0.00 ticks)
+                          ------------
+Total (root+branch&cut) =    0.05 sec. (32.11 ticks)

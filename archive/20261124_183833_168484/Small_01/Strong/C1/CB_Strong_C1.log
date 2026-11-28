@@ -1,0 +1,2552 @@
+Version identifier: 22.1.0.0 | 2022-03-09 | 1a383f8ce
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_Threads                                 1
+CPXPARAM_RandomSeed                              19
+CPXPARAM_TimeLimit                               1799.9356406000443
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+CPXPARAM_MIP_Tolerances_MIPGap                   0
+CPXPARAM_MIP_Tolerances_Integrality              1e-08
+Tried aggregator 2 times.
+MIP Presolve eliminated 69 rows and 32 columns.
+Aggregator did 2 substitutions.
+Reduced MIP has 85 rows, 176 columns, and 603 nonzeros.
+Reduced MIP has 176 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (0.89 ticks)
+Found incumbent of value 5.000000 after 0.00 sec. (1.55 ticks)
+Probing time = 0.00 sec. (0.44 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+Reduced MIP has 85 rows, 176 columns, and 603 nonzeros.
+Reduced MIP has 176 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (0.46 ticks)
+Probing time = 0.00 sec. (0.44 ticks)
+Clique table members: 465.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: none, using 1 thread.
+Root relaxation solution time = 0.00 sec. (0.67 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                            5.0000    -5914.0000              --- 
+      0     0        0.0000    16        5.0000        0.0000       98  100.00%
+Detecting symmetries...
+      0     2        0.0000     4        5.0000        0.0000       99  100.00%
+Elapsed time = 0.02 sec. (8.00 ticks, tree = 0.01 MB, solutions = 1)
+*    70+    5                            2.0000        0.0000           100.00%
+*   129     1      integral     0        0.0000        0.0000      460    0.00%
+
+Cover cuts applied:  3
+
+Root node processing (before b&c):
+  Real time             =    0.02 sec. (8.00 ticks)
+Sequential b&c:
+  Real time             =    0.02 sec. (9.05 ticks)
+                          ------------
+Total (root+branch&cut) =    0.03 sec. (17.05 ticks)
+Version identifier: 22.1.0.0 | 2022-03-09 | 1a383f8ce
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_Threads                                 1
+CPXPARAM_RandomSeed                              19
+CPXPARAM_TimeLimit                               1799.8892692001536
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+CPXPARAM_MIP_Tolerances_MIPGap                   0
+CPXPARAM_MIP_Tolerances_Integrality              1e-08
+Row 'c163' infeasible, all entries at implied bounds.
+Presolve time = 0.00 sec. (0.13 ticks)
+
+Root node processing (before b&c):
+  Real time             =    0.00 sec. (0.26 ticks)
+Sequential b&c:
+  Real time             =    0.00 sec. (0.00 ticks)
+                          ------------
+Total (root+branch&cut) =    0.00 sec. (0.26 ticks)
+Version identifier: 22.1.0.0 | 2022-03-09 | 1a383f8ce
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_Threads                                 1
+CPXPARAM_RandomSeed                              19
+CPXPARAM_TimeLimit                               1799.885835000081
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+CPXPARAM_MIP_Tolerances_MIPGap                   0
+CPXPARAM_MIP_Tolerances_Integrality              1e-08
+2 of 3 MIP starts provided solutions.
+MIP start 'm2' defined initial solution with objective 2.0000.
+Retaining values of one MIP start for possible repair.
+Tried aggregator 2 times.
+MIP Presolve eliminated 69 rows and 32 columns.
+MIP Presolve modified 185 coefficients.
+Aggregator did 2 substitutions.
+Reduced MIP has 86 rows, 176 columns, and 646 nonzeros.
+Reduced MIP has 176 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (1.36 ticks)
+Probing time = 0.02 sec. (0.46 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+Reduced MIP has 86 rows, 176 columns, and 646 nonzeros.
+Reduced MIP has 176 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (0.48 ticks)
+Probing time = 0.00 sec. (0.46 ticks)
+Clique table members: 512.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: none, using 1 thread.
+Root relaxation solution time = 0.00 sec. (0.60 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                            2.0000    -5914.0000              --- 
+      0     0        0.0000    14        2.0000        0.0000       97  100.00%
+      0     0        0.0000    15        2.0000       Cuts: 4      121  100.00%
+      0     0        0.0000    20        2.0000      Fract: 1      136  100.00%
+Repair heuristic found nothing.
+Detecting symmetries...
+      0     2        0.0000     4        2.0000        0.0000      136  100.00%
+Elapsed time = 0.02 sec. (14.23 ticks, tree = 0.01 MB, solutions = 2)
+*   225     1      integral     0        0.0000        0.0000     1153    0.00%
+
+Cover cuts applied:  2
+
+Root node processing (before b&c):
+  Real time             =    0.02 sec. (14.23 ticks)
+Sequential b&c:
+  Real time             =    0.02 sec. (15.46 ticks)
+                          ------------
+Total (root+branch&cut) =    0.03 sec. (29.70 ticks)
+Version identifier: 22.1.0.0 | 2022-03-09 | 1a383f8ce
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_Threads                                 1
+CPXPARAM_RandomSeed                              19
+CPXPARAM_TimeLimit                               1799.8312797001563
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+CPXPARAM_MIP_Tolerances_MIPGap                   0
+CPXPARAM_MIP_Tolerances_Integrality              1e-08
+Row 'c159' infeasible, all entries at implied bounds.
+Presolve time = 0.00 sec. (0.12 ticks)
+
+Root node processing (before b&c):
+  Real time             =    0.00 sec. (0.25 ticks)
+Sequential b&c:
+  Real time             =    0.00 sec. (0.00 ticks)
+                          ------------
+Total (root+branch&cut) =    0.00 sec. (0.25 ticks)
+Version identifier: 22.1.0.0 | 2022-03-09 | 1a383f8ce
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_Threads                                 1
+CPXPARAM_RandomSeed                              19
+CPXPARAM_TimeLimit                               1799.8286523001734
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+CPXPARAM_MIP_Tolerances_MIPGap                   0
+CPXPARAM_MIP_Tolerances_Integrality              1e-08
+2 of 3 MIP starts provided solutions.
+MIP start 'm3' defined initial solution with objective 2.0000.
+Retaining values of one MIP start for possible repair.
+Tried aggregator 2 times.
+MIP Presolve eliminated 69 rows and 32 columns.
+MIP Presolve modified 370 coefficients.
+Aggregator did 2 substitutions.
+Reduced MIP has 87 rows, 176 columns, and 685 nonzeros.
+Reduced MIP has 176 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (1.94 ticks)
+Probing time = 0.00 sec. (0.47 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+Reduced MIP has 87 rows, 176 columns, and 685 nonzeros.
+Reduced MIP has 176 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (0.49 ticks)
+Probing time = 0.00 sec. (0.47 ticks)
+Clique table members: 549.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: none, using 1 thread.
+Root relaxation solution time = 0.00 sec. (0.67 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                            2.0000    -5914.0000              --- 
+      0     0        0.0000    10        2.0000        0.0000      109  100.00%
+      0     0        0.0000    20        2.0000       Cuts: 3      125  100.00%
+*     0+    0                            1.0000        0.0000           100.00%
+Repair heuristic found nothing.
+Detecting symmetries...
+      0     2        0.0000     9        1.0000        0.0000      125  100.00%
+Elapsed time = 0.02 sec. (11.11 ticks, tree = 0.01 MB, solutions = 3)
+*   485     0      integral     0        0.0000        0.0000     2461    0.00%
+
+Cover cuts applied:  10
+Gomory fractional cuts applied:  1
+
+Root node processing (before b&c):
+  Real time             =    0.02 sec. (11.12 ticks)
+Sequential b&c:
+  Real time             =    0.03 sec. (41.28 ticks)
+                          ------------
+Total (root+branch&cut) =    0.05 sec. (52.40 ticks)
+Version identifier: 22.1.0.0 | 2022-03-09 | 1a383f8ce
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_Threads                                 1
+CPXPARAM_RandomSeed                              19
+CPXPARAM_TimeLimit                               1799.7583847001661
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+CPXPARAM_MIP_Tolerances_MIPGap                   0
+CPXPARAM_MIP_Tolerances_Integrality              1e-08
+Infeasibility row 'c170':  0  = -1.
+Presolve time = 0.00 sec. (0.13 ticks)
+
+Root node processing (before b&c):
+  Real time             =    0.02 sec. (0.26 ticks)
+Sequential b&c:
+  Real time             =    0.00 sec. (0.00 ticks)
+                          ------------
+Total (root+branch&cut) =    0.02 sec. (0.26 ticks)
+Version identifier: 22.1.0.0 | 2022-03-09 | 1a383f8ce
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_Threads                                 1
+CPXPARAM_RandomSeed                              19
+CPXPARAM_TimeLimit                               1799.7556346000638
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+CPXPARAM_MIP_Tolerances_MIPGap                   0
+CPXPARAM_MIP_Tolerances_Integrality              1e-08
+3 of 4 MIP starts provided solutions.
+MIP start 'm3' defined initial solution with objective 1.0000.
+Retaining values of one MIP start for possible repair.
+Tried aggregator 2 times.
+MIP Presolve eliminated 69 rows and 32 columns.
+MIP Presolve modified 554 coefficients.
+Aggregator did 2 substitutions.
+Reduced MIP has 88 rows, 176 columns, and 729 nonzeros.
+Reduced MIP has 176 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (2.19 ticks)
+Probing time = 0.00 sec. (0.49 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+Reduced MIP has 88 rows, 176 columns, and 729 nonzeros.
+Reduced MIP has 176 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (0.51 ticks)
+Probing time = 0.00 sec. (0.49 ticks)
+Clique table members: 538.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: none, using 1 thread.
+Root relaxation solution time = 0.00 sec. (0.42 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                            1.0000    -5914.0000              --- 
+      0     0        0.0000     4        1.0000        0.0000       66  100.00%
+      0     0       -0.0000    13        1.0000       Cuts: 5       81  100.00%
+      0     0        0.0000    10        1.0000      Fract: 1       92  100.00%
+      0     0        0.0000    21        1.0000       Cuts: 4       98  100.00%
+Repair heuristic found nothing.
+Detecting symmetries...
+      0     2        0.0000     8        1.0000        0.0000       98  100.00%
+Elapsed time = 0.02 sec. (15.33 ticks, tree = 0.01 MB, solutions = 3)
+
+Cover cuts applied:  9
+
+Root node processing (before b&c):
+  Real time             =    0.02 sec. (15.34 ticks)
+Sequential b&c:
+  Real time             =    0.03 sec. (33.85 ticks)
+                          ------------
+Total (root+branch&cut) =    0.05 sec. (49.19 ticks)
+Version identifier: 22.1.0.0 | 2022-03-09 | 1a383f8ce
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_Threads                                 1
+CPXPARAM_RandomSeed                              19
+CPXPARAM_TimeLimit                               1799.6852212999947
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+CPXPARAM_MIP_Tolerances_MIPGap                   0
+CPXPARAM_MIP_Tolerances_Integrality              1e-08
+Row 'c157' infeasible, all entries at implied bounds.
+Presolve time = 0.00 sec. (0.12 ticks)
+
+Root node processing (before b&c):
+  Real time             =    0.00 sec. (0.25 ticks)
+Sequential b&c:
+  Real time             =    0.00 sec. (0.00 ticks)
+                          ------------
+Total (root+branch&cut) =    0.00 sec. (0.25 ticks)
+Version identifier: 22.1.0.0 | 2022-03-09 | 1a383f8ce
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_Threads                                 1
+CPXPARAM_RandomSeed                              19
+CPXPARAM_TimeLimit                               1799.6823723001871
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+CPXPARAM_MIP_Tolerances_MIPGap                   0
+CPXPARAM_MIP_Tolerances_Integrality              1e-08
+2 of 3 MIP starts provided solutions.
+MIP start 'm2' defined initial solution with objective 2.0000.
+Retaining values of one MIP start for possible repair.
+Tried aggregator 2 times.
+MIP Presolve eliminated 69 rows and 32 columns.
+MIP Presolve modified 682 coefficients.
+Aggregator did 2 substitutions.
+Reduced MIP has 89 rows, 176 columns, and 790 nonzeros.
+Reduced MIP has 176 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.02 sec. (2.21 ticks)
+Probing time = 0.00 sec. (0.52 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+MIP Presolve modified 2 coefficients.
+Reduced MIP has 89 rows, 176 columns, and 788 nonzeros.
+Reduced MIP has 176 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (0.80 ticks)
+Probing time = 0.00 sec. (0.52 ticks)
+Clique table members: 582.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: none, using 1 thread.
+Root relaxation solution time = 0.00 sec. (0.53 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                            2.0000    -5914.0000              --- 
+      0     0        0.0000     4        2.0000        0.0000       87  100.00%
+      0     0        0.0000    15        2.0000       Cuts: 5      107  100.00%
+Repair heuristic found nothing.
+Detecting symmetries...
+      0     2        0.0000     6        2.0000        0.0000      107  100.00%
+Elapsed time = 0.02 sec. (12.36 ticks, tree = 0.01 MB, solutions = 2)
+*   334    14      integral     0        1.0000        0.0000      972  100.00%
+
+Cover cuts applied:  7
+
+Root node processing (before b&c):
+  Real time             =    0.02 sec. (12.36 ticks)
+Sequential b&c:
+  Real time             =    0.03 sec. (26.60 ticks)
+                          ------------
+Total (root+branch&cut) =    0.05 sec. (38.97 ticks)
+Version identifier: 22.1.0.0 | 2022-03-09 | 1a383f8ce
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_Threads                                 1
+CPXPARAM_RandomSeed                              19
+CPXPARAM_TimeLimit                               1799.6177477000747
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+CPXPARAM_MIP_Tolerances_MIPGap                   0
+CPXPARAM_MIP_Tolerances_Integrality              1e-08
+Row 'c159' infeasible, all entries at implied bounds.
+Presolve time = 0.00 sec. (0.12 ticks)
+
+Root node processing (before b&c):
+  Real time             =    0.02 sec. (0.25 ticks)
+Sequential b&c:
+  Real time             =    0.00 sec. (0.00 ticks)
+                          ------------
+Total (root+branch&cut) =    0.02 sec. (0.25 ticks)
+Version identifier: 22.1.0.0 | 2022-03-09 | 1a383f8ce
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_Threads                                 1
+CPXPARAM_RandomSeed                              19
+CPXPARAM_TimeLimit                               1799.6149577000178
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+CPXPARAM_MIP_Tolerances_MIPGap                   0
+CPXPARAM_MIP_Tolerances_Integrality              1e-08
+2 of 3 MIP starts provided solutions.
+MIP start 'm3' defined initial solution with objective 2.0000.
+Retaining values of one MIP start for possible repair.
+Tried aggregator 2 times.
+MIP Presolve eliminated 69 rows and 32 columns.
+MIP Presolve modified 828 coefficients.
+Aggregator did 2 substitutions.
+Reduced MIP has 90 rows, 176 columns, and 857 nonzeros.
+Reduced MIP has 176 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (2.46 ticks)
+Probing time = 0.00 sec. (0.55 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+MIP Presolve modified 2 coefficients.
+Reduced MIP has 90 rows, 176 columns, and 855 nonzeros.
+Reduced MIP has 176 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (0.83 ticks)
+Probing time = 0.00 sec. (0.55 ticks)
+Clique table members: 593.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: none, using 1 thread.
+Root relaxation solution time = 0.00 sec. (0.72 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                            2.0000    -5914.0000              --- 
+      0     0        0.0000    10        2.0000        0.0000      106  100.00%
+      0     0       -0.0000    17        2.0000       Cuts: 3      135  100.00%
+      0     0       -0.0000    12        2.0000       Cuts: 3      156  100.00%
+      0     0        0.0000    15        2.0000       Cuts: 2      158  100.00%
+Repair heuristic found nothing.
+Detecting symmetries...
+      0     2        0.0000     4        2.0000        0.0000      158  100.00%
+Elapsed time = 0.02 sec. (16.05 ticks, tree = 0.01 MB, solutions = 2)
+
+Cover cuts applied:  8
+
+Root node processing (before b&c):
+  Real time             =    0.02 sec. (16.06 ticks)
+Sequential b&c:
+  Real time             =    0.03 sec. (36.68 ticks)
+                          ------------
+Total (root+branch&cut) =    0.05 sec. (52.74 ticks)
+Version identifier: 22.1.0.0 | 2022-03-09 | 1a383f8ce
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_Threads                                 1
+CPXPARAM_RandomSeed                              19
+CPXPARAM_TimeLimit                               1799.524098200025
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+CPXPARAM_MIP_Tolerances_MIPGap                   0
+CPXPARAM_MIP_Tolerances_Integrality              1e-08
+Row 'c157' infeasible, all entries at implied bounds.
+Presolve time = 0.00 sec. (0.12 ticks)
+
+Root node processing (before b&c):
+  Real time             =    0.01 sec. (0.25 ticks)
+Sequential b&c:
+  Real time             =    0.00 sec. (0.00 ticks)
+                          ------------
+Total (root+branch&cut) =    0.01 sec. (0.25 ticks)
+Version identifier: 22.1.0.0 | 2022-03-09 | 1a383f8ce
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_Threads                                 1
+CPXPARAM_RandomSeed                              19
+CPXPARAM_TimeLimit                               1799.5214313000906
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+CPXPARAM_MIP_Tolerances_MIPGap                   0
+CPXPARAM_MIP_Tolerances_Integrality              1e-08
+1 of 2 MIP starts provided solutions.
+MIP start 'm2' defined initial solution with objective 5.0000.
+Retaining values of one MIP start for possible repair.
+Tried aggregator 2 times.
+MIP Presolve eliminated 69 rows and 32 columns.
+MIP Presolve modified 958 coefficients.
+Aggregator did 2 substitutions.
+Reduced MIP has 91 rows, 176 columns, and 916 nonzeros.
+Reduced MIP has 176 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (2.68 ticks)
+Probing time = 0.00 sec. (0.58 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+MIP Presolve modified 2 coefficients.
+Reduced MIP has 91 rows, 176 columns, and 914 nonzeros.
+Reduced MIP has 176 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (0.87 ticks)
+Probing time = 0.00 sec. (0.58 ticks)
+Clique table members: 629.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: none, using 1 thread.
+Root relaxation solution time = 0.00 sec. (0.61 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                            5.0000    -5914.0000              --- 
+      0     0        0.0000     6        5.0000        0.0000       94  100.00%
+      0     0        0.0000    13        5.0000       Cuts: 5      105  100.00%
+      0     0        0.0000    13        5.0000    MIRcuts: 1      112  100.00%
+Repair heuristic found nothing.
+Detecting symmetries...
+      0     2        0.0000     4        5.0000        0.0000      112  100.00%
+Elapsed time = 0.02 sec. (15.26 ticks, tree = 0.01 MB, solutions = 1)
+*   378     7      integral     0        4.0000        0.0000     2638  100.00%
+
+Cover cuts applied:  9
+Lift and project cuts applied:  1
+Gomory fractional cuts applied:  1
+
+Root node processing (before b&c):
+  Real time             =    0.02 sec. (15.26 ticks)
+Sequential b&c:
+  Real time             =    0.03 sec. (38.62 ticks)
+                          ------------
+Total (root+branch&cut) =    0.05 sec. (53.88 ticks)
+Version identifier: 22.1.0.0 | 2022-03-09 | 1a383f8ce
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_Threads                                 1
+CPXPARAM_RandomSeed                              19
+CPXPARAM_TimeLimit                               1799.4441211000085
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+CPXPARAM_MIP_Tolerances_MIPGap                   0
+CPXPARAM_MIP_Tolerances_Integrality              1e-08
+Row 'c157' infeasible, all entries at implied bounds.
+Presolve time = 0.00 sec. (0.12 ticks)
+
+Root node processing (before b&c):
+  Real time             =    0.00 sec. (0.25 ticks)
+Sequential b&c:
+  Real time             =    0.00 sec. (0.00 ticks)
+                          ------------
+Total (root+branch&cut) =    0.00 sec. (0.25 ticks)
+Version identifier: 22.1.0.0 | 2022-03-09 | 1a383f8ce
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_Threads                                 1
+CPXPARAM_RandomSeed                              19
+CPXPARAM_TimeLimit                               1799.4414264000952
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+CPXPARAM_MIP_Tolerances_MIPGap                   0
+CPXPARAM_MIP_Tolerances_Integrality              1e-08
+1 of 2 MIP starts provided solutions.
+MIP start 'm2' defined initial solution with objective 5.0000.
+Retaining values of one MIP start for possible repair.
+Tried aggregator 2 times.
+MIP Presolve eliminated 69 rows and 32 columns.
+MIP Presolve modified 1116 coefficients.
+Aggregator did 2 substitutions.
+Reduced MIP has 92 rows, 176 columns, and 971 nonzeros.
+Reduced MIP has 176 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (3.01 ticks)
+Probing time = 0.00 sec. (0.61 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+MIP Presolve modified 2 coefficients.
+Reduced MIP has 92 rows, 176 columns, and 969 nonzeros.
+Reduced MIP has 176 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (0.90 ticks)
+Probing time = 0.00 sec. (0.61 ticks)
+Clique table members: 764.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: none, using 1 thread.
+Root relaxation solution time = 0.00 sec. (0.84 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                            5.0000    -5914.0000              --- 
+      0     0        0.0000     8        5.0000        0.0000      123  100.00%
+      0     0        0.0000     8        5.0000       Cuts: 5      142  100.00%
+      0     0        0.0000     8        5.0000       Cuts: 4      157  100.00%
+Repair heuristic found nothing.
+Detecting symmetries...
+      0     2        0.0000     8        5.0000        0.0000      157  100.00%
+Elapsed time = 0.02 sec. (12.22 ticks, tree = 0.01 MB, solutions = 1)
+*    96     5      integral     0        4.0000        0.0000     1048  100.00%
+
+Cover cuts applied:  11
+Lift and project cuts applied:  1
+Gomory fractional cuts applied:  3
+
+Root node processing (before b&c):
+  Real time             =    0.02 sec. (12.22 ticks)
+Sequential b&c:
+  Real time             =    0.03 sec. (34.48 ticks)
+                          ------------
+Total (root+branch&cut) =    0.05 sec. (46.70 ticks)
+Version identifier: 22.1.0.0 | 2022-03-09 | 1a383f8ce
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_Threads                                 1
+CPXPARAM_RandomSeed                              19
+CPXPARAM_TimeLimit                               1799.3722155999858
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+CPXPARAM_MIP_Tolerances_MIPGap                   0
+CPXPARAM_MIP_Tolerances_Integrality              1e-08
+Row 'c157' infeasible, all entries at implied bounds.
+Presolve time = 0.00 sec. (0.12 ticks)
+
+Root node processing (before b&c):
+  Real time             =    0.00 sec. (0.25 ticks)
+Sequential b&c:
+  Real time             =    0.00 sec. (0.00 ticks)
+                          ------------
+Total (root+branch&cut) =    0.00 sec. (0.25 ticks)
+Version identifier: 22.1.0.0 | 2022-03-09 | 1a383f8ce
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_Threads                                 1
+CPXPARAM_RandomSeed                              19
+CPXPARAM_TimeLimit                               1799.3693999000825
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+CPXPARAM_MIP_Tolerances_MIPGap                   0
+CPXPARAM_MIP_Tolerances_Integrality              1e-08
+1 of 2 MIP starts provided solutions.
+MIP start 'm2' defined initial solution with objective 5.0000.
+Retaining values of one MIP start for possible repair.
+Tried aggregator 2 times.
+MIP Presolve eliminated 69 rows and 32 columns.
+MIP Presolve modified 1280 coefficients.
+Aggregator did 2 substitutions.
+Reduced MIP has 93 rows, 176 columns, and 1021 nonzeros.
+Reduced MIP has 176 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.02 sec. (3.80 ticks)
+Probing time = 0.00 sec. (0.62 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+MIP Presolve modified 2 coefficients.
+Reduced MIP has 93 rows, 176 columns, and 1019 nonzeros.
+Reduced MIP has 176 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (0.91 ticks)
+Probing time = 0.00 sec. (0.62 ticks)
+Clique table members: 764.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: none, using 1 thread.
+Root relaxation solution time = 0.00 sec. (0.26 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                            5.0000    -5914.0000              --- 
+      0     0        0.0000     4        5.0000        0.0000       26  100.00%
+      0     0        0.0000    10        5.0000       Cuts: 6       56  100.00%
+      0     0        0.0000     4        5.0000       Cuts: 4       86  100.00%
+      0     0       -0.0000    16        5.0000       Cuts: 3      100  100.00%
+Repair heuristic found nothing.
+Detecting symmetries...
+      0     2       -0.0000    16        5.0000        0.0000      100  100.00%
+Elapsed time = 0.03 sec. (19.20 ticks, tree = 0.01 MB, solutions = 1)
+
+Cover cuts applied:  6
+Zero-half cuts applied:  1
+Gomory fractional cuts applied:  1
+
+Root node processing (before b&c):
+  Real time             =    0.03 sec. (19.20 ticks)
+Sequential b&c:
+  Real time             =    0.02 sec. (31.25 ticks)
+                          ------------
+Total (root+branch&cut) =    0.05 sec. (50.45 ticks)
+Version identifier: 22.1.0.0 | 2022-03-09 | 1a383f8ce
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_Threads                                 1
+CPXPARAM_RandomSeed                              19
+CPXPARAM_TimeLimit                               1799.2982185999863
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+CPXPARAM_MIP_Tolerances_MIPGap                   0
+CPXPARAM_MIP_Tolerances_Integrality              1e-08
+Row 'c157' infeasible, all entries at implied bounds.
+Presolve time = 0.00 sec. (0.12 ticks)
+
+Root node processing (before b&c):
+  Real time             =    0.00 sec. (0.25 ticks)
+Sequential b&c:
+  Real time             =    0.00 sec. (0.00 ticks)
+                          ------------
+Total (root+branch&cut) =    0.00 sec. (0.25 ticks)
+Version identifier: 22.1.0.0 | 2022-03-09 | 1a383f8ce
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_Threads                                 1
+CPXPARAM_RandomSeed                              19
+CPXPARAM_TimeLimit                               1799.2953615000006
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+CPXPARAM_MIP_Tolerances_MIPGap                   0
+CPXPARAM_MIP_Tolerances_Integrality              1e-08
+Warning:  No solution found from 1 MIP starts.
+Retaining values of one MIP start for possible repair.
+Tried aggregator 2 times.
+MIP Presolve eliminated 69 rows and 32 columns.
+MIP Presolve modified 1418 coefficients.
+Aggregator did 2 substitutions.
+Reduced MIP has 94 rows, 176 columns, and 1096 nonzeros.
+Reduced MIP has 176 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (4.01 ticks)
+Found incumbent of value 138.000000 after 0.00 sec. (5.47 ticks)
+Probing time = 0.02 sec. (0.62 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+Reduced MIP has 94 rows, 176 columns, and 1096 nonzeros.
+Reduced MIP has 176 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (0.65 ticks)
+Probing time = 0.00 sec. (0.63 ticks)
+Clique table members: 745.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: none, using 1 thread.
+Root relaxation solution time = 0.00 sec. (0.32 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                          138.0000    -5914.0000              --- 
+      0     0        0.0000     6      138.0000        0.0000       38  100.00%
+      0     0        0.0000    12      138.0000       Cuts: 4       52  100.00%
+*     0+    0                           64.0000        0.0000           100.00%
+      0     0        0.0000    14       64.0000       Cuts: 7       71  100.00%
+Repair heuristic found nothing.
+Detecting symmetries...
+      0     2        0.0000     4       64.0000        0.0000       71  100.00%
+Elapsed time = 0.02 sec. (14.16 ticks, tree = 0.01 MB, solutions = 2)
+*    50+    5                           58.0000        0.0000           100.00%
+*    90+    4                           56.0000        0.0000           100.00%
+*   100+    6                           48.0000        0.0000           100.00%
+*   148     7      integral     0       37.0000        0.0000      609  100.00%
+*   223    22      integral     0        6.0000        0.0000      996  100.00%
+*   224    21      integral     0        5.0000        0.0000      997  100.00%
+
+Cover cuts applied:  12
+Gomory fractional cuts applied:  1
+
+Root node processing (before b&c):
+  Real time             =    0.02 sec. (14.18 ticks)
+Sequential b&c:
+  Real time             =    0.05 sec. (55.09 ticks)
+                          ------------
+Total (root+branch&cut) =    0.06 sec. (69.27 ticks)
+Version identifier: 22.1.0.0 | 2022-03-09 | 1a383f8ce
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_Threads                                 1
+CPXPARAM_RandomSeed                              19
+CPXPARAM_TimeLimit                               1799.2101728001144
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+CPXPARAM_MIP_Tolerances_MIPGap                   0
+CPXPARAM_MIP_Tolerances_Integrality              1e-08
+Row 'c157' infeasible, all entries at implied bounds.
+Presolve time = 0.00 sec. (0.12 ticks)
+
+Root node processing (before b&c):
+  Real time             =    0.00 sec. (0.25 ticks)
+Sequential b&c:
+  Real time             =    0.00 sec. (0.00 ticks)
+                          ------------
+Total (root+branch&cut) =    0.00 sec. (0.25 ticks)
+Version identifier: 22.1.0.0 | 2022-03-09 | 1a383f8ce
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_Threads                                 1
+CPXPARAM_RandomSeed                              19
+CPXPARAM_TimeLimit                               1799.2073961000424
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+CPXPARAM_MIP_Tolerances_MIPGap                   0
+CPXPARAM_MIP_Tolerances_Integrality              1e-08
+7 of 8 MIP starts provided solutions.
+MIP start 'm7' defined initial solution with objective 6.0000.
+Retaining values of one MIP start for possible repair.
+Tried aggregator 2 times.
+MIP Presolve eliminated 69 rows and 32 columns.
+MIP Presolve modified 1594 coefficients.
+Aggregator did 2 substitutions.
+Reduced MIP has 95 rows, 176 columns, and 1137 nonzeros.
+Reduced MIP has 176 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (4.51 ticks)
+Probing time = 0.00 sec. (0.67 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+MIP Presolve modified 2 coefficients.
+Reduced MIP has 95 rows, 176 columns, and 1135 nonzeros.
+Reduced MIP has 176 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (0.98 ticks)
+Probing time = 0.00 sec. (0.67 ticks)
+Clique table members: 764.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: none, using 1 thread.
+Root relaxation solution time = 0.00 sec. (0.28 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                            6.0000    -5914.0000              --- 
+      0     0        0.0000     4        6.0000        0.0000       26  100.00%
+      0     0        0.0000     4        6.0000       Cuts: 6       55  100.00%
+      0     0        0.0000    16        6.0000       Cuts: 5       83  100.00%
+Repair heuristic found nothing.
+Detecting symmetries...
+      0     2        0.0000     6        6.0000        0.0000       83  100.00%
+Elapsed time = 0.02 sec. (18.05 ticks, tree = 0.01 MB, solutions = 7)
+
+Cover cuts applied:  6
+
+Root node processing (before b&c):
+  Real time             =    0.02 sec. (18.06 ticks)
+Sequential b&c:
+  Real time             =    0.02 sec. (26.60 ticks)
+                          ------------
+Total (root+branch&cut) =    0.03 sec. (44.66 ticks)
+Version identifier: 22.1.0.0 | 2022-03-09 | 1a383f8ce
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_Threads                                 1
+CPXPARAM_RandomSeed                              19
+CPXPARAM_TimeLimit                               1799.1426634001546
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+CPXPARAM_MIP_Tolerances_MIPGap                   0
+CPXPARAM_MIP_Tolerances_Integrality              1e-08
+Row 'c157' infeasible, all entries at implied bounds.
+Presolve time = 0.00 sec. (0.12 ticks)
+
+Root node processing (before b&c):
+  Real time             =    0.00 sec. (0.25 ticks)
+Sequential b&c:
+  Real time             =    0.00 sec. (0.00 ticks)
+                          ------------
+Total (root+branch&cut) =    0.00 sec. (0.25 ticks)
+Version identifier: 22.1.0.0 | 2022-03-09 | 1a383f8ce
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_Threads                                 1
+CPXPARAM_RandomSeed                              19
+CPXPARAM_TimeLimit                               1799.1402524001896
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+CPXPARAM_MIP_Tolerances_MIPGap                   0
+CPXPARAM_MIP_Tolerances_Integrality              1e-08
+6 of 7 MIP starts provided solutions.
+MIP start 'm5' defined initial solution with objective 37.0000.
+Retaining values of one MIP start for possible repair.
+Tried aggregator 2 times.
+MIP Presolve eliminated 69 rows and 32 columns.
+MIP Presolve modified 1744 coefficients.
+Aggregator did 2 substitutions.
+Reduced MIP has 96 rows, 176 columns, and 1180 nonzeros.
+Reduced MIP has 176 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (4.75 ticks)
+Probing time = 0.00 sec. (0.70 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+MIP Presolve modified 38 coefficients.
+Reduced MIP has 96 rows, 176 columns, and 1176 nonzeros.
+Reduced MIP has 176 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (1.05 ticks)
+Probing time = 0.02 sec. (0.68 ticks)
+Clique table members: 764.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: none, using 1 thread.
+Root relaxation solution time = 0.00 sec. (0.28 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                           37.0000    -5914.0000              --- 
+      0     0        0.0000     6       37.0000        0.0000       24  100.00%
+      0     0        0.0000     4       37.0000       Cuts: 5       47  100.00%
+      0     0        0.0000     8       37.0000       Cuts: 5       80  100.00%
+      0     0        0.0000    11       37.0000       Cuts: 3       84  100.00%
+Repair heuristic found nothing.
+Detecting symmetries...
+      0     2        0.0000     4       37.0000        0.0000       84  100.00%
+Elapsed time = 0.02 sec. (16.85 ticks, tree = 0.01 MB, solutions = 6)
+*   170+   26                            7.0000        0.0000           100.00%
+
+Cover cuts applied:  9
+
+Root node processing (before b&c):
+  Real time             =    0.02 sec. (16.87 ticks)
+Sequential b&c:
+  Real time             =    0.03 sec. (42.65 ticks)
+                          ------------
+Total (root+branch&cut) =    0.05 sec. (59.52 ticks)
+Version identifier: 22.1.0.0 | 2022-03-09 | 1a383f8ce
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_Threads                                 1
+CPXPARAM_RandomSeed                              19
+CPXPARAM_TimeLimit                               1799.0641918000765
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+CPXPARAM_MIP_Tolerances_MIPGap                   0
+CPXPARAM_MIP_Tolerances_Integrality              1e-08
+Infeasibility row 'c170':  0  = -1.
+Presolve time = 0.00 sec. (0.13 ticks)
+
+Root node processing (before b&c):
+  Real time             =    0.00 sec. (0.26 ticks)
+Sequential b&c:
+  Real time             =    0.00 sec. (0.00 ticks)
+                          ------------
+Total (root+branch&cut) =    0.00 sec. (0.26 ticks)
+Version identifier: 22.1.0.0 | 2022-03-09 | 1a383f8ce
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_Threads                                 1
+CPXPARAM_RandomSeed                              19
+CPXPARAM_TimeLimit                               1799.0617749001831
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+CPXPARAM_MIP_Tolerances_MIPGap                   0
+CPXPARAM_MIP_Tolerances_Integrality              1e-08
+6 of 7 MIP starts provided solutions.
+MIP start 'm7' defined initial solution with objective 37.0000.
+Retaining values of one MIP start for possible repair.
+Tried aggregator 2 times.
+MIP Presolve eliminated 69 rows and 32 columns.
+MIP Presolve modified 1879 coefficients.
+Aggregator did 2 substitutions.
+Reduced MIP has 97 rows, 176 columns, and 1258 nonzeros.
+Reduced MIP has 176 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (4.97 ticks)
+Probing time = 0.00 sec. (0.73 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+MIP Presolve modified 38 coefficients.
+Reduced MIP has 97 rows, 176 columns, and 1254 nonzeros.
+Reduced MIP has 176 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (1.09 ticks)
+Probing time = 0.00 sec. (0.71 ticks)
+Clique table members: 880.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: none, using 1 thread.
+Root relaxation solution time = 0.00 sec. (0.29 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                           37.0000    -5914.0000              --- 
+      0     0        0.0000     4       37.0000        0.0000       26  100.00%
+      0     0        0.0000     4       37.0000       Cuts: 6       55  100.00%
+      0     0        0.0000    14       37.0000       Cuts: 5       80  100.00%
+*     0+    0                           13.0000        0.0000           100.00%
+      0     0  -1.00000e+75     0       13.0000        0.0000       80  100.00%
+Repair heuristic succeeded.
+Detecting symmetries...
+      0     2        0.0000     4       13.0000        0.0000       80  100.00%
+Elapsed time = 0.02 sec. (20.41 ticks, tree = 0.01 MB, solutions = 7)
+*   270+    1                            7.0000        0.0000           100.00%
+
+Cover cuts applied:  8
+Implied bound cuts applied:  1
+Gomory fractional cuts applied:  1
+
+Root node processing (before b&c):
+  Real time             =    0.02 sec. (20.43 ticks)
+Sequential b&c:
+  Real time             =    0.03 sec. (33.83 ticks)
+                          ------------
+Total (root+branch&cut) =    0.05 sec. (54.25 ticks)
+Version identifier: 22.1.0.0 | 2022-03-09 | 1a383f8ce
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_Threads                                 1
+CPXPARAM_RandomSeed                              19
+CPXPARAM_TimeLimit                               1798.9929601000622
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+CPXPARAM_MIP_Tolerances_MIPGap                   0
+CPXPARAM_MIP_Tolerances_Integrality              1e-08
+Row 'c163' infeasible, all entries at implied bounds.
+Presolve time = 0.00 sec. (0.13 ticks)
+
+Root node processing (before b&c):
+  Real time             =    0.00 sec. (0.26 ticks)
+Sequential b&c:
+  Real time             =    0.00 sec. (0.00 ticks)
+                          ------------
+Total (root+branch&cut) =    0.00 sec. (0.26 ticks)
+Version identifier: 22.1.0.0 | 2022-03-09 | 1a383f8ce
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_Threads                                 1
+CPXPARAM_RandomSeed                              19
+CPXPARAM_TimeLimit                               1798.9903581000399
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+CPXPARAM_MIP_Tolerances_MIPGap                   0
+CPXPARAM_MIP_Tolerances_Integrality              1e-08
+7 of 8 MIP starts provided solutions.
+MIP start 'm7' defined initial solution with objective 13.0000.
+Retaining values of one MIP start for possible repair.
+Tried aggregator 2 times.
+MIP Presolve eliminated 69 rows and 32 columns.
+MIP Presolve modified 2028 coefficients.
+Aggregator did 2 substitutions.
+Reduced MIP has 98 rows, 176 columns, and 1324 nonzeros.
+Reduced MIP has 176 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (5.28 ticks)
+Probing time = 0.00 sec. (0.76 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+MIP Presolve modified 38 coefficients.
+Reduced MIP has 98 rows, 176 columns, and 1320 nonzeros.
+Reduced MIP has 176 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (1.14 ticks)
+Probing time = 0.00 sec. (0.74 ticks)
+Clique table members: 880.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: none, using 1 thread.
+Root relaxation solution time = 0.00 sec. (0.30 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                           13.0000    -5914.0000              --- 
+      0     0        0.0000     4       13.0000        0.0000       26  100.00%
+      0     0        0.0000     4       13.0000       Cuts: 6       58  100.00%
+      0     0        0.0000    14       13.0000       Cuts: 5       82  100.00%
+Repair heuristic found nothing.
+Detecting symmetries...
+      0     2       -0.0000     4       13.0000        0.0000       82  100.00%
+Elapsed time = 0.02 sec. (20.79 ticks, tree = 0.01 MB, solutions = 7)
+*   230    31      integral     0        7.0000        0.0000     1370  100.00%
+
+Cover cuts applied:  7
+Implied bound cuts applied:  1
+Gomory fractional cuts applied:  1
+
+Root node processing (before b&c):
+  Real time             =    0.02 sec. (20.81 ticks)
+Sequential b&c:
+  Real time             =    0.03 sec. (37.43 ticks)
+                          ------------
+Total (root+branch&cut) =    0.05 sec. (58.24 ticks)
+Version identifier: 22.1.0.0 | 2022-03-09 | 1a383f8ce
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_Threads                                 1
+CPXPARAM_RandomSeed                              19
+CPXPARAM_TimeLimit                               1798.9194893001113
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+CPXPARAM_MIP_Tolerances_MIPGap                   0
+CPXPARAM_MIP_Tolerances_Integrality              1e-08
+Row 'c159' infeasible, all entries at implied bounds.
+Presolve time = 0.00 sec. (0.12 ticks)
+
+Root node processing (before b&c):
+  Real time             =    0.00 sec. (0.25 ticks)
+Sequential b&c:
+  Real time             =    0.00 sec. (0.00 ticks)
+                          ------------
+Total (root+branch&cut) =    0.00 sec. (0.25 ticks)
+Version identifier: 22.1.0.0 | 2022-03-09 | 1a383f8ce
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_Threads                                 1
+CPXPARAM_RandomSeed                              19
+CPXPARAM_TimeLimit                               1798.9171333000995
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+CPXPARAM_MIP_Tolerances_MIPGap                   0
+CPXPARAM_MIP_Tolerances_Integrality              1e-08
+7 of 8 MIP starts provided solutions.
+MIP start 'm8' defined initial solution with objective 13.0000.
+Retaining values of one MIP start for possible repair.
+Tried aggregator 2 times.
+MIP Presolve eliminated 69 rows and 32 columns.
+MIP Presolve modified 2184 coefficients.
+Aggregator did 2 substitutions.
+Reduced MIP has 99 rows, 176 columns, and 1381 nonzeros.
+Reduced MIP has 176 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.02 sec. (5.61 ticks)
+Probing time = 0.00 sec. (0.79 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+MIP Presolve modified 38 coefficients.
+Reduced MIP has 99 rows, 176 columns, and 1377 nonzeros.
+Reduced MIP has 176 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (1.17 ticks)
+Probing time = 0.00 sec. (0.76 ticks)
+Clique table members: 880.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: none, using 1 thread.
+Root relaxation solution time = 0.00 sec. (0.31 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                           13.0000    -5914.0000              --- 
+      0     0        0.0000     4       13.0000        0.0000       26  100.00%
+      0     0        0.0000    12       13.0000       Cuts: 6       69  100.00%
+      0     0        0.0000     9       13.0000       Cuts: 2       76  100.00%
+      0     0        0.0000    24       13.0000       Cuts: 4       89  100.00%
+Repair heuristic found nothing.
+Detecting symmetries...
+      0     2        0.0000     4       13.0000        0.0000       89  100.00%
+Elapsed time = 0.03 sec. (21.16 ticks, tree = 0.01 MB, solutions = 7)
+
+Cover cuts applied:  9
+
+Root node processing (before b&c):
+  Real time             =    0.03 sec. (21.17 ticks)
+Sequential b&c:
+  Real time             =    0.03 sec. (39.74 ticks)
+                          ------------
+Total (root+branch&cut) =    0.06 sec. (60.91 ticks)
+Version identifier: 22.1.0.0 | 2022-03-09 | 1a383f8ce
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_Threads                                 1
+CPXPARAM_RandomSeed                              19
+CPXPARAM_TimeLimit                               1798.8441036001313
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+CPXPARAM_MIP_Tolerances_MIPGap                   0
+CPXPARAM_MIP_Tolerances_Integrality              1e-08
+Row 'c157' infeasible, all entries at implied bounds.
+Presolve time = 0.00 sec. (0.12 ticks)
+
+Root node processing (before b&c):
+  Real time             =    0.00 sec. (0.25 ticks)
+Sequential b&c:
+  Real time             =    0.00 sec. (0.00 ticks)
+                          ------------
+Total (root+branch&cut) =    0.00 sec. (0.25 ticks)
+Version identifier: 22.1.0.0 | 2022-03-09 | 1a383f8ce
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_Threads                                 1
+CPXPARAM_RandomSeed                              19
+CPXPARAM_TimeLimit                               1798.8415826000273
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+CPXPARAM_MIP_Tolerances_MIPGap                   0
+CPXPARAM_MIP_Tolerances_Integrality              1e-08
+6 of 7 MIP starts provided solutions.
+MIP start 'm6' defined initial solution with objective 37.0000.
+Retaining values of one MIP start for possible repair.
+Tried aggregator 2 times.
+MIP Presolve eliminated 69 rows and 32 columns.
+MIP Presolve modified 2307 coefficients.
+Aggregator did 2 substitutions.
+Reduced MIP has 100 rows, 176 columns, and 1449 nonzeros.
+Reduced MIP has 176 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.02 sec. (5.94 ticks)
+Probing time = 0.00 sec. (0.84 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+MIP Presolve modified 67 coefficients.
+Reduced MIP has 100 rows, 176 columns, and 1439 nonzeros.
+Reduced MIP has 176 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (1.29 ticks)
+Probing time = 0.00 sec. (0.78 ticks)
+Clique table members: 896.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: none, using 1 thread.
+Root relaxation solution time = 0.00 sec. (0.83 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                           37.0000    -5914.0000              --- 
+      0     0        0.0000     8       37.0000        0.0000      109  100.00%
+      0     0        0.0000     4       37.0000       Cuts: 3      116  100.00%
+      0     0        0.0000    20       37.0000       Cuts: 5      143  100.00%
+Repair heuristic found nothing.
+Detecting symmetries...
+      0     2        0.0000     4       37.0000        0.0000      143  100.00%
+Elapsed time = 0.03 sec. (21.38 ticks, tree = 0.01 MB, solutions = 6)
+*   175    14      integral     0       34.0000        0.0000     1485  100.00%
+
+Cover cuts applied:  9
+
+Root node processing (before b&c):
+  Real time             =    0.03 sec. (21.40 ticks)
+Sequential b&c:
+  Real time             =    0.02 sec. (32.20 ticks)
+                          ------------
+Total (root+branch&cut) =    0.05 sec. (53.60 ticks)
+Version identifier: 22.1.0.0 | 2022-03-09 | 1a383f8ce
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_Threads                                 1
+CPXPARAM_RandomSeed                              19
+CPXPARAM_TimeLimit                               1798.7717915000394
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+CPXPARAM_MIP_Tolerances_MIPGap                   0
+CPXPARAM_MIP_Tolerances_Integrality              1e-08
+Row 'c161' infeasible, all entries at implied bounds.
+Presolve time = 0.00 sec. (0.12 ticks)
+
+Root node processing (before b&c):
+  Real time             =    0.00 sec. (0.25 ticks)
+Sequential b&c:
+  Real time             =    0.00 sec. (0.00 ticks)
+                          ------------
+Total (root+branch&cut) =    0.00 sec. (0.25 ticks)
+Version identifier: 22.1.0.0 | 2022-03-09 | 1a383f8ce
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_Threads                                 1
+CPXPARAM_RandomSeed                              19
+CPXPARAM_TimeLimit                               1798.769382199971
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+CPXPARAM_MIP_Tolerances_MIPGap                   0
+CPXPARAM_MIP_Tolerances_Integrality              1e-08
+6 of 7 MIP starts provided solutions.
+MIP start 'm7' defined initial solution with objective 37.0000.
+Retaining values of one MIP start for possible repair.
+Tried aggregator 2 times.
+MIP Presolve eliminated 69 rows and 32 columns.
+MIP Presolve modified 2437 coefficients.
+Aggregator did 2 substitutions.
+Reduced MIP has 101 rows, 176 columns, and 1512 nonzeros.
+Reduced MIP has 176 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (6.20 ticks)
+Probing time = 0.00 sec. (0.89 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+MIP Presolve modified 64 coefficients.
+Reduced MIP has 101 rows, 176 columns, and 1505 nonzeros.
+Reduced MIP has 176 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (1.30 ticks)
+Probing time = 0.00 sec. (0.83 ticks)
+Clique table members: 998.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: none, using 1 thread.
+Root relaxation solution time = 0.00 sec. (0.36 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                           37.0000    -5914.0000              --- 
+      0     0        0.0000     6       37.0000        0.0000       34  100.00%
+      0     0        0.0000    10       37.0000       Cuts: 4       93  100.00%
+      0     0        0.0000     9       37.0000      Fract: 1       96  100.00%
+Repair heuristic found nothing.
+Detecting symmetries...
+      0     2        0.0000     7       37.0000        0.0000       99  100.00%
+Elapsed time = 0.02 sec. (17.78 ticks, tree = 0.01 MB, solutions = 6)
+
+Cover cuts applied:  7
+Implied bound cuts applied:  2
+Gomory fractional cuts applied:  1
+
+Root node processing (before b&c):
+  Real time             =    0.02 sec. (17.79 ticks)
+Sequential b&c:
+  Real time             =    0.03 sec. (49.46 ticks)
+                          ------------
+Total (root+branch&cut) =    0.05 sec. (67.26 ticks)
+Version identifier: 22.1.0.0 | 2022-03-09 | 1a383f8ce
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_Threads                                 1
+CPXPARAM_RandomSeed                              19
+CPXPARAM_TimeLimit                               1798.6927364000585
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+CPXPARAM_MIP_Tolerances_MIPGap                   0
+CPXPARAM_MIP_Tolerances_Integrality              1e-08
+Row 'c161' infeasible, all entries at implied bounds.
+Presolve time = 0.00 sec. (0.12 ticks)
+
+Root node processing (before b&c):
+  Real time             =    0.00 sec. (0.25 ticks)
+Sequential b&c:
+  Real time             =    0.00 sec. (0.00 ticks)
+                          ------------
+Total (root+branch&cut) =    0.00 sec. (0.25 ticks)
+Version identifier: 22.1.0.0 | 2022-03-09 | 1a383f8ce
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_Threads                                 1
+CPXPARAM_RandomSeed                              19
+CPXPARAM_TimeLimit                               1798.6900084000081
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+CPXPARAM_MIP_Tolerances_MIPGap                   0
+CPXPARAM_MIP_Tolerances_Integrality              1e-08
+5 of 6 MIP starts provided solutions.
+MIP start 'm2' defined initial solution with objective 48.0000.
+Retaining values of one MIP start for possible repair.
+Tried aggregator 2 times.
+MIP Presolve eliminated 69 rows and 32 columns.
+MIP Presolve modified 2594 coefficients.
+Aggregator did 2 substitutions.
+Reduced MIP has 102 rows, 176 columns, and 1575 nonzeros.
+Reduced MIP has 176 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (6.50 ticks)
+Probing time = 0.00 sec. (0.92 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+MIP Presolve modified 64 coefficients.
+Reduced MIP has 102 rows, 176 columns, and 1568 nonzeros.
+Reduced MIP has 176 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (1.34 ticks)
+Probing time = 0.00 sec. (0.86 ticks)
+Clique table members: 998.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: none, using 1 thread.
+Root relaxation solution time = 0.00 sec. (0.36 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                           48.0000    -5914.0000              --- 
+      0     0        0.0000     6       48.0000        0.0000       34  100.00%
+      0     0        0.0000    10       48.0000       Cuts: 4       92  100.00%
+      0     0        0.0000     9       48.0000      Fract: 1       95  100.00%
+*     0+    0                           47.0000        0.0000           100.00%
+      0     0  -1.00000e+75     0       47.0000        0.0000       98  100.00%
+*     0+    0                           38.0000        0.0000           100.00%
+      0     0  -1.00000e+75     0       38.0000        0.0000       98  100.00%
+Repair heuristic succeeded.
+Detecting symmetries...
+      0     2        0.0000     7       38.0000        0.0000       98  100.00%
+Elapsed time = 0.02 sec. (18.54 ticks, tree = 0.01 MB, solutions = 7)
+
+Cover cuts applied:  13
+Implied bound cuts applied:  2
+Gomory fractional cuts applied:  1
+
+Root node processing (before b&c):
+  Real time             =    0.02 sec. (18.56 ticks)
+Sequential b&c:
+  Real time             =    0.03 sec. (52.22 ticks)
+                          ------------
+Total (root+branch&cut) =    0.05 sec. (70.78 ticks)
+Version identifier: 22.1.0.0 | 2022-03-09 | 1a383f8ce
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_Threads                                 1
+CPXPARAM_RandomSeed                              19
+CPXPARAM_TimeLimit                               1798.6133425000589
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+CPXPARAM_MIP_Tolerances_MIPGap                   0
+CPXPARAM_MIP_Tolerances_Integrality              1e-08
+Row 'c161' infeasible, all entries at implied bounds.
+Presolve time = 0.00 sec. (0.12 ticks)
+
+Root node processing (before b&c):
+  Real time             =    0.00 sec. (0.25 ticks)
+Sequential b&c:
+  Real time             =    0.00 sec. (0.00 ticks)
+                          ------------
+Total (root+branch&cut) =    0.00 sec. (0.25 ticks)
+Version identifier: 22.1.0.0 | 2022-03-09 | 1a383f8ce
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_Threads                                 1
+CPXPARAM_RandomSeed                              19
+CPXPARAM_TimeLimit                               1798.610922700027
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+CPXPARAM_MIP_Tolerances_MIPGap                   0
+CPXPARAM_MIP_Tolerances_Integrality              1e-08
+6 of 7 MIP starts provided solutions.
+MIP start 'm6' defined initial solution with objective 47.0000.
+Retaining values of one MIP start for possible repair.
+Tried aggregator 2 times.
+MIP Presolve eliminated 69 rows and 32 columns.
+MIP Presolve modified 2723 coefficients.
+Aggregator did 2 substitutions.
+Reduced MIP has 103 rows, 176 columns, and 1637 nonzeros.
+Reduced MIP has 176 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (6.81 ticks)
+Probing time = 0.00 sec. (0.95 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+MIP Presolve modified 64 coefficients.
+Reduced MIP has 103 rows, 176 columns, and 1630 nonzeros.
+Reduced MIP has 176 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (1.39 ticks)
+Probing time = 0.00 sec. (0.89 ticks)
+Clique table members: 998.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: none, using 1 thread.
+Root relaxation solution time = 0.00 sec. (0.37 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                           47.0000    -5914.0000              --- 
+      0     0        0.0000     6       47.0000        0.0000       34  100.00%
+      0     0        0.0000     8       47.0000       Cuts: 4       90  100.00%
+      0     0       -0.0000    13       47.0000       Cuts: 4      114  100.00%
+Repair heuristic found nothing.
+Detecting symmetries...
+      0     2       -0.0000    13       47.0000        0.0000      114  100.00%
+Elapsed time = 0.02 sec. (20.40 ticks, tree = 0.01 MB, solutions = 6)
+*    40+    1                           46.0000        0.0000           100.00%
+*    41     2      integral     0       42.0000        0.0000      509  100.00%
+*    46     2      integral     0       40.0000        0.0000      550  100.00%
+*   170+   11                           39.0000        0.0000           100.00%
+
+Cover cuts applied:  7
+Lift and project cuts applied:  1
+Gomory fractional cuts applied:  2
+
+Root node processing (before b&c):
+  Real time             =    0.02 sec. (20.41 ticks)
+Sequential b&c:
+  Real time             =    0.02 sec. (27.27 ticks)
+                          ------------
+Total (root+branch&cut) =    0.03 sec. (47.69 ticks)
+Version identifier: 22.1.0.0 | 2022-03-09 | 1a383f8ce
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_Threads                                 1
+CPXPARAM_RandomSeed                              19
+CPXPARAM_TimeLimit                               1798.5507726999931
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+CPXPARAM_MIP_Tolerances_MIPGap                   0
+CPXPARAM_MIP_Tolerances_Integrality              1e-08
+Row 'c157' infeasible, all entries at implied bounds.
+Presolve time = 0.00 sec. (0.12 ticks)
+
+Root node processing (before b&c):
+  Real time             =    0.00 sec. (0.25 ticks)
+Sequential b&c:
+  Real time             =    0.00 sec. (0.00 ticks)
+                          ------------
+Total (root+branch&cut) =    0.00 sec. (0.25 ticks)
+Version identifier: 22.1.0.0 | 2022-03-09 | 1a383f8ce
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_Threads                                 1
+CPXPARAM_RandomSeed                              19
+CPXPARAM_TimeLimit                               1798.5481317001395
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+CPXPARAM_MIP_Tolerances_MIPGap                   0
+CPXPARAM_MIP_Tolerances_Integrality              1e-08
+9 of 10 MIP starts provided solutions.
+MIP start 'm9' defined initial solution with objective 40.0000.
+Retaining values of one MIP start for possible repair.
+Tried aggregator 2 times.
+MIP Presolve eliminated 69 rows and 32 columns.
+MIP Presolve modified 2855 coefficients.
+Aggregator did 2 substitutions.
+Reduced MIP has 104 rows, 176 columns, and 1697 nonzeros.
+Reduced MIP has 176 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (7.13 ticks)
+Probing time = 0.00 sec. (0.98 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+MIP Presolve modified 64 coefficients.
+Reduced MIP has 104 rows, 176 columns, and 1690 nonzeros.
+Reduced MIP has 176 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (1.42 ticks)
+Probing time = 0.00 sec. (0.92 ticks)
+Clique table members: 1013.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: none, using 1 thread.
+Root relaxation solution time = 0.00 sec. (0.38 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                           40.0000    -5914.0000              --- 
+      0     0        0.0000     6       40.0000        0.0000       34  100.00%
+      0     0        0.0000    11       40.0000       Cuts: 4       97  100.00%
+      0     0        0.0000    14       40.0000       Cuts: 3      104  100.00%
+Repair heuristic found nothing.
+Detecting symmetries...
+      0     2        0.0000     4       40.0000        0.0000      107  100.00%
+Elapsed time = 0.03 sec. (25.69 ticks, tree = 0.01 MB, solutions = 9)
+
+Cover cuts applied:  11
+
+Root node processing (before b&c):
+  Real time             =    0.03 sec. (25.70 ticks)
+Sequential b&c:
+  Real time             =    0.02 sec. (40.17 ticks)
+                          ------------
+Total (root+branch&cut) =    0.05 sec. (65.88 ticks)
+Version identifier: 22.1.0.0 | 2022-03-09 | 1a383f8ce
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_Threads                                 1
+CPXPARAM_RandomSeed                              19
+CPXPARAM_TimeLimit                               1798.4729695001151
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+CPXPARAM_MIP_Tolerances_MIPGap                   0
+CPXPARAM_MIP_Tolerances_Integrality              1e-08
+Row 'c157' infeasible, all entries at implied bounds.
+Presolve time = 0.00 sec. (0.12 ticks)
+
+Root node processing (before b&c):
+  Real time             =    0.00 sec. (0.25 ticks)
+Sequential b&c:
+  Real time             =    0.00 sec. (0.00 ticks)
+                          ------------
+Total (root+branch&cut) =    0.00 sec. (0.25 ticks)
+Version identifier: 22.1.0.0 | 2022-03-09 | 1a383f8ce
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_Threads                                 1
+CPXPARAM_RandomSeed                              19
+CPXPARAM_TimeLimit                               1798.4704672000371
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+CPXPARAM_MIP_Tolerances_MIPGap                   0
+CPXPARAM_MIP_Tolerances_Integrality              1e-08
+8 of 9 MIP starts provided solutions.
+MIP start 'm7' defined initial solution with objective 42.0000.
+Retaining values of one MIP start for possible repair.
+Tried aggregator 2 times.
+MIP Presolve eliminated 69 rows and 32 columns.
+MIP Presolve modified 2980 coefficients.
+Aggregator did 2 substitutions.
+Reduced MIP has 105 rows, 176 columns, and 1760 nonzeros.
+Reduced MIP has 176 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (7.44 ticks)
+Probing time = 0.00 sec. (1.01 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+MIP Presolve modified 64 coefficients.
+Reduced MIP has 105 rows, 176 columns, and 1753 nonzeros.
+Reduced MIP has 176 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (1.47 ticks)
+Probing time = 0.00 sec. (0.96 ticks)
+Clique table members: 1050.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: none, using 1 thread.
+Root relaxation solution time = 0.00 sec. (0.39 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                           42.0000    -5914.0000              --- 
+      0     0        0.0000     6       42.0000        0.0000       34  100.00%
+      0     0        0.0000    20       42.0000       Cuts: 4       88  100.00%
+      0     0        0.0000     9       42.0000       Cuts: 5      101  100.00%
+      0     0        0.0000    10       42.0000       Cuts: 3      114  100.00%
+*     0+    0                           41.0000        0.0000           100.00%
+      0     0  -1.00000e+75     0       41.0000        0.0000      114  100.00%
+Repair heuristic succeeded.
+Detecting symmetries...
+      0     2        0.0000     4       41.0000        0.0000      114  100.00%
+Elapsed time = 0.02 sec. (24.04 ticks, tree = 0.01 MB, solutions = 9)
+
+Cover cuts applied:  5
+Gomory fractional cuts applied:  1
+
+Root node processing (before b&c):
+  Real time             =    0.02 sec. (24.05 ticks)
+Sequential b&c:
+  Real time             =    0.03 sec. (28.65 ticks)
+                          ------------
+Total (root+branch&cut) =    0.05 sec. (52.71 ticks)
+Version identifier: 22.1.0.0 | 2022-03-09 | 1a383f8ce
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_Threads                                 1
+CPXPARAM_RandomSeed                              19
+CPXPARAM_TimeLimit                               1798.4053553000558
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+CPXPARAM_MIP_Tolerances_MIPGap                   0
+CPXPARAM_MIP_Tolerances_Integrality              1e-08
+Row 'c157' infeasible, all entries at implied bounds.
+Presolve time = 0.00 sec. (0.12 ticks)
+
+Root node processing (before b&c):
+  Real time             =    0.00 sec. (0.25 ticks)
+Sequential b&c:
+  Real time             =    0.00 sec. (0.00 ticks)
+                          ------------
+Total (root+branch&cut) =    0.00 sec. (0.25 ticks)
+Version identifier: 22.1.0.0 | 2022-03-09 | 1a383f8ce
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_Threads                                 1
+CPXPARAM_RandomSeed                              19
+CPXPARAM_TimeLimit                               1798.4029718001839
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+CPXPARAM_MIP_Tolerances_MIPGap                   0
+CPXPARAM_MIP_Tolerances_Integrality              1e-08
+8 of 9 MIP starts provided solutions.
+MIP start 'm9' defined initial solution with objective 42.0000.
+Retaining values of one MIP start for possible repair.
+Tried aggregator 2 times.
+MIP Presolve eliminated 69 rows and 32 columns.
+MIP Presolve modified 3086 coefficients.
+Aggregator did 2 substitutions.
+Reduced MIP has 106 rows, 176 columns, and 1837 nonzeros.
+Reduced MIP has 176 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.01 sec. (7.79 ticks)
+Probing time = 0.00 sec. (1.07 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+MIP Presolve modified 118 coefficients.
+Reduced MIP has 106 rows, 176 columns, and 1800 nonzeros.
+Reduced MIP has 176 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (1.88 ticks)
+Probing time = 0.00 sec. (0.99 ticks)
+Clique table members: 1101.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: none, using 1 thread.
+Root relaxation solution time = 0.00 sec. (0.77 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                           42.0000    -5914.0000              --- 
+      0     0        0.0000     8       42.0000        0.0000       94  100.00%
+      0     0        0.0000    14       42.0000       Cuts: 9      109  100.00%
+      0     0        0.0000    21       42.0000       Cuts: 3      123  100.00%
+Repair heuristic found nothing.
+Detecting symmetries...
+      0     2        0.0000     4       42.0000        0.0000      123  100.00%
+Elapsed time = 0.03 sec. (25.97 ticks, tree = 0.01 MB, solutions = 8)
+*   404    42      integral     0       41.0000        0.0000     1732  100.00%
+
+Cover cuts applied:  6
+Implied bound cuts applied:  1
+
+Root node processing (before b&c):
+  Real time             =    0.03 sec. (25.99 ticks)
+Sequential b&c:
+  Real time             =    0.03 sec. (49.90 ticks)
+                          ------------
+Total (root+branch&cut) =    0.06 sec. (75.90 ticks)
+Version identifier: 22.1.0.0 | 2022-03-09 | 1a383f8ce
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_Threads                                 1
+CPXPARAM_RandomSeed                              19
+CPXPARAM_TimeLimit                               1798.3212264999747
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+CPXPARAM_MIP_Tolerances_MIPGap                   0
+CPXPARAM_MIP_Tolerances_Integrality              1e-08
+Row 'c159' infeasible, all entries at implied bounds.
+Presolve time = 0.00 sec. (0.12 ticks)
+
+Root node processing (before b&c):
+  Real time             =    0.00 sec. (0.25 ticks)
+Sequential b&c:
+  Real time             =    0.00 sec. (0.00 ticks)
+                          ------------
+Total (root+branch&cut) =    0.00 sec. (0.25 ticks)
+Version identifier: 22.1.0.0 | 2022-03-09 | 1a383f8ce
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_Threads                                 1
+CPXPARAM_RandomSeed                              19
+CPXPARAM_TimeLimit                               1798.3189344999846
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+CPXPARAM_MIP_Tolerances_MIPGap                   0
+CPXPARAM_MIP_Tolerances_Integrality              1e-08
+8 of 9 MIP starts provided solutions.
+MIP start 'm9' defined initial solution with objective 42.0000.
+Retaining values of one MIP start for possible repair.
+Tried aggregator 2 times.
+MIP Presolve eliminated 69 rows and 32 columns.
+MIP Presolve modified 3250 coefficients.
+Aggregator did 2 substitutions.
+Reduced MIP has 107 rows, 176 columns, and 1895 nonzeros.
+Reduced MIP has 176 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (8.12 ticks)
+Probing time = 0.00 sec. (1.10 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+MIP Presolve modified 114 coefficients.
+Reduced MIP has 107 rows, 176 columns, and 1858 nonzeros.
+Reduced MIP has 176 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (1.89 ticks)
+Probing time = 0.00 sec. (0.99 ticks)
+Clique table members: 1116.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: none, using 1 thread.
+Root relaxation solution time = 0.00 sec. (0.93 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                           42.0000    -5914.0000              --- 
+      0     0        0.0000     8       42.0000        0.0000      108  100.00%
+      0     0        0.0000    15       42.0000       Cuts: 4      140  100.00%
+      0     0       -0.0000    17       42.0000       Cuts: 3      159  100.00%
+Repair heuristic found nothing.
+Detecting symmetries...
+      0     2        0.0000    12       42.0000        0.0000      159  100.00%
+Elapsed time = 0.02 sec. (25.88 ticks, tree = 0.01 MB, solutions = 8)
+
+Cover cuts applied:  10
+Implied bound cuts applied:  1
+Lift and project cuts applied:  1
+
+Root node processing (before b&c):
+  Real time             =    0.02 sec. (25.90 ticks)
+Sequential b&c:
+  Real time             =    0.03 sec. (45.57 ticks)
+                          ------------
+Total (root+branch&cut) =    0.05 sec. (71.47 ticks)
+Version identifier: 22.1.0.0 | 2022-03-09 | 1a383f8ce
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_Threads                                 1
+CPXPARAM_RandomSeed                              19
+CPXPARAM_TimeLimit                               1798.2431229001377
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+CPXPARAM_MIP_Tolerances_MIPGap                   0
+CPXPARAM_MIP_Tolerances_Integrality              1e-08
+Row 'c159' infeasible, all entries at implied bounds.
+Presolve time = 0.00 sec. (0.12 ticks)
+
+Root node processing (before b&c):
+  Real time             =    0.00 sec. (0.25 ticks)
+Sequential b&c:
+  Real time             =    0.00 sec. (0.00 ticks)
+                          ------------
+Total (root+branch&cut) =    0.00 sec. (0.25 ticks)
+Version identifier: 22.1.0.0 | 2022-03-09 | 1a383f8ce
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_Threads                                 1
+CPXPARAM_RandomSeed                              19
+CPXPARAM_TimeLimit                               1798.2405878000427
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+CPXPARAM_MIP_Tolerances_MIPGap                   0
+CPXPARAM_MIP_Tolerances_Integrality              1e-08
+7 of 8 MIP starts provided solutions.
+MIP start 'm5' defined initial solution with objective 46.0000.
+Retaining values of one MIP start for possible repair.
+Tried aggregator 2 times.
+MIP Presolve eliminated 69 rows and 32 columns.
+MIP Presolve modified 3375 coefficients.
+Aggregator did 2 substitutions.
+Reduced MIP has 108 rows, 176 columns, and 1958 nonzeros.
+Reduced MIP has 176 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (8.43 ticks)
+Probing time = 0.00 sec. (1.13 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+MIP Presolve modified 108 coefficients.
+Reduced MIP has 108 rows, 176 columns, and 1927 nonzeros.
+Reduced MIP has 176 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (1.90 ticks)
+Probing time = 0.00 sec. (1.03 ticks)
+Clique table members: 1150.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: none, using 1 thread.
+Root relaxation solution time = 0.00 sec. (0.41 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                           46.0000    -5914.0000              --- 
+      0     0        0.0000     6       46.0000        0.0000       31  100.00%
+      0     0        0.0000    10       46.0000       Cuts: 4       51  100.00%
+Repair heuristic found nothing.
+Detecting symmetries...
+      0     2        0.0000     6       46.0000        0.0000       51  100.00%
+Elapsed time = 0.02 sec. (20.09 ticks, tree = 0.01 MB, solutions = 7)
+*   226     6      integral     0       43.0000        0.0000     2123  100.00%
+
+Cover cuts applied:  7
+Implied bound cuts applied:  2
+
+Root node processing (before b&c):
+  Real time             =    0.02 sec. (20.11 ticks)
+Sequential b&c:
+  Real time             =    0.03 sec. (42.22 ticks)
+                          ------------
+Total (root+branch&cut) =    0.05 sec. (62.32 ticks)
+Version identifier: 22.1.0.0 | 2022-03-09 | 1a383f8ce
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_Threads                                 1
+CPXPARAM_RandomSeed                              19
+CPXPARAM_TimeLimit                               1798.1707385000773
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+CPXPARAM_MIP_Tolerances_MIPGap                   0
+CPXPARAM_MIP_Tolerances_Integrality              1e-08
+Row 'c159' infeasible, all entries at implied bounds.
+Presolve time = 0.00 sec. (0.12 ticks)
+
+Root node processing (before b&c):
+  Real time             =    0.00 sec. (0.24 ticks)
+Sequential b&c:
+  Real time             =    0.00 sec. (0.00 ticks)
+                          ------------
+Total (root+branch&cut) =    0.00 sec. (0.24 ticks)
+Version identifier: 22.1.0.0 | 2022-03-09 | 1a383f8ce
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_Threads                                 1
+CPXPARAM_RandomSeed                              19
+CPXPARAM_TimeLimit                               1798.168088800041
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+CPXPARAM_MIP_Tolerances_MIPGap                   0
+CPXPARAM_MIP_Tolerances_Integrality              1e-08
+7 of 8 MIP starts provided solutions.
+MIP start 'm8' defined initial solution with objective 46.0000.
+Retaining values of one MIP start for possible repair.
+Tried aggregator 2 times.
+MIP Presolve eliminated 69 rows and 32 columns.
+MIP Presolve modified 3502 coefficients.
+Aggregator did 2 substitutions.
+Reduced MIP has 109 rows, 176 columns, and 2035 nonzeros.
+Reduced MIP has 176 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.02 sec. (8.76 ticks)
+Probing time = 0.00 sec. (1.17 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+MIP Presolve modified 108 coefficients.
+Reduced MIP has 109 rows, 176 columns, and 2004 nonzeros.
+Reduced MIP has 176 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (1.97 ticks)
+Probing time = 0.00 sec. (1.07 ticks)
+Clique table members: 1187.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: none, using 1 thread.
+Root relaxation solution time = 0.00 sec. (0.42 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                           46.0000    -5914.0000              --- 
+      0     0        0.0000     6       46.0000        0.0000       31  100.00%
+      0     0        0.0000    10       46.0000       Cuts: 4       50  100.00%
+Repair heuristic found nothing.
+Detecting symmetries...
+      0     2        0.0000     6       46.0000        0.0000       50  100.00%
+Elapsed time = 0.03 sec. (20.71 ticks, tree = 0.01 MB, solutions = 7)
+*   337     2      integral     0       45.0000        0.0000     1953  100.00%
+
+Cover cuts applied:  6
+
+Root node processing (before b&c):
+  Real time             =    0.03 sec. (20.73 ticks)
+Sequential b&c:
+  Real time             =    0.02 sec. (39.21 ticks)
+                          ------------
+Total (root+branch&cut) =    0.05 sec. (59.94 ticks)
+Version identifier: 22.1.0.0 | 2022-03-09 | 1a383f8ce
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_Threads                                 1
+CPXPARAM_RandomSeed                              19
+CPXPARAM_TimeLimit                               1798.0994850001298
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+CPXPARAM_MIP_Tolerances_MIPGap                   0
+CPXPARAM_MIP_Tolerances_Integrality              1e-08
+Row 'c157' infeasible, all entries at implied bounds.
+Presolve time = 0.00 sec. (0.12 ticks)
+
+Root node processing (before b&c):
+  Real time             =    0.00 sec. (0.25 ticks)
+Sequential b&c:
+  Real time             =    0.00 sec. (0.00 ticks)
+                          ------------
+Total (root+branch&cut) =    0.00 sec. (0.25 ticks)
+Version identifier: 22.1.0.0 | 2022-03-09 | 1a383f8ce
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_Threads                                 1
+CPXPARAM_RandomSeed                              19
+CPXPARAM_TimeLimit                               1798.0970110001508
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+CPXPARAM_MIP_Tolerances_MIPGap                   0
+CPXPARAM_MIP_Tolerances_Integrality              1e-08
+7 of 8 MIP starts provided solutions.
+MIP start 'm8' defined initial solution with objective 46.0000.
+Retaining values of one MIP start for possible repair.
+Tried aggregator 2 times.
+MIP Presolve eliminated 69 rows and 32 columns.
+MIP Presolve modified 3671 coefficients.
+Aggregator did 2 substitutions.
+Reduced MIP has 110 rows, 176 columns, and 2082 nonzeros.
+Reduced MIP has 176 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (9.91 ticks)
+Probing time = 0.00 sec. (1.18 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+MIP Presolve modified 108 coefficients.
+Reduced MIP has 110 rows, 176 columns, and 2051 nonzeros.
+Reduced MIP has 176 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.02 sec. (2.00 ticks)
+Probing time = 0.00 sec. (1.08 ticks)
+Clique table members: 1216.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: none, using 1 thread.
+Root relaxation solution time = 0.00 sec. (0.44 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                           46.0000    -5914.0000              --- 
+      0     0        0.0000     6       46.0000        0.0000       34  100.00%
+      0     0        0.0000     6       46.0000       Cuts: 4      100  100.00%
+      0     0        0.0000    11       46.0000       Cuts: 5      111  100.00%
+Repair heuristic found nothing.
+Detecting symmetries...
+      0     2        0.0000     4       46.0000        0.0000      111  100.00%
+Elapsed time = 0.02 sec. (25.62 ticks, tree = 0.01 MB, solutions = 7)
+
+Cover cuts applied:  10
+
+Root node processing (before b&c):
+  Real time             =    0.02 sec. (25.64 ticks)
+Sequential b&c:
+  Real time             =    0.05 sec. (64.90 ticks)
+                          ------------
+Total (root+branch&cut) =    0.06 sec. (90.54 ticks)
+Version identifier: 22.1.0.0 | 2022-03-09 | 1a383f8ce
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_Threads                                 1
+CPXPARAM_RandomSeed                              19
+CPXPARAM_TimeLimit                               1798.0042795001063
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+CPXPARAM_MIP_Tolerances_MIPGap                   0
+CPXPARAM_MIP_Tolerances_Integrality              1e-08
+Row 'c157' infeasible, all entries at implied bounds.
+Presolve time = 0.00 sec. (0.12 ticks)
+
+Root node processing (before b&c):
+  Real time             =    0.00 sec. (0.25 ticks)
+Sequential b&c:
+  Real time             =    0.00 sec. (0.00 ticks)
+                          ------------
+Total (root+branch&cut) =    0.00 sec. (0.25 ticks)
+Version identifier: 22.1.0.0 | 2022-03-09 | 1a383f8ce
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_Threads                                 1
+CPXPARAM_RandomSeed                              19
+CPXPARAM_TimeLimit                               1798.0017381999642
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+CPXPARAM_MIP_Tolerances_MIPGap                   0
+CPXPARAM_MIP_Tolerances_Integrality              1e-08
+6 of 7 MIP starts provided solutions.
+MIP start 'm4' defined initial solution with objective 47.0000.
+Retaining values of one MIP start for possible repair.
+Tried aggregator 2 times.
+MIP Presolve eliminated 69 rows and 32 columns.
+MIP Presolve modified 3795 coefficients.
+Aggregator did 2 substitutions.
+Reduced MIP has 111 rows, 176 columns, and 2146 nonzeros.
+Reduced MIP has 176 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (10.23 ticks)
+Probing time = 0.02 sec. (1.21 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+MIP Presolve modified 108 coefficients.
+Reduced MIP has 111 rows, 176 columns, and 2115 nonzeros.
+Reduced MIP has 176 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (2.05 ticks)
+Probing time = 0.00 sec. (1.11 ticks)
+Clique table members: 1233.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: none, using 1 thread.
+Root relaxation solution time = 0.00 sec. (0.45 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                           47.0000    -5914.0000              --- 
+      0     0        0.0000     6       47.0000        0.0000       34  100.00%
+      0     0        0.0000     8       47.0000       Cuts: 4       78  100.00%
+      0     0        0.0000     6       47.0000       Cuts: 5      106  100.00%
+      0     0        0.0000    13       47.0000       Cuts: 2      107  100.00%
+Repair heuristic found nothing.
+Detecting symmetries...
+      0     2        0.0000     4       47.0000        0.0000      107  100.00%
+Elapsed time = 0.02 sec. (26.78 ticks, tree = 0.01 MB, solutions = 6)
+
+Cover cuts applied:  10
+
+Root node processing (before b&c):
+  Real time             =    0.02 sec. (26.80 ticks)
+Sequential b&c:
+  Real time             =    0.03 sec. (42.69 ticks)
+                          ------------
+Total (root+branch&cut) =    0.05 sec. (69.49 ticks)
+Version identifier: 22.1.0.0 | 2022-03-09 | 1a383f8ce
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_Threads                                 1
+CPXPARAM_RandomSeed                              19
+CPXPARAM_TimeLimit                               1797.926731399959
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+CPXPARAM_MIP_Tolerances_MIPGap                   0
+CPXPARAM_MIP_Tolerances_Integrality              1e-08
+Row 'c159' infeasible, all entries at implied bounds.
+Presolve time = 0.00 sec. (0.12 ticks)
+
+Root node processing (before b&c):
+  Real time             =    0.00 sec. (0.25 ticks)
+Sequential b&c:
+  Real time             =    0.00 sec. (0.00 ticks)
+                          ------------
+Total (root+branch&cut) =    0.00 sec. (0.25 ticks)
+Version identifier: 22.1.0.0 | 2022-03-09 | 1a383f8ce
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_Threads                                 1
+CPXPARAM_RandomSeed                              19
+CPXPARAM_TimeLimit                               1797.9239960999694
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+CPXPARAM_MIP_Tolerances_MIPGap                   0
+CPXPARAM_MIP_Tolerances_Integrality              1e-08
+5 of 6 MIP starts provided solutions.
+MIP start 'm2' defined initial solution with objective 48.0000.
+Retaining values of one MIP start for possible repair.
+Tried aggregator 2 times.
+MIP Presolve eliminated 69 rows and 32 columns.
+MIP Presolve modified 3957 coefficients.
+Aggregator did 2 substitutions.
+Reduced MIP has 112 rows, 176 columns, and 2202 nonzeros.
+Reduced MIP has 176 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (10.59 ticks)
+Probing time = 0.02 sec. (1.23 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+MIP Presolve modified 108 coefficients.
+Reduced MIP has 112 rows, 176 columns, and 2171 nonzeros.
+Reduced MIP has 176 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (2.09 ticks)
+Probing time = 0.00 sec. (1.13 ticks)
+Clique table members: 1280.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: none, using 1 thread.
+Root relaxation solution time = 0.00 sec. (0.46 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                           48.0000    -5914.0000              --- 
+      0     0        0.0000     6       48.0000        0.0000       34  100.00%
+      0     0        0.0000     6       48.0000       Cuts: 4       89  100.00%
+      0     0       -0.0000    17       48.0000       Cuts: 5      135  100.00%
+Repair heuristic found nothing.
+Detecting symmetries...
+      0     2        0.0000     4       48.0000        0.0000      135  100.00%
+Elapsed time = 0.03 sec. (27.23 ticks, tree = 0.01 MB, solutions = 5)
+*   221    10      integral     0       47.0000        0.0000     1595  100.00%
+
+GUB cover cuts applied:  1
+Cover cuts applied:  11
+
+Root node processing (before b&c):
+  Real time             =    0.03 sec. (27.24 ticks)
+Sequential b&c:
+  Real time             =    0.02 sec. (39.31 ticks)
+                          ------------
+Total (root+branch&cut) =    0.05 sec. (66.55 ticks)
+Version identifier: 22.1.0.0 | 2022-03-09 | 1a383f8ce
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_Threads                                 1
+CPXPARAM_RandomSeed                              19
+CPXPARAM_TimeLimit                               1797.8502077001613
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+CPXPARAM_MIP_Tolerances_MIPGap                   0
+CPXPARAM_MIP_Tolerances_Integrality              1e-08
+Row 'c157' infeasible, all entries at implied bounds.
+Presolve time = 0.00 sec. (0.12 ticks)
+
+Root node processing (before b&c):
+  Real time             =    0.00 sec. (0.25 ticks)
+Sequential b&c:
+  Real time             =    0.00 sec. (0.00 ticks)
+                          ------------
+Total (root+branch&cut) =    0.00 sec. (0.25 ticks)
+Version identifier: 22.1.0.0 | 2022-03-09 | 1a383f8ce
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_Threads                                 1
+CPXPARAM_RandomSeed                              19
+CPXPARAM_TimeLimit                               1797.8476442000829
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+CPXPARAM_MIP_Tolerances_MIPGap                   0
+CPXPARAM_MIP_Tolerances_Integrality              1e-08
+5 of 6 MIP starts provided solutions.
+MIP start 'm6' defined initial solution with objective 48.0000.
+Retaining values of one MIP start for possible repair.
+Tried aggregator 2 times.
+MIP Presolve eliminated 69 rows and 32 columns.
+MIP Presolve modified 4091 coefficients.
+Aggregator did 2 substitutions.
+Reduced MIP has 113 rows, 176 columns, and 2272 nonzeros.
+Reduced MIP has 176 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (10.95 ticks)
+Probing time = 0.00 sec. (1.28 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+MIP Presolve modified 104 coefficients.
+Reduced MIP has 113 rows, 176 columns, and 2245 nonzeros.
+Reduced MIP has 176 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.02 sec. (2.10 ticks)
+Probing time = 0.00 sec. (1.22 ticks)
+Clique table members: 1357.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: none, using 1 thread.
+Root relaxation solution time = 0.00 sec. (0.53 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                           48.0000    -5914.0000              --- 
+      0     0        0.0000     6       48.0000        0.0000       42  100.00%
+      0     0        0.0000     8       48.0000       Cuts: 4      101  100.00%
+      0     0        0.0000    10       48.0000       Cuts: 5      105  100.00%
+Repair heuristic found nothing.
+Detecting symmetries...
+      0     2        0.0000     7       48.0000        0.0000      105  100.00%
+Elapsed time = 0.02 sec. (25.59 ticks, tree = 0.01 MB, solutions = 5)
+
+Cover cuts applied:  3
+
+Root node processing (before b&c):
+  Real time             =    0.02 sec. (25.60 ticks)
+Sequential b&c:
+  Real time             =    0.03 sec. (42.42 ticks)
+                          ------------
+Total (root+branch&cut) =    0.05 sec. (68.02 ticks)
+Version identifier: 22.1.0.0 | 2022-03-09 | 1a383f8ce
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_Threads                                 1
+CPXPARAM_RandomSeed                              19
+CPXPARAM_TimeLimit                               1797.7510343000758
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+CPXPARAM_MIP_Tolerances_MIPGap                   0
+CPXPARAM_MIP_Tolerances_Integrality              1e-08
+Row 'c161' infeasible, all entries at implied bounds.
+Presolve time = 0.00 sec. (0.12 ticks)
+
+Root node processing (before b&c):
+  Real time             =    0.00 sec. (0.25 ticks)
+Sequential b&c:
+  Real time             =    0.00 sec. (0.00 ticks)
+                          ------------
+Total (root+branch&cut) =    0.00 sec. (0.25 ticks)
+Version identifier: 22.1.0.0 | 2022-03-09 | 1a383f8ce
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_Threads                                 1
+CPXPARAM_RandomSeed                              19
+CPXPARAM_TimeLimit                               1797.7483718001749
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+CPXPARAM_MIP_Tolerances_MIPGap                   0
+CPXPARAM_MIP_Tolerances_Integrality              1e-08
+4 of 5 MIP starts provided solutions.
+MIP start 'm4' defined initial solution with objective 56.0000.
+Retaining values of one MIP start for possible repair.
+Tried aggregator 2 times.
+MIP Presolve eliminated 69 rows and 32 columns.
+MIP Presolve modified 4248 coefficients.
+Aggregator did 2 substitutions.
+Reduced MIP has 114 rows, 176 columns, and 2335 nonzeros.
+Reduced MIP has 176 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.02 sec. (11.31 ticks)
+Probing time = 0.00 sec. (1.31 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+MIP Presolve modified 103 coefficients.
+Reduced MIP has 114 rows, 176 columns, and 2309 nonzeros.
+Reduced MIP has 176 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (2.14 ticks)
+Probing time = 0.00 sec. (1.25 ticks)
+Clique table members: 1357.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: none, using 1 thread.
+Root relaxation solution time = 0.00 sec. (0.62 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                           56.0000    -5914.0000              --- 
+      0     0        0.0000     4       56.0000        0.0000       54  100.00%
+      0     0        0.0000    12       56.0000       Cuts: 4       72  100.00%
+Repair heuristic found nothing.
+Detecting symmetries...
+      0     2        0.0000     6       56.0000        0.0000       72  100.00%
+Elapsed time = 0.03 sec. (29.41 ticks, tree = 0.01 MB, solutions = 4)
+*    30+    3                           52.0000        0.0000           100.00%
+*    34     3      integral     0       48.0000        0.0000      365  100.00%
+
+Cover cuts applied:  16
+
+Root node processing (before b&c):
+  Real time             =    0.03 sec. (29.42 ticks)
+Sequential b&c:
+  Real time             =    0.03 sec. (41.96 ticks)
+                          ------------
+Total (root+branch&cut) =    0.06 sec. (71.38 ticks)
+Version identifier: 22.1.0.0 | 2022-03-09 | 1a383f8ce
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_Threads                                 1
+CPXPARAM_RandomSeed                              19
+CPXPARAM_TimeLimit                               1797.6714011000004
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+CPXPARAM_MIP_Tolerances_MIPGap                   0
+CPXPARAM_MIP_Tolerances_Integrality              1e-08
+Row 'c161' infeasible, all entries at implied bounds.
+Presolve time = 0.00 sec. (0.12 ticks)
+
+Root node processing (before b&c):
+  Real time             =    0.00 sec. (0.25 ticks)
+Sequential b&c:
+  Real time             =    0.00 sec. (0.00 ticks)
+                          ------------
+Total (root+branch&cut) =    0.00 sec. (0.25 ticks)
+Version identifier: 22.1.0.0 | 2022-03-09 | 1a383f8ce
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_Threads                                 1
+CPXPARAM_RandomSeed                              19
+CPXPARAM_TimeLimit                               1797.6689565000124
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+CPXPARAM_MIP_Tolerances_MIPGap                   0
+CPXPARAM_MIP_Tolerances_Integrality              1e-08
+5 of 6 MIP starts provided solutions.
+MIP start 'm5' defined initial solution with objective 52.0000.
+Retaining values of one MIP start for possible repair.
+Tried aggregator 2 times.
+MIP Presolve eliminated 69 rows and 32 columns.
+MIP Presolve modified 4405 coefficients.
+Aggregator did 2 substitutions.
+Reduced MIP has 115 rows, 176 columns, and 2401 nonzeros.
+Reduced MIP has 176 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.02 sec. (11.64 ticks)
+Probing time = 0.00 sec. (1.35 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+MIP Presolve modified 103 coefficients.
+Reduced MIP has 115 rows, 176 columns, and 2375 nonzeros.
+Reduced MIP has 176 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (2.20 ticks)
+Probing time = 0.00 sec. (1.32 ticks)
+Clique table members: 1463.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: none, using 1 thread.
+Root relaxation solution time = 0.00 sec. (0.55 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                           52.0000    -5914.0000              --- 
+      0     0        0.0000     6       52.0000        0.0000       42  100.00%
+      0     0        0.0000     8       52.0000       Cuts: 4      104  100.00%
+      0     0        0.0000    13       52.0000       Cuts: 6      132  100.00%
+Repair heuristic found nothing.
+Detecting symmetries...
+      0     2        0.0000     4       52.0000        0.0000      132  100.00%
+Elapsed time = 0.03 sec. (27.60 ticks, tree = 0.01 MB, solutions = 5)
+*    10+    2                           49.0000        0.0000           100.00%
+*   330+   15                           48.0000        0.0000           100.00%
+
+Cover cuts applied:  5
+Implied bound cuts applied:  1
+
+Root node processing (before b&c):
+  Real time             =    0.03 sec. (27.62 ticks)
+Sequential b&c:
+  Real time             =    0.03 sec. (50.52 ticks)
+                          ------------
+Total (root+branch&cut) =    0.06 sec. (78.14 ticks)
+Version identifier: 22.1.0.0 | 2022-03-09 | 1a383f8ce
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_Threads                                 1
+CPXPARAM_RandomSeed                              19
+CPXPARAM_TimeLimit                               1797.5814678999595
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+CPXPARAM_MIP_Tolerances_MIPGap                   0
+CPXPARAM_MIP_Tolerances_Integrality              1e-08
+Row 'c159' infeasible, all entries at implied bounds.
+Presolve time = 0.00 sec. (0.12 ticks)
+
+Root node processing (before b&c):
+  Real time             =    0.00 sec. (0.25 ticks)
+Sequential b&c:
+  Real time             =    0.00 sec. (0.00 ticks)
+                          ------------
+Total (root+branch&cut) =    0.00 sec. (0.25 ticks)
+Version identifier: 22.1.0.0 | 2022-03-09 | 1a383f8ce
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_Threads                                 1
+CPXPARAM_RandomSeed                              19
+CPXPARAM_TimeLimit                               1797.5789536000229
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+CPXPARAM_MIP_Tolerances_MIPGap                   0
+CPXPARAM_MIP_Tolerances_Integrality              1e-08
+6 of 7 MIP starts provided solutions.
+MIP start 'm6' defined initial solution with objective 49.0000.
+Retaining values of one MIP start for possible repair.
+Tried aggregator 2 times.
+MIP Presolve eliminated 69 rows and 32 columns.
+MIP Presolve modified 4529 coefficients.
+Aggregator did 2 substitutions.
+Reduced MIP has 116 rows, 176 columns, and 2465 nonzeros.
+Reduced MIP has 176 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.02 sec. (12.01 ticks)
+Probing time = 0.00 sec. (1.38 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+MIP Presolve modified 103 coefficients.
+Reduced MIP has 116 rows, 176 columns, and 2439 nonzeros.
+Reduced MIP has 176 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (2.24 ticks)
+Probing time = 0.00 sec. (1.34 ticks)
+Clique table members: 1463.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: none, using 1 thread.
+Root relaxation solution time = 0.00 sec. (0.59 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                           49.0000    -5914.0000              --- 
+      0     0        0.0000     6       49.0000        0.0000       46  100.00%
+      0     0        0.0000    12       49.0000       Cuts: 4      104  100.00%
+Repair heuristic found nothing.
+Detecting symmetries...
+      0     2        0.0000     4       49.0000        0.0000      104  100.00%
+Elapsed time = 0.03 sec. (27.82 ticks, tree = 0.01 MB, solutions = 6)
+
+Cover cuts applied:  5
+Implied bound cuts applied:  1
+
+Root node processing (before b&c):
+  Real time             =    0.03 sec. (27.83 ticks)
+Sequential b&c:
+  Real time             =    0.03 sec. (54.89 ticks)
+                          ------------
+Total (root+branch&cut) =    0.06 sec. (82.72 ticks)
+Version identifier: 22.1.0.0 | 2022-03-09 | 1a383f8ce
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_Threads                                 1
+CPXPARAM_RandomSeed                              19
+CPXPARAM_TimeLimit                               1797.4915428000968
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+CPXPARAM_MIP_Tolerances_MIPGap                   0
+CPXPARAM_MIP_Tolerances_Integrality              1e-08
+Row 'c159' infeasible, all entries at implied bounds.
+Presolve time = 0.00 sec. (0.12 ticks)
+
+Root node processing (before b&c):
+  Real time             =    0.00 sec. (0.24 ticks)
+Sequential b&c:
+  Real time             =    0.00 sec. (0.00 ticks)
+                          ------------
+Total (root+branch&cut) =    0.00 sec. (0.24 ticks)
+Version identifier: 22.1.0.0 | 2022-03-09 | 1a383f8ce
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_Threads                                 1
+CPXPARAM_RandomSeed                              19
+CPXPARAM_TimeLimit                               1797.4889923001174
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+CPXPARAM_MIP_Tolerances_MIPGap                   0
+CPXPARAM_MIP_Tolerances_Integrality              1e-08
+5 of 6 MIP starts provided solutions.
+MIP start 'm5' defined initial solution with objective 52.0000.
+Retaining values of one MIP start for possible repair.
+Tried aggregator 2 times.
+MIP Presolve eliminated 69 rows and 32 columns.
+MIP Presolve modified 4661 coefficients.
+Aggregator did 2 substitutions.
+Reduced MIP has 117 rows, 176 columns, and 2537 nonzeros.
+Reduced MIP has 176 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (12.39 ticks)
+Probing time = 0.00 sec. (1.40 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+MIP Presolve modified 103 coefficients.
+Reduced MIP has 117 rows, 176 columns, and 2511 nonzeros.
+Reduced MIP has 176 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (2.29 ticks)
+Probing time = 0.00 sec. (1.36 ticks)
+Clique table members: 1436.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: none, using 1 thread.
+Root relaxation solution time = 0.00 sec. (0.58 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                           52.0000    -5914.0000              --- 
+      0     0        0.0000     6       52.0000        0.0000       45  100.00%
+      0     0        0.0000     8       52.0000       Cuts: 4       80  100.00%
+      0     0        0.0000     9       52.0000       Cuts: 3       97  100.00%
+*     0+    0                           50.0000        0.0000           100.00%
+      0     0  -1.00000e+75     0       50.0000        0.0000      102  100.00%
+*     0+    0                           49.0000        0.0000           100.00%
+      0     0  -1.00000e+75     0       49.0000        0.0000      102  100.00%
+Repair heuristic succeeded.
+Detecting symmetries...
+      0     2        0.0000     4       49.0000        0.0000      102  100.00%
+Elapsed time = 0.02 sec. (31.06 ticks, tree = 0.01 MB, solutions = 7)
+
+Cover cuts applied:  10
+
+Root node processing (before b&c):
+  Real time             =    0.02 sec. (31.08 ticks)
+Sequential b&c:
+  Real time             =    0.05 sec. (53.78 ticks)
+                          ------------
+Total (root+branch&cut) =    0.06 sec. (84.86 ticks)
+Version identifier: 22.1.0.0 | 2022-03-09 | 1a383f8ce
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_Threads                                 1
+CPXPARAM_RandomSeed                              19
+CPXPARAM_TimeLimit                               1797.4017046999652
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+CPXPARAM_MIP_Tolerances_MIPGap                   0
+CPXPARAM_MIP_Tolerances_Integrality              1e-08
+Infeasibility row 'c170':  0  = -1.
+Presolve time = 0.00 sec. (0.13 ticks)
+
+Root node processing (before b&c):
+  Real time             =    0.00 sec. (0.25 ticks)
+Sequential b&c:
+  Real time             =    0.00 sec. (0.00 ticks)
+                          ------------
+Total (root+branch&cut) =    0.00 sec. (0.25 ticks)
+Version identifier: 22.1.0.0 | 2022-03-09 | 1a383f8ce
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_Threads                                 1
+CPXPARAM_RandomSeed                              19
+CPXPARAM_TimeLimit                               1797.3989914001431
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+CPXPARAM_MIP_Tolerances_MIPGap                   0
+CPXPARAM_MIP_Tolerances_Integrality              1e-08
+6 of 7 MIP starts provided solutions.
+MIP start 'm6' defined initial solution with objective 50.0000.
+Retaining values of one MIP start for possible repair.
+Tried aggregator 2 times.
+MIP Presolve eliminated 69 rows and 32 columns.
+MIP Presolve modified 4831 coefficients.
+Aggregator did 2 substitutions.
+Reduced MIP has 118 rows, 176 columns, and 2595 nonzeros.
+Reduced MIP has 176 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (12.76 ticks)
+Probing time = 0.00 sec. (1.44 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+MIP Presolve modified 103 coefficients.
+Reduced MIP has 118 rows, 176 columns, and 2569 nonzeros.
+Reduced MIP has 176 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (2.34 ticks)
+Probing time = 0.00 sec. (1.42 ticks)
+Clique table members: 1542.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: none, using 1 thread.
+Root relaxation solution time = 0.00 sec. (0.61 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                           50.0000    -5914.0000              --- 
+      0     0        0.0000     6       50.0000        0.0000       46  100.00%
+      0     0        0.0000    12       50.0000       Cuts: 4      108  100.00%
+      0     0        0.0000    24       50.0000       Cuts: 2      118  100.00%
+Repair heuristic found nothing.
+Detecting symmetries...
+      0     2        0.0000     4       50.0000        0.0000      118  100.00%
+Elapsed time = 0.03 sec. (34.33 ticks, tree = 0.01 MB, solutions = 6)
+*   200+    9                           49.0000        0.0000           100.00%
+
+Cover cuts applied:  17
+
+Root node processing (before b&c):
+  Real time             =    0.03 sec. (34.35 ticks)
+Sequential b&c:
+  Real time             =    0.06 sec. (72.19 ticks)
+                          ------------
+Total (root+branch&cut) =    0.09 sec. (106.53 ticks)
+Version identifier: 22.1.0.0 | 2022-03-09 | 1a383f8ce
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_Threads                                 1
+CPXPARAM_RandomSeed                              19
+CPXPARAM_TimeLimit                               1797.2936893000733
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+CPXPARAM_MIP_Tolerances_MIPGap                   0
+CPXPARAM_MIP_Tolerances_Integrality              1e-08
+Row 'c163' infeasible, all entries at implied bounds.
+Presolve time = 0.00 sec. (0.13 ticks)
+
+Root node processing (before b&c):
+  Real time             =    0.00 sec. (0.25 ticks)
+Sequential b&c:
+  Real time             =    0.00 sec. (0.00 ticks)
+                          ------------
+Total (root+branch&cut) =    0.00 sec. (0.25 ticks)
+Version identifier: 22.1.0.0 | 2022-03-09 | 1a383f8ce
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_Threads                                 1
+CPXPARAM_RandomSeed                              19
+CPXPARAM_TimeLimit                               1797.2910921000876
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+CPXPARAM_MIP_Tolerances_MIPGap                   0
+CPXPARAM_MIP_Tolerances_Integrality              1e-08
+6 of 7 MIP starts provided solutions.
+MIP start 'm7' defined initial solution with objective 50.0000.
+Retaining values of one MIP start for possible repair.
+Tried aggregator 2 times.
+MIP Presolve eliminated 69 rows and 32 columns.
+MIP Presolve modified 4959 coefficients.
+Aggregator did 2 substitutions.
+Reduced MIP has 119 rows, 176 columns, and 2673 nonzeros.
+Reduced MIP has 176 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.02 sec. (13.17 ticks)
+Probing time = 0.00 sec. (1.48 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+MIP Presolve modified 103 coefficients.
+Reduced MIP has 119 rows, 176 columns, and 2647 nonzeros.
+Reduced MIP has 176 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (2.42 ticks)
+Probing time = 0.00 sec. (1.45 ticks)
+Clique table members: 1542.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: none, using 1 thread.
+Root relaxation solution time = 0.00 sec. (0.61 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                           50.0000    -5914.0000              --- 
+      0     0        0.0000     6       50.0000        0.0000       45  100.00%
+      0     0        0.0000    12       50.0000       Cuts: 4      111  100.00%
+Repair heuristic found nothing.
+Detecting symmetries...
+      0     2        0.0000     8       50.0000        0.0000      111  100.00%
+Elapsed time = 0.03 sec. (31.38 ticks, tree = 0.01 MB, solutions = 6)
+
+GUB cover cuts applied:  1
+Cover cuts applied:  5
+Implied bound cuts applied:  2
+
+Root node processing (before b&c):
+  Real time             =    0.03 sec. (31.39 ticks)
+Sequential b&c:
+  Real time             =    0.05 sec. (59.50 ticks)
+                          ------------
+Total (root+branch&cut) =    0.08 sec. (90.89 ticks)
+Version identifier: 22.1.0.0 | 2022-03-09 | 1a383f8ce
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_Threads                                 1
+CPXPARAM_RandomSeed                              19
+CPXPARAM_TimeLimit                               1797.200856000185
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+CPXPARAM_MIP_Tolerances_MIPGap                   0
+CPXPARAM_MIP_Tolerances_Integrality              1e-08
+Row 'c157' infeasible, all entries at implied bounds.
+Presolve time = 0.00 sec. (0.12 ticks)
+
+Root node processing (before b&c):
+  Real time             =    0.00 sec. (0.25 ticks)
+Sequential b&c:
+  Real time             =    0.00 sec. (0.00 ticks)
+                          ------------
+Total (root+branch&cut) =    0.00 sec. (0.25 ticks)
+Version identifier: 22.1.0.0 | 2022-03-09 | 1a383f8ce
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_Threads                                 1
+CPXPARAM_RandomSeed                              19
+CPXPARAM_TimeLimit                               1797.1981905000284
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+CPXPARAM_MIP_Tolerances_MIPGap                   0
+CPXPARAM_MIP_Tolerances_Integrality              1e-08
+5 of 6 MIP starts provided solutions.
+MIP start 'm5' defined initial solution with objective 52.0000.
+Retaining values of one MIP start for possible repair.
+Tried aggregator 2 times.
+MIP Presolve eliminated 69 rows and 32 columns.
+MIP Presolve modified 5095 coefficients.
+Aggregator did 2 substitutions.
+Reduced MIP has 120 rows, 176 columns, and 2737 nonzeros.
+Reduced MIP has 176 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.02 sec. (13.61 ticks)
+Probing time = 0.00 sec. (1.51 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+MIP Presolve modified 103 coefficients.
+Reduced MIP has 120 rows, 176 columns, and 2711 nonzeros.
+Reduced MIP has 176 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (2.48 ticks)
+Probing time = 0.00 sec. (1.49 ticks)
+Clique table members: 1542.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: none, using 1 thread.
+Root relaxation solution time = 0.00 sec. (0.62 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                           52.0000    -5914.0000              --- 
+      0     0        0.0000     6       52.0000        0.0000       45  100.00%
+      0     0        0.0000    12       52.0000       Cuts: 4      111  100.00%
+Repair heuristic found nothing.
+Detecting symmetries...
+      0     2        0.0000     8       52.0000        0.0000      111  100.00%
+Elapsed time = 0.03 sec. (32.34 ticks, tree = 0.01 MB, solutions = 5)
+*   450+    4                           50.0000        0.0000           100.00%
+
+GUB cover cuts applied:  1
+Cover cuts applied:  6
+
+Root node processing (before b&c):
+  Real time             =    0.03 sec. (32.35 ticks)
+Sequential b&c:
+  Real time             =    0.05 sec. (59.37 ticks)
+                          ------------
+Total (root+branch&cut) =    0.08 sec. (91.72 ticks)
+Version identifier: 22.1.0.0 | 2022-03-09 | 1a383f8ce
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_Threads                                 1
+CPXPARAM_RandomSeed                              19
+CPXPARAM_TimeLimit                               1797.1047002000269
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+CPXPARAM_MIP_Tolerances_MIPGap                   0
+CPXPARAM_MIP_Tolerances_Integrality              1e-08
+Tried aggregator 4 times.
+MIP Presolve eliminated 74 rows and 109 columns.
+MIP Presolve modified 38 coefficients.
+Aggregator did 143 substitutions.
+Reduced MIP has 134 rows, 290 columns, and 870 nonzeros.
+Reduced MIP has 290 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (2.19 ticks)
+Found incumbent of value 0.000000 after 0.02 sec. (3.50 ticks)
+
+Root node processing (before b&c):
+  Real time             =    0.02 sec. (3.52 ticks)
+Sequential b&c:
+  Real time             =    0.00 sec. (0.00 ticks)
+                          ------------
+Total (root+branch&cut) =    0.02 sec. (3.52 ticks)

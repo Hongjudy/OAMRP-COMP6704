@@ -1,0 +1,4 @@
+﻿algorithm,status,code,objective,bound,gap,first_feasible_seconds,validation,solution_file,iterations,cuts,nodes,total_seconds,seconds,case,strategy,capacity,result_dir
+CB_Enhanced_VI4_C3,proven optimal,101,0,0,0.0,409.65780330006965,True,CB_Enhanced_VI4_C3.json,1,0,11038,409.66443290002644,407.38999999989755,Large_01,Enhanced_VI4,3,Large_01\Enhanced_VI4\C3
+CB_Enhanced_VI4_Early_C3,proven optimal,101,0,0,0.0,304.0873747000005,True,CB_Enhanced_VI4_Early_C3.json,2,0,8399,320.132991499966,316.43800000008196,Large_01,Enhanced_VI4_Early,3,Large_01\Enhanced_VI4_Early\C3
+CB_Enhanced_VI4_C3,proven optimal,101,0,0,0.0,893.9047509001102,True,CB_Enhanced_VI4_C3.json,1,0,10838,893.9135639001615,891.5159999998286,Large_02,Enhanced_VI4,3,Large_02\Enhanced_VI4\C3
