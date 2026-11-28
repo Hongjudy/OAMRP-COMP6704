@@ -2,13 +2,15 @@
 
 Reproducibility materials for *Branching Priorities and Combinatorial Benders Decomposition for the Operational Aircraft Maintenance Routing Problem: A Computational Study* (COMP6704). The objective is to minimize unused pre-maintenance flight minutes for aircraft requiring maintenance. Archived runs and fresh solves are stored separately.
 
+The report names the integrated 0–1 model ILP-Default, ILP-MEF and ILP-MEF-RT. These correspond to Default, P1 and P2 in the existing MILP/ implementation directory and archived run metadata. The strengthened Benders master also uses continuous auxiliary balance variables for VI-4.
+
 ## Inspect the reported results
 
 - [Case inventory for Table 3](Cases/index.csv) lists the 12 seven-day synthetic Excel instances, fleet sizes, maintenance requirements and feasible flight connections.
 - [Report crosswalk for Tables 4–7](evidence/report_crosswalk.csv) maps each case/method entry to its raw summary. Times use end-to-end wall seconds. Matches compare the objective and time at the displayed two-decimal precision. Repeated baseline entries occur in multiple tables.
 - [Run index](evidence/run_index.csv) identifies the source upload, batch, strategy, capacity, validation status, bounds, timing and result directory. Inspect the corresponding folder in [archive](archive) for settings, solver logs, branching orders, progress or iteration CSVs, and saved schedules where available. Convert backslashes in historical result_dir fields to slashes on Unix.
 - The archive contains 113 case/strategy records from 36 timestamped batches, including completed time-limited runs, additional capacities, repeat runs and three interrupted records. Interrupted records are diagnostic. Duplicate uploads are consolidated by run ID; incomplete log-only attempts and earlier same-name development instances are excluded. The 84 saved solutions were independently checked using the distributed workbooks and the route validator.
-- **Discrepancy:** Table 4 reports M03 MILP-MEF as 2.91 s. [The original summary](archive/20261120_164115_823325/summary.csv) gives 3.91138 s, Z=10, proven optimal. Its percentage should be recalculated from the chosen timing convention. The other 86 of 87 table entries match the source objective and displayed time. A dash for an absent validated solution is different from objective zero. An optimality-time comparison requires both methods to prove optimality.
+- The updated report gives 3.91 s for M03 ILP-MEF (3.91138 s in the archive). The crosswalk records the earlier draft value of 2.91 s. An optimality-time comparison requires both methods to prove optimality.
 - Table 7 specifically uses **Early** delivery under P1 and P2. The corresponding non-Early XL trials are supplementary. A final MP timeout can coexist with a previously validated incumbent; use objective, validation, bound and the iteration history together.
 
 ## Environment and quick checks
@@ -42,7 +44,7 @@ Choose a table/case/method combination from the crosswalk. The launcher reads ar
 
 | Report method | Entry point | Strategy / branching |
 |---|---|---|
-| Integrated MILP, Default / MEF / MEF-RT | MILP/main.py | Default / P1 / P2 |
+| Integrated ILP, Default / MEF / MEF-RT | MILP/main.py | Default / P1 / P2 |
 | C&B, C&B+VI | CB/main.py | Strong / Enhanced_VI4, default MP branching |
 | C&B+VI+MEF, C&B+VI+MEF-RT | CB_P1/main.py, CB_P2/main.py | Enhanced_VI4, MP P1 / P2; SP default |
 | XL combined methods | CB_XL_Early/main.py | Enhanced_VI4_Early; MP_BRANCH P1 / P2 |
